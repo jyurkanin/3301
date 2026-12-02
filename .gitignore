@@ -9,3 +9,4 @@ cpp/nullsim
 __pycache__/
 # fetched reference texts (re-fetch with data/fetch.sh)
 data/english/*.txt
+cpp/grid

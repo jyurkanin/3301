@@ -5,7 +5,16 @@ Segment numbers follow the `open-liber-primus` submodule (rtkd/iddqd transcripti
 ## Scope
 - 15,933 runes total. Unsolved: segments 7–15, **12,956 runes** (~81%).
 - Solved: segments 0–6, 16 ("An End"), and 17 ("Parable").
-- Segment 10 is tiny (9 runes) and is followed by a number grid (|3301 − pₖ| with Fibonacci-stepped k, laid out as a spiral).
+- Segment 10 is tiny (9 runes) and is followed by a 4×4 number grid (page 30).
+  - **[sim]** Fully verified (`cpp/grid`): read clockwise in a spiral from 3299, every cell is |3301 − p_k|.
+  - The prime indices are k = 1, 2, 3, 4, 6, 9, 14, …, 611, 988; the steps between them are the Fibonacci numbers.
+  - The last two cells (k = 611, 988) need the absolute value.
+- Other number blocks:
+  - Segment 6 (solved): a 5×5 square whose rows, columns and diagonals all sum to 3301.
+  - Segment 2 (solved): a gematria square summing to 1033.
+  - Segment 14: an unencrypted numbered list 1–5.
+  - Segment 15 (pages 64–65): a block of two-character tokens (digit 0–4 plus a letter or digit), possibly base-60 data.
+  - Segment 9: a lone "7".
 - Alphabet: Gematria Primus. 29 runes, each paired with a letter/digraph and a prime from 2 to 109. Arithmetic is mod 29.
 - Word, sentence, line and page separators survive encryption, so word lengths are visible.
 
