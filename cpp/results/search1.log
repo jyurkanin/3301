@@ -1,0 +1,55 @@
+corpus 15933 runes, 18 segments; english 758518 runes
+stream primes ready
+stream totient ready
+stream naturals ready
+stream fib ready
+stream phi_n ready
+stream sigma_n ready
+stream sum_phi_n ready
+stream prime_cumsum ready
+stream totient_cumsum ready
+stream n_times_prime ready
+stream prime_indexed_primes ready
+stream gp_sum_cycle ready
+stream primes_stride2 ready
+stream primes_stride3 ready
+stream primes_stride5 ready
+stream primes_stride7 ready
+stream primes_stride11 ready
+stream primes_stride13 ready
+stream primes_stride29 ready
+stream totient_stride7 ready
+6720 jobs, 56 starts, 14 threads
+200/6720 5s
+400/6720 10s
+600/6720 12s
+800/6720 16s
+1000/6720 17s
+1200/6720 21s
+1400/6720 25s
+1600/6720 27s
+1800/6720 31s
+2000/6720 32s
+2200/6720 35s
+2400/6720 37s
+2600/6720 38s
+2800/6720 41s
+3000/6720 42s
+3200/6720 44s
+3400/6720 46s
+3600/6720 47s
+3800/6720 50s
+4000/6720 51s
+4200/6720 53s
+4400/6720 55s
+4600/6720 56s
+4800/6720 59s
+5000/6720 59s
+5200/6720 62s
+5400/6720 64s
+5600/6720 65s
+5800/6720 68s
+6000/6720 69s
+6200/6720 71s
+6400/6720 73s
+6600/6720 74s

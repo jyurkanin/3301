@@ -1,0 +1,45 @@
+1624 jobs
+0/1624 3s
+50/1624 18s
+100/1624 31s
+150/1624 43s
+200/1624 55s
+250/1624 66s
+300/1624 77s
+350/1624 89s
+400/1624 100s
+450/1624 114s
+500/1624 155s
+550/1624 171s
+600/1624 208s
+650/1624 250s
+700/1624 294s
+750/1624 323s
+800/1624 336s
+850/1624 349s
+900/1624 364s
+950/1624 377s
+1000/1624 387s
+1050/1624 398s
+1100/1624 412s
+1150/1624 425s
+1200/1624 437s
+1250/1624 449s
+1300/1624 463s
+1350/1624 476s
+1400/1624 491s
+1450/1624 504s
+1500/1624 520s
+1550/1624 537s
+1600/1624 562s
+TOP 10:
+{"stream": "sigma_n", "kind": "page", "label": 48, "start": 10757, "conv": "add", "atbash": false, "offset": 3810, "prefilter": -3.1, "beam": -3.281, "hit": false, "text": "sroofwallretrfxoeeowoeciaeoejhjbthooeggngxiaaeeaiaspeaaejgtoeufeongilooxcjsgeooenaammoengngioecegeoxswc"}
+{"stream": "n_times_prime", "kind": "page", "label": 70, "start": 15677, "conv": "beau", "atbash": false, "offset": 1091, "prefilter": -3.239, "beam": -3.288, "hit": false, "text": "fininthyxexngytheajiayingiacbpwlfbejungoesjlrtjgfguyblcpaoeaeeauoipusuteacoaaengthcxjthcrgn"}
+{"stream": "('primes', 13)", "kind": "page", "label": 70, "start": 15677, "conv": "beau", "atbash": false, "offset": 1127, "prefilter": -3.262, "beam": -3.294, "hit": false, "text": "dtoexeudcspfeolngnguxprthumjhftjmueaucaelhwcxfoedjaesrtwobuixsaenleapslpjjnleocsrwsbpou"}
+{"stream": "('primes', 13)", "kind": "page", "label": 70, "start": 15677, "conv": "beau", "atbash": true, "offset": 4138, "prefilter": -3.302, "beam": -3.294, "hit": false, "text": "isprailetarieathlfiaeaoeobdhjsngdfdjsngjsheoiuaemeaoeialugapngjtjujeoythpngngeourxcuriaboetwymwi"}
+{"stream": "primes", "kind": "page", "label": 70, "start": 15677, "conv": "sub", "atbash": false, "offset": 162, "prefilter": -3.224, "beam": -3.296, "hit": false, "text": "thitsenseaethuueanpmdngaeaehjoliacooeeoyjeorsjaywbseoejmeiaiateolueapoeaeumradxjthfpeaytiamjthnp"}
+{"stream": "totient", "kind": "page", "label": 70, "start": 15677, "conv": "add", "atbash": false, "offset": 1367, "prefilter": -3.162, "beam": -3.297, "hit": false, "text": "ssueadsomethtaewjxxfljoeeothljloeeaedxxiioiajhthdaeeaosrrlssmuthxfxpmgmpsheouemythcdwfeojy"}
+{"stream": "sigma_n", "kind": "page", "label": 70, "start": 15677, "conv": "sub", "atbash": true, "offset": 3448, "prefilter": -3.273, "beam": -3.298, "hit": false, "text": "hwithangoethngjoedngmxaoedjhiacbonoebeeojeoxmxrwaegxhtaeoengrhgnodeathsfeaseandoedieaialtmxpaehlgli"}
+{"stream": "primes_sq", "kind": "page", "label": 70, "start": 15677, "conv": "add", "atbash": false, "offset": 1801, "prefilter": -3.225, "beam": -3.298, "hit": false, "text": "llyodlynotosusmfxdnggydcoedfpmxbiampeawgsoefehwjraegwthgpxylpnxjbhaejtjngecxircocxpeos"}
+{"stream": "totient", "kind": "page", "label": 70, "start": 15677, "conv": "sub", "atbash": true, "offset": 3859, "prefilter": -3.319, "beam": -3.309, "hit": false, "text": "liungefaeapeacwbyoeihoiagiapdthxfereuerynthngraejawfythaetyhppwcteouseojspxpfoththiawnmdftcoe"}
+{"stream": "phi_n", "kind": "page", "label": 70, "start": 15677, "conv": "add", "atbash": false, "offset": 3463, "prefilter": -3.069, "beam": -3.312, "hit": false, "text": "rgramdoeaaedweoneaxoiaajtoencfafreeacajaethujwiagyfcbfeajghyeaiawbjoeoljelianoeaesaeiangalobeh"}

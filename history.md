@@ -11,14 +11,18 @@
 - Recurring motifs: the prime 3301 (and 1033), primes generally, the cicada and instar, and OutGuess steganography in images.
 
 ## Solved-page methods (each section different)
+Verified by decrypting the pinned transcription with `sim/lp.py`.
+
 | Seg | Title | Method |
 |---|---|---|
 | 0 | A Warning | Atbash |
 | 1 | Welcome | Vigenère, key DIVINITY; some F runes left unencrypted |
-| 2, 4, 6 | Koans / instructions | Plaintext |
-| 3 | Some Wisdom | Atbash then +3 |
-| 5 | The Loss of Divinity | Vigenère, key FIRFUMFERENFE (= "circumference", C→F); some literal F |
-| 16 | An End | Running stream φ(p) = p−1 over consecutive primes; one literal F |
+| 2 | Some Wisdom | Plaintext |
+| 3 | A Koan (master and student at the door) | Atbash then +3 |
+| 4 | The Loss of Divinity | Plaintext |
+| 5 | A Koan ("the I is the voice of the circumference") | Vigenère, key FIRFUMFERENFE (= "circumference", C→F); 2 literal F |
+| 6 | An Instruction | Plaintext |
+| 16 | An End | Stream φ(p) = p−1 over consecutive primes; one literal F |
 | 17 | Parable | Plaintext |
 
 **Pattern:** keys come from the book's own vocabulary or number theory. The **unencrypted F rune** is a recurring "interrupter." Sections never reuse a method.

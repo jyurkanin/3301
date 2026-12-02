@@ -1,0 +1,11 @@
+# compiled binaries
+cpp/search
+cpp/nullsearch
+cpp/stats
+cpp/nullfit
+cpp/spellfit
+cpp/chunkvar
+cpp/nullsim
+__pycache__/
+# fetched reference texts (re-fetch with data/fetch.sh)
+data/english/*.txt
