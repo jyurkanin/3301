@@ -1,0 +1,3 @@
+[submodule "open-liber-primus"]
+	path = open-liber-primus
+	url = https://github.com/open-liber-primus/open-liber-primus.github.io
