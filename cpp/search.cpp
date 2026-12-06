@@ -10,6 +10,7 @@
 #include <atomic>
 #include <chrono>
 #include <cstdio>
+#include <cstdlib>
 #include <iostream>
 #include <mutex>
 #include <random>
@@ -118,6 +119,7 @@ int main(int argc, char** argv) {
     if (argc < 2) { std::cerr << "usage: see header\n"; return 1; }
     std::string mode = argv[1];
     Corpus C(TRANSCRIPTION);
+    if (std::getenv("LP_REVERSE")) { for (int s = 0; s <= 17; s++) { auto [a, b] = C.seg_range(s); std::reverse(C.runes.begin() + a, C.runes.begin() + b); } std::fprintf(stderr, "segments reversed\n"); }
     auto eng = english(ENGLISH, 800000);
     std::vector<int> train(eng.begin(), eng.begin() + 600000), test(eng.begin() + 600000, eng.end());
     NGram lm(mode == "validate" ? train : eng);

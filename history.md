@@ -25,6 +25,8 @@ Verified by decrypting the pinned transcription with `sim/lp.py`.
 | 16 | An End | Stream φ(p) = p−1 over consecutive primes; one literal F |
 | 17 | Parable | Plaintext |
 
+**Artwork follows sections, not ciphers** (images in data/lp-images are numbered transcription page + 2): Warning = vine border with cicadas (img 01); Welcome = tree-root frame (03–04); Some Wisdom = cicada + 1033 square (05); Koan 1 and its "do four unreasonable things" instruction share the old-man stone tablet (06–09) and the Atbash+3 cipher; Loss of Divinity = two women (10–13); Koan 2 (Vigenère) and the plaintext "An Instruction" share the lying man (14–16); An End = five dots + hash (73); Parable = emerging instar (74). The two Vigenère sections share no imagery, nor do the four plaintext ones, and one frame spans two ciphers.
+
 **Pattern:** keys come from the book's own vocabulary or number theory. The **unencrypted F rune** is a recurring "interrupter." Sections never reuse a method.
 
 ## Solved text: themes and clues
