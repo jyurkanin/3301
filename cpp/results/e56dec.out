@@ -1,0 +1,94 @@
+plant pg10 runes       off 1644628 conv 0 -> found 1644628 conv 0  s1 -3.183 s2 -2.217 fillers read 20  OK
+   obser_ue.what_.is.the.state.of.their.ratianal.part_.and.those_.that.the.wor_ld.d_oth.accou
+plant pg131 GP         off  198131 conv 2 -> found  198131 conv 2  s1 -3.019 s2 -2.275 fillers read 11  OK
+   close.at.hand.the.snow.reprints.it.ess.it._were.in.clear.whi_te.ty_pe.alto.relieuo.the.orn
+plant lp_plain         off     839 conv 4 -> found     839 conv 4  s1 -3.155 s2 -2.442 fillers read 16  OK
+   bar_e.and._moist.fields.from.the.bl_ue.bird._the.deing.sparrow.and_.th_e.red.wng_.as.if.th
+plant pg2944 runes     off  273509 conv 1 -> found  273509 conv 1  s1 -3.049 s2 -2.355 fillers read 14  OK
+   a.younger.and.whiter.sp_eculator.got.ther_.at.last.he_.too.howe_uer.occupies.an.ecwally.na
+plant 256-byte block   off      33 conv 0 -> found      33 conv 0  s1 -3.248 s2 -2.433 fillers read 20  OK
+   to.the.front_.of.my.house.cluccng.and.callng.t_o.them.l_ice.a.he_n.and.in.a_ll._her.b_ehau
+plant phi_n            off   16982 conv 0 -> found   16982 conv 0  s1 -3.140 s2 -2.214 fillers read 18  OK
+   matt_er.of_.fanci_es._and.imaginat_ians.it_.giues.no.con_sent._to.that.which.is.either._fa
+
+source                 length   best stage-2 (4-gram/rune; English ~ -2.2, plants above) over 8 windows | shuffled-key null
+lp_text                 15933   -3.416 (seg 11, off 5535, conv 4, s1 -3.328, fillers 9) | -3.418
+   _rnng.pr.ftaefi.amoep.iawnfn.iadhpta.hthyna.methyd.xmd.lda.xtoeom_ongm.engmuoeho.eaing.yco
+lp_plain                 2977   -3.387 (seg 15, off 1092, conv 3, s1 -3.368, fillers 10) | -3.418
+   ris._etmf.dylngae.yceog.nwj.oeonoey.xbpa.ias.bhnm_enhewal._lo._to.bl.thaenoe.hyupsaej.cdeo
+lp_text_gp              15933   -3.427 (seg 15, off 5682, conv 3, s1 -3.332, fillers 8) | -3.416
+   nwa.wmmoeg.uthcfe.iaaoia.eaet.eoeyeo_.mtheoth.ath.i_rbeathfngxtthl.t_y.roo.cp.aude.ntgesan
+lp_plain_gp              2977   -3.431 (seg 12, off 75, conv 1, s1 -3.395, fillers 10) | -3.426
+   nc._eaemxj.olf.engjthj.tftxbxxth.dbd.oefl.aue_prae.bpwfs.lrgh_.e_rleaeaia.xngccro.bapw.hda
+256-byte block            256   -3.441 (seg 12, off 117, conv 1, s1 -3.314, fillers 2) | -3.421
+   ai.thliapug.nfh.xbioey.aewiptcoeb.thaae.eaaeb.wfmygtae.ynxaeia.xaebme.ngxoethmml.dfaetboe.
+3301 square rows           25   -3.437 (seg 11, off 3, conv 3, s1 -3.463, fillers 8) | -3.414
+   legm.bh.pthuthae.ufeang.gthhji.ngdsioey.oeeahiaa.hymfneo.ngxb.iangi.iabpiayngaeps.jeongegb
+1033 square rows           25   -3.435 (seg 13, off 1, conv 4, s1 -3.511, fillers 5) | -3.389
+   one.sooemcioangoro.iealc.ywtngpong.cs.eowa.pfp.br.f.iacea.igiau.iataengeocy.gr.eaaetthpgwh
+pg1004 runes           453168   -3.414 (seg 11, off 280913, conv 2, s1 -3.266, fillers 14) | -3.419
+   nm_e.eaj.oaejny.eaa_e.mcfw_.h_ogwo.ltac_.toflead.ongi.nto.owtifappl.epe_oeui.eocr.uidua.bs
+pg1004 GP              453168   -3.415 (seg 15, off 18934, conv 5, s1 -3.300, fillers 6) | -3.407
+   _an.laeiasia.ngcjlia.ntoeae.glae.i_rne._dthi.lea.guithaeymjlgdia.fmi.aeag.hc.rrnc.uufxnia.
+pg10 runes            2992847   -3.415 (seg 7, off 1231811, conv 4, s1 -3.263, fillers 3) | -3.421
+   dsusoyre.joegthp.oedthoe.scth.gxp.niaoeaeoanload.wgeoaeoe.hudth.euea.lmp.djob.uym.saeanaee
+pg10 GP               2992847   -3.415 (seg 15, off 2106541, conv 4, s1 -3.261, fillers 3) | -3.387
+   sui.ceaslt.sth_ea.yura.lm_.elocf.lgsj.ua.oeiaeooeosxiaxtngs.unn.aebn.ngae.nbxp.fmthidlo._o
+pg131 runes            214460   -3.410 (seg 11, off 1525, conv 2, s1 -3.284, fillers 1) | -3.398
+   yrao.h_.mialsw.cjri.aecxwo.aengaoeoen.eosama.nnwaethn.orh.bngia.thaebeohnboem.eeaculth.aei
+pg131 GP               214460   -3.376 (seg 11, off 181546, conv 2, s1 -3.304, fillers 8) | -3.421
+   desi.wo.iaoej_a.ngijh._ealthg.xgdxyh.hnlyt.at_esth.e_c.oeaeo.lngloixifia.dayeaxat.ory.aeoe
+pg1322 runes           503898   -3.409 (seg 7, off 28286, conv 2, s1 -3.286, fillers 10) | -3.376
+   awlcan_a.nt_al.b_oj.c_b.lac._engtheythiii.xxx_u.ngjax.tyia.iafoe.ei_e.war._eeasa.nymcthhis
+pg1322 GP              503898   -3.422 (seg 12, off 299858, conv 3, s1 -3.314, fillers 4) | -3.400
+   ee.cianuol.e_t.tendeo.oejfhngeoaem.uthx.mpw.sxhiaujoe.aeyybth.oeaemngf.aeoeixhbx.aethfoewe
+pg1934 runes            21202   -3.409 (seg 15, off 7267, conv 3, s1 -3.330, fillers 4) | -3.425
+   ris.s_ayth.ffgeap.aefoeg.eaoj.jtdfs.eabye.mw.bseoialaeaeoenyaen.hdx.gieo.xc.caejoe.jpnngce
+pg1934 GP               21202   -3.394 (seg 7, off 5553, conv 2, s1 -3.352, fillers 10) | -3.410
+   asetscfp._gdux.wiamg.plr.eme.menwrfdxbox.essao.ialj.oemt.dtj.rdr_.ea_d.rpmhsf.noegihjngean
+pg1998 runes           460950   -3.414 (seg 12, off 94991, conv 3, s1 -3.291, fillers 10) | -3.402
+   ne.ldrisia.n_t.sybsf.mghhxglia.gpu.cjt.rjnnyto.lfasa.dlasp.ayaless.ecwsiaea.fpiea.oeoung.i
+pg1998 GP              460950   -3.406 (seg 8, off 294505, conv 2, s1 -3.307, fillers 8) | -3.405
+   fa.ringeeeo_fei.t_w.a_sf.wdmfm_ea.toglrhng.deogyoeoeb.fgiay.il_lin.lixeamthebo_oeia.c.pixj
+pg216 runes             41277   -3.408 (seg 15, off 12198, conv 4, s1 -3.323, fillers 4) | -3.419
+   tem.eraji.eatmgj.mmeoia.hba.oeoedwt.pcyf.oem.tljeongunu_sue.wat.ifi._t.we_s.tngtiayf_.soef
+pg216 GP                41277   -3.434 (seg 7, off 11959, conv 0, s1 -3.356, fillers 7) | -3.434
+   luen_boea.peobaei.fsjae.oeiia.theath.wtcgjngpoet_d.xaauu._rse.edw.baeoe.wyae.oedg.bhmeaoew
+pg2383 runes          1090314   -3.392 (seg 12, off 91199, conv 1, s1 -3.271, fillers 14) | -3.408
+   uc.tt_hngj.nthw.thlgnoe.w_heroeian.ialy.usia.nt_urnh.thaengpoe.lngmaed.tnwes_t.dueamthae.x
+pg2383 GP             1090314   -3.400 (seg 15, off 63826, conv 3, s1 -3.283, fillers 6) | -3.422
+   snn.eoeoiiaj._rceop.tfth.i_m.ysaewm.xort.or.onclmhurtohi.oiar.ogc.sg.aemgn.mwfufxoe.ngpyea
+pg26 runes             340682   -3.415 (seg 15, off 126239, conv 1, s1 -3.302, fillers 5) | -3.418
+   bct.lydeod.lthbcg.ccyx.eaael.eayoetg.mgeu.pr.iaeuxedialngixb.cthae.fngu.cr.arith.trfthree.
+pg26 GP                340682   -3.406 (seg 15, off 300310, conv 4, s1 -3.296, fillers 5) | -3.393
+   u_c._csca.ttac_.ehip.yths.aatoed.eofex.mia.eacyueooeeaoeupdh.oeat.aeiat.cae.thtcia.eoeongh
+pg2944 runes           306941   -3.416 (seg 11, off 114791, conv 4, s1 -3.266, fillers 12) | -3.414
+   o_of.ju.ugdmng.inan.d_sor.hethel_.ngjaxe.dby_hh.easf.wp_.jhmpwmtmx._djjeoui.wps.eacgiw.dth
+pg2944 GP              306941   -3.432 (seg 8, off 88738, conv 3, s1 -3.314, fillers 3) | -3.388
+   ow.ssiaxhiadgiuj.eoyt.geonoe.aeupsci.mythgthead.xhstheowt.foeian.eouoetcea.oeuycthhbnaeaeo
+pg45315 runes           18531   -3.401 (seg 15, off 15434, conv 0, s1 -3.351, fillers 4) | -3.410
+   nwa.ijwoeea.fhddw.erda.xoc.thngjea.ohtx.cj.xswbnggngdstead.eaaew.iacn.wp.tjngw.ngoxbt_ia.f
+pg45315 GP              18531   -3.429 (seg 15, off 4072, conv 3, s1 -3.315, fillers 12) | -3.415
+   eh_.isobf.rlnoey.niie.cci.oeso_r.raeof.bth.coeupceaefxdtc.tear._hy.tg.jpth_.erifgec.c_lash
+pg58585 runes           47503   -3.399 (seg 11, off 44300, conv 4, s1 -3.300, fillers 7) | -3.384
+   eu_n.ith.oufuth.hthmu.aexoesw.fxumceo.eaem_n.nrbt_o.eoleo.fiia.csnfsndbea.rf_reeb.ste.dei_
+pg58585 GP              47503   -3.416 (seg 11, off 28412, conv 2, s1 -3.261, fillers 4) | -3.432
+   fthye.ti.letwg.peoah.bcpfia.eohdeosh.eapscb.thmwrbh.drc.oehx.oepdrxojfj.iaaeasxiu.eojh.cdj
+totient                100000   -3.430 (seg 12, off 48399, conv 2, s1 -3.316, fillers 5) | -3.392
+   tl.ewdatb.ehc.pthhrp.bujaerthngth.deaeo.bls.aeoebaeddg.iaaegjc.ngugng.eathaedngiia.hyiaxea
+primes                 100000   -3.408 (seg 12, off 81889, conv 5, s1 -3.313, fillers 4) | -3.430
+   li.ttlesng.sthe.r_apea.iu_thjteos.aexp.mrd.jdfcygf.healoe_.jiacoeng.ilaejoelw.mngthcxb.cjo
+phi_n                  100000   -3.410 (seg 7, off 37208, conv 1, s1 -3.320, fillers 9) | -3.429
+   esum_ngft.tjthgy.h_iae.mdr.boy.pngeanthaebfhwu.eoeaealae.rgja.aes_.lrs.ngpfu.nye.ubwcung.r
+sigma_n                100000   -3.431 (seg 9, off 23808, conv 5, s1 -3.307, fillers 11) | -3.421
+   oatp.aooeoil_.w_h.teo.mnf.eouiyyoebxx.pweo_.ldj.oh_n._ae.aeh.ae_hoed.u_t.yeaytmxi.oeiay.lr
+prime_cumsum           100000   -3.395 (seg 7, off 35196, conv 4, s1 -3.315, fillers 9) | -3.428
+   ice_ortia.thngfth.oects.ies.dar.ctlmayerbmt.eapgdia.fwlj.juae.fwc.npbm.xel.ngas_te.ndcingu
+totient_cumsum         100000   -3.421 (seg 7, off 36563, conv 2, s1 -3.303, fillers 5) | -3.420
+   eleiahthd.uyjjf.eoaeyea._uf.flh.tjngiangniiuthc.nhnxn.uyiaoe.ythu.stheo.ufbx.ucy.i_thusl.e
+prime_indexed_primes   100000   -3.431 (seg 11, off 44284, conv 5, s1 -3.312, fillers 11) | -3.426
+   ontheo.oa.grtna.yjyx.iaobed.iem_hu.t_isr.iixpoeg.fnl._hr.xixaweaeeoh.woggsf_._ie.dtime.nex
+
+real	59m0.861s
+user	918m31.232s
+sys	0m31.222s

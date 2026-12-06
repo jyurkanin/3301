@@ -1,0 +1,22 @@
+red paragraph: corpus 15394..15445, 51 runes, doublets 0 (random expects 1.7), IoC 0.86
+  tpweoswbeothnhgjriadiathaieoaexleoeaiaajhrthpdjngogfeomchdotcurpn
+  words:tpweos wbeoth nhgj riadiathaieoaexl eoea iaaj hr thpdjngo gfeomc hdotc ur pn
+noise: random strings median -3.65, max of 20000 -3.33
+(skip totients)
+(skip fibonacci)
+TOP 15:
+  -3.451  shift 11 conv 0 atb                      dyoiaaooeiahuthreageoteohsfiaxaemiajeoseathghyteaewriialcthtwdcngyu
+  -3.451  shift 10 conv 2                          dyoiaaooeiahuthreageoteohsfiaxaemiajeoseathghyteaewriialcthtwdcngyu
+  -3.451  shift 18 conv 1 atb                      dyoiaaooeiahuthreageoteohsfiaxaemiajeoseathghyteaewriialcthtwdcngyu
+  -3.467  shift 4 conv 2                           blyngeytngthaaeiaoefgigthndnghmpngcgnoeaefthlioeeouiarngxeaaeiubeaofla
+  -3.467  shift 5 conv 0 atb                       blyngeytngthaaeiaoefgigthndnghmpngcgnoeaefthlioeeouiarngxeaaeiubeaofla
+  -3.467  shift 24 conv 1 atb                      blyngeytngthaaeiaoefgigthndnghmpngcgnoeaefthlioeeouiarngxeaaeiubeaofla
+  -3.487  shift 12 conv 1 atb                      fonrunearxwhiceoeoeexnggrlthaerbengcheoxooecapitryjhoepfjseoow
+  -3.487  shift 16 conv 2                          fonrunearxwhiceoeoeexnggrlthaerbengcheoxooecapitryjhoepfjseoow
+  -3.487  shift 17 conv 0 atb                      fonrunearxwhiceoeoeexnggrlthaerbengcheoxooecapitryjhoepfjseoow
+  -3.489  shift 12 conv 2 atb                      ofdeathdreaeaeaoeialxixejyeaeouweasxjiaalefiiahmoeteagngaimongblfae
+  -3.489  shift 13 conv 0                          ofdeathdreaeaeaoeialxixejyeaeouweasxjiaalefiiahmoeteagngaimongblfae
+  -3.489  shift 16 conv 1                          ofdeathdreaeaeaoeialxixejyeaeouweasxjiaalefiiahmoeteagngaimongblfae
+  -3.530  shift 19 conv 2                          ogeowreothwbijphsngaengbanwdceawlngahjsbgaehiatpmwfxjaetoxesgi
+  -3.530  shift 20 conv 0 atb                      ogeowreothwbijphsngaengbanwdceawlngahjsbgaehiatpmwfxjaetoxesgi
+  -3.530  shift 9 conv 1 atb                       ogeowreothwbijphsngaengbanwdceawlngahjsbgaehiatpmwfxjaetoxesgi

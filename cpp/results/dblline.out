@@ -1,0 +1,6 @@
+all: 86 doublets / 12939 (0.0066)
+  inside word             9633 adjacencies,  60 doublets (0.0062); expected at the overall rate 64.0; Poisson p(<=obs) 0.336
+  separator, same line    2721 adjacencies,  22 doublets (0.0081); expected at the overall rate 18.1; Poisson p(<=obs) 0.850
+  line break               537 adjacencies,   4 doublets (0.0074); expected at the overall rate 3.6; Poisson p(<=obs) 0.712
+  page break                48 adjacencies,   0 doublets (0.0000); expected at the overall rate 0.3; Poisson p(<=obs) 0.727
+line/page breaks that split a word (hyphen-free wraps): 388

@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 2448
+margin 0.077 {"stream":"n33_digits_60_3409933","seg":8,"unit":"word","conv":"add","offset":5300,"score":-3.848,"second":-3.924,"text":"eoiatagroeae|tlb|soeaae|yeamaetng|wmngeangta|peangxmwx|bdbx|oweaeaat|rishngagoe|r"}
+margin 0.072 {"stream":"n33_lcg_1033_3301_4294967296","seg":15,"unit":"word","conv":"sub+atbash","offset":3423,"score":-3.898,"second":-3.970,"text":"nsw|eonuut|xthift|ytngh|oedae|echaf|mlmh|oejthlaengseo|wsth|ofth|tunn|thrwfcfeo|c"}
+margin 0.069 {"stream":"n33_idxpow_1033_3409933","seg":12,"unit":"clause","conv":"beau+atbash","offset":9857,"score":-3.465,"second":-3.534,"text":"ghnnjheathngnduwhl|rmbpeuaajfjeoefroeoeteowhaegf|goesiapeomiaoeheorxoiasuwungoejia"}
+margin 0.064 {"stream":"n33_idxpow_1033_3409933","seg":14,"unit":"word","conv":"sub+atbash","offset":18002,"score":-3.867,"second":-3.931,"text":"gao|byijt|rnegtho|ubpfixd|sojy|pnw|oesbn|fst|ajiaj|nprungocg|hngeobeorot|riauu|pa"}
+margin 0.063 {"stream":"n33_digits_29_3409933","seg":12,"unit":"word","conv":"beau","offset":8264,"score":-3.877,"second":-3.940,"text":"ebpoeoel|sngn|poethym|yorjombe|yha|eun|mithgmei|rtheou|oejmnb|thtbbjboe|thwuorng|"}
+margin 0.061 {"stream":"n33_idxpow_1033_3409933","seg":8,"unit":"word","conv":"add","offset":9033,"score":-3.867,"second":-3.928,"text":"eoiatdndeong|tlb|soeaa|yeamameaae|wmngiaagx|peangpoeyr|bdtb|oweaiaiag|riswaxaee|r"}
+margin 0.060 {"stream":"n33_digits_29_3409933","seg":14,"unit":"word","conv":"add","offset":16449,"score":-3.865,"second":-3.925,"text":"blt|gentia|mgungeof|oeiagiarej|heohu|ongth|ufthe|fhea|earngt|xthsyoeffl|sdwithffeo"}
+margin 0.060 {"stream":"n33_lcg_3301_1033_65536","seg":14,"unit":"word","conv":"beau","offset":8470,"score":-3.888,"second":-3.948,"text":"oeww|rnxra|lngoeeait|bfboeeiad|thssm|fngj|niangth|fthea|jdthr|aeaehdftcd|artilbor"}
+margin 0.059 {"stream":"n33_lcg_3301_1033_4294967296","seg":13,"unit":"word","conv":"beau","offset":12331,"score":-3.800,"second":-3.858,"text":"had|woeblnleoa|woesth|efxxwlth|rym|imi|thae|defi|ithdaegjw|hhoetfjyb|nyteo|fic|sr"}
+margin 0.056 {"stream":"n33_digits_29_3409933","seg":12,"unit":"clause","conv":"add+atbash","offset":19973,"score":-3.469,"second":-3.525,"text":"ohawhrmngnfwcrtngi|cytoujdeawgcieodaehbjeobthaeoec|odeegfeaaeaeiarallthsnldobiue|"}

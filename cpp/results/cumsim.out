@@ -1,0 +1,4 @@
+observed unsolved: chi2 41.3 (28 bins less 1 -> ~27 under random)
+identity alphabets: chi2 79 (add) 111 (sub)
+random secret alphabets (300): chi2 min 19, 5% 34, median 56
+random key reference (50): chi2 median 28.1, 95% 40.4

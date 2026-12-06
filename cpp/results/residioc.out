@@ -1,0 +1,5 @@
+whole segments, all values: max residual IoC 1.0244 at lag 1, a = 1 | flat-key null max-of-840: median 1.0218, max 1.0237 (p 0.024)
+whole segments, value 0 excluded: max residual IoC 1.0023 at lag 29, a = 6 | flat-key null max-of-840: median 1.0024, max 1.0040 (p 0.610)
+within words, all values: max residual IoC 1.0268 at lag 6, a = 27 | flat-key null max-of-840: median 1.0265, max 1.0445 (p 0.463)
+within words, value 0 excluded: max residual IoC 1.0284 at lag 6, a = 27 | flat-key null max-of-840: median 1.0249, max 1.0385 (p 0.268)
+(English running key as residual: IoC ~1.045; English under a constant key: ~1.77)

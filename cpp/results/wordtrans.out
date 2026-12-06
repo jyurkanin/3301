@@ -1,0 +1,38 @@
+
+WT1b: pooled over segments
+  common column count K: pages best Z 3.28 at 45; null max median 3.39, 95% 4.24; p 0.581; plant (K = 13) Z 5.18 at 13
+  common row count R: pages best Z 2.28 at 14; null max median 2.70, 95% 3.47; p 0.900; plant (R = 40) Z 2.52 at 39
+
+WT1c: English neighbour-length LLR; lag 1 per segment: -0.4 -0.6 -2.1 +1.7 +1.5 -1.5 -0.1 -0.4; English 2,926 words lag 1: +9.4
+  common K: plant 7 -> Z 7.72 at 7
+  common K: plant 13 -> Z 7.75 at 13
+  common K: plant 40 -> Z 7.49 at 39
+  common K: pages best Z 2.47 at 12; null max median 3.30, 95% 3.97; p 0.995
+  common R: plant 7 -> Z 9.84 at 7
+  common R: plant 13 -> Z 7.46 at 13
+  common R: plant 40 -> Z 5.07 at 40
+  common R: pages best Z 3.58 at 92; null max median 3.67, 95% 4.30; p 0.602
+
+WT1d: per-segment LLR scan over all lags
+seg  words  pages best z (lag)  null median/95%  p     plant (K, R): z at lag
+  7    160   2.11 (  57)          2.23/2.97    0.642  (K 17, R 10): 2.07 at 9
+  8    259   2.20 (  61)          2.29/3.00    0.627  (K 69, R 4): 2.48 at 5
+  9    385   2.40 (  17)          2.51/3.13    0.647  (K 114, R 4): 2.83 at 30
+ 11    439   2.71 ( 102)          2.48/3.15    0.264  (K 16, R 28): 3.00 at 176
+ 12    227   2.60 (  14)          2.36/3.04    0.294  (K 52, R 5): 2.72 at 4
+ 13    352   2.98 (  76)          2.45/3.03    0.065  (K 100, R 4): 3.01 at 67
+ 14    357   2.68 (  49)          2.53/3.19    0.338  (K 68, R 6): 3.32 at 156
+ 15    747   2.77 ( 274)          2.77/3.31    0.498  (K 248, R 4): 3.77 at 3
+seg  words  best -z (lag)   null max-z median / 95% / max   p
+  7    160   2.51 (  67)      2.40 / 3.12 / 3.72          0.403
+  8    259   2.29 (  17)      2.52 / 3.16 / 3.58          0.736
+  9    385   2.79 (  84)      2.57 / 3.30 / 3.84          0.308
+ 11    439   2.67 ( 117)      2.68 / 3.36 / 3.96          0.557
+ 12    227   3.21 (  81)      2.44 / 3.29 / 3.91          0.065
+ 13    352   2.51 (  60)      2.53 / 3.32 / 3.79          0.532
+ 14    357   2.66 ( 112)      2.57 / 3.40 / 3.66          0.428
+ 15    747   2.68 ( 236)      2.89 / 3.64 / 4.38          0.706
+plant K=7 n=300 (R=43): best -z 3.00 at lag 74; lag-1 r -0.026
+plant K=7 n=600 (R=86): best -z 2.78 at lag 86; lag-1 r -0.070
+plant K=23 n=300 (R=14): best -z 2.05 at lag 13; lag-1 r -0.091
+plant K=23 n=600 (R=27): best -z 2.42 at lag 231; lag-1 r -0.045

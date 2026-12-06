@@ -1,0 +1,9 @@
+unsolved per segment:  s7 0.015 (160)  s8 -0.073 (259)  s9 0.108 (385)  s11 0.010 (439)  s12 -0.007 (227)  s13 -0.015 (352)  s14 -0.031 (357)  s15 -0.057 (747)
+unsolved overall -0.008, SE for n=2926 about 0.018
+English, 64 blocks of 2926 words: min -0.172 median -0.118 max -0.072
+English + one null in 40% of words: -0.113
+English + one null in 80% of words: -0.116
+English + 0-2 nulls per word: -0.105
+English, word order shuffled: 0.001
+English runes, random breaks: -0.001
+English, 50% of 1-2-rune words joined to next: -0.070, 2-rune share 12.8%, mean 4.60

@@ -1,0 +1,19 @@
+blob 336713 bytes; leading newlines 2; hex run 2..360 (358 digits)
+hex run decoded (nibbles swapped):
+----
+
+272     831     143     131     151
+663     991     031     023      81
+622     542      19     542     622
+81     023     031     991     663
+151     131     143     831     272
+----
+after the hex run: 336353 bytes, first 32: d9 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  entropy 7.121 bits/byte
+  as is: JPEG signature at 336350
+  as is: GZIP signature at 14965
+  nibble-swapped: GZIP signature at 47903
+  byte-reversed: JPEG signature at 0
+  byte-reversed: GZIP signature at 52902
+  reversed + nibble-swapped: GZIP signature at 114284
+  last 32 as is: 03 02 02 02 02 02 03 00 43 00 db ff 00 00 90 01 90 01 01 01 01 00 46 49 46 4a 10 00 e0 ff d8 ff

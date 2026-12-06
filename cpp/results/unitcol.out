@@ -1,0 +1,43 @@
+
+UC1b lines, empirical p (4,000 nulls): mean column IoC J=12 0.0065, J=24 0.0002; mean difference IoC J=12 0.2527, J=24 0.0027
+  j  lines  column IoC  p      | difference IoC  p
+   0  593   1.0906   0.0002  |  1.0052   0.8868
+   1  593   1.0270   0.0297  |  1.0232   0.4434
+   2  593   1.0052   0.3139  |  1.0111   0.7808
+   3  592   0.9859   0.8850  |  1.0358   0.1435
+   4  591   1.0018   0.4119  |  1.0184   0.5729
+   5  590   1.0006   0.4559  |  1.0189   0.5451
+   6  590   1.0089   0.2212  |  1.0420   0.0792
+   7  589   1.0013   0.4364  |  1.0317   0.2339
+   8  585   0.9865   0.8583  |  1.0303   0.2559
+   9  585   0.9988   0.5159  |  1.0458   0.0625
+  10  585   1.0076   0.2672  |  1.0096   0.7928
+  11  585   1.0071   0.2717  |  1.0210   0.4921
+  12  585   0.9903   0.7608  |  1.0051   0.8913
+  13  584   1.0177   0.0937  |  1.0321   0.2352
+  14  582   0.9995   0.4899  |  1.0355   0.1882
+  15  582   1.0062   0.2939  |  1.0128   0.7311
+  16  579   0.9932   0.6873  |  1.0199   0.5309
+  17  569   1.0181   0.0927  |  1.0027   0.9128
+  18  558   1.0094   0.2167  |  1.0207   0.5146
+  19  542   1.0021   0.4119  |  1.0470   0.0740
+  20  497   1.0061   0.3117  |  1.0010   0.8543
+  21  403   0.9881   0.7206  |  0.9915   0.8450
+  22  256   1.0386   0.0975  |  0.9880   0.6836
+  23  111   1.1971   0.0060  |  2.3116   0.0025
+line: 593 units, mean 21.8 runes
+  J 12: column IoC pages 1.0101 (null 1.0002, z  +2.7; plant z +204.1) | difference IoC pages 1.0244 (null 1.0220, z  +0.6; plant z +176.5)
+  J 24: column IoC pages 1.0161 (null 1.0005, z  +3.7; plant z   +9.8) | difference IoC pages 1.0734 (null 1.0215, z  +3.6; plant z   +1.0)
+  J 48: column IoC pages 1.0802 (null 0.9970, z  +2.0; plant z   +2.2) | difference IoC pages 1.0159 (null 1.0149, z  +0.0; plant z   +1.7)
+clause: 167 units, mean 77.5 runes
+  J 12: column IoC pages 0.9988 (null 1.0006, z  -0.1; plant z   +2.7) | difference IoC pages 0.9927 (null 1.0220, z  -2.0; plant z   -2.4)
+  J 24: column IoC pages 0.9999 (null 1.0007, z  -0.1; plant z  +15.2) | difference IoC pages 1.0078 (null 1.0207, z  -1.2; plant z   +4.8)
+  J 48: column IoC pages 1.0119 (null 0.9996, z  +1.3; plant z  +17.2) | difference IoC pages 1.0045 (null 1.0217, z  -1.9; plant z   +3.2)
+paragraph: 14 units, mean 924.8 runes
+  J 12: column IoC pages 0.7967 (null 1.0086, z  -1.3; plant z   +1.0) | difference IoC pages 0.8764 (null 1.0273, z  -0.9; plant z   -0.4)
+  J 24: column IoC pages 0.9029 (null 0.9992, z  -0.8; plant z   +2.0) | difference IoC pages 0.9295 (null 1.0203, z  -0.8; plant z   +1.8)
+  J 48: column IoC pages 0.9560 (null 0.9940, z  -0.5; plant z   +3.8) | difference IoC pages 0.9428 (null 1.0220, z  -1.0; plant z   +1.2)
+page: 56 units, mean 231.2 runes
+  J 12: column IoC pages 1.0357 (null 1.0024, z  +0.9; plant z   +4.6) | difference IoC pages 1.0451 (null 1.0233, z  +0.6; plant z   -0.6)
+  J 24: column IoC pages 1.0035 (null 0.9999, z  +0.1; plant z   +9.6) | difference IoC pages 1.0271 (null 1.0211, z  +0.2; plant z   +1.2)
+  J 48: column IoC pages 1.0467 (null 1.0005, z  +2.5; plant z   +7.0) | difference IoC pages 1.0392 (null 1.0197, z  +0.9; plant z   -2.3)

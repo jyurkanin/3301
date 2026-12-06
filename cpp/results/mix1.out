@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (336 jobs)
+{"stream":"primes","seg":13,"conv":1,"offset":123928,"gain":0.0175,"second":-0.0057,"mean":-0.0661,"sd":0.0113,"z":7.42}
+{"stream":"totient","seg":13,"conv":1,"offset":123928,"gain":0.0175,"second":-0.0057,"mean":-0.0661,"sd":0.0113,"z":7.42}
+{"stream":"primes_stride2","seg":11,"conv":0,"offset":197736,"gain":0.0098,"second":-0.0083,"mean":-0.0663,"sd":0.0113,"z":6.74}
+{"stream":"primes_stride2","seg":11,"conv":2,"offset":197736,"gain":0.0098,"second":-0.0083,"mean":-0.0663,"sd":0.0113,"z":6.74}
+{"stream":"n_times_prime","seg":14,"conv":2,"offset":62674,"gain":0.0085,"second":-0.0115,"mean":-0.0673,"sd":0.0113,"z":6.69}
+{"stream":"n_times_prime","seg":14,"conv":0,"offset":62674,"gain":0.0085,"second":-0.0115,"mean":-0.0673,"sd":0.0113,"z":6.69}
+{"stream":"sum_phi_n","seg":14,"conv":1,"offset":5279,"gain":0.0079,"second":0.0067,"mean":-0.0675,"sd":0.0113,"z":6.66}
+{"stream":"primes_stride2","seg":8,"conv":2,"offset":171664,"gain":0.0082,"second":0.0008,"mean":-0.0668,"sd":0.0113,"z":6.62}

@@ -1,0 +1,19 @@
+no key, each map mod 29 as runes:  GP sum -3.577  index sum -3.599  (index+1) sum -3.587  Atbash GP sum -3.601  position-weighted GP sum -3.591  first rune -3.610  last rune -3.599  length -3.773
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.550 | null median -3.548 max -3.539 | p 0.780
+  [columns ph4, index sum, restart/segment, S(w)-x(w-1)+k]
+  esfseigoriaoemwyhtsthgfoeyoegoldngwrllmjbuaehartsiangoetsaeowhgwethfesi
+== primes / totients from the c-th prime ==
+  best -3.559 | null median -3.555 max -3.546 | p 0.927
+  [totients from p(1311), (index+1) sum, continuous, S(w)-S(w-1)-k]
+  arabfngthfoechwbsudfyiaipaefngmwaeaeaengndueahoenoeiapxiungitmrxdnnmeothngjia
+== decimal digits of read orders ==
+  best -3.546 | null median -3.545 max -3.535 | p 0.659
+  [digits spiral1ccw rev ph31, position-weighted GP sum, restart/segment, total+k]
+  iiaeaoedaeingmcaeousywaeangxthaoeryeapaecodfthjwbenaejaswspthaeotryamnehiaw
+
+real	0m10.445s
+user	1m22.031s
+sys	0m0.046s

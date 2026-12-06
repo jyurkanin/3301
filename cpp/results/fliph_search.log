@@ -1,0 +1,59 @@
+segments flipped (h)
+corpus 15933 runes, 18 segments; english 758518 runes
+stream e29 ready
+stream gfib_blocks ready
+stream gfib_pstep_cyc ready
+stream inv1033 ready
+stream inv3301 ready
+stream lp_sha_b60_chain ready
+stream lp_sha_hash_chain ready
+stream lp_sha_hash_ctr ready
+stream lp_sha_hex_chain ready
+stream lp_text ready
+stream lp_text_gp ready
+stream n_times_prime ready
+stream phi_n ready
+stream pi29 ready
+stream prime_cumsum ready
+stream prime_indexed_primes ready
+stream primes_stride2 ready
+stream primes_stride3 ready
+stream sigma_n ready
+stream sum_phi_n ready
+stream totient_cumsum ready
+7056 jobs, 56 starts, 8 threads
+200/7056 0s
+400/7056 1s
+600/7056 1s
+800/7056 2s
+1000/7056 2s
+1200/7056 3s
+1400/7056 3s
+1600/7056 4s
+1800/7056 4s
+2000/7056 5s
+2200/7056 5s
+2400/7056 6s
+2600/7056 6s
+2800/7056 7s
+3000/7056 7s
+3200/7056 8s
+3400/7056 8s
+3600/7056 8s
+3800/7056 9s
+4000/7056 9s
+4200/7056 10s
+4400/7056 10s
+4600/7056 11s
+4800/7056 11s
+5000/7056 12s
+5200/7056 12s
+5400/7056 13s
+5600/7056 13s
+5800/7056 14s
+6000/7056 14s
+6200/7056 15s
+6400/7056 15s
+6600/7056 16s
+6800/7056 16s
+7000/7056 16s

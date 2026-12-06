@@ -1,0 +1,13 @@
+plant Java Random(word.hashCode()) seed 227249 conv 0 -> -2.252 [seed 227249, window 0, conv 0, stage1 -3.219] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is_.no_t.in._uain.that_.the.far_mer
+
+seeds 0..2^22, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+Java Random(word.hashCode()) best -3.425 [seed 3515, window 0, conv 0, stage1 -3.287 = "beccaria", seg 7]
+   lgr_atsm.i_nmi.cgaf.eael.aeeah.naacfnghbreath.hxoboe.ysgp.ban.usc.saoej.yo_.umu_st.thppnth
+227298 seed strings; key words for "hello": 18; Java "hello".hashCode() = 99162322 (JDK gives 99162322)
+plant Java Random(word.hashCode()) seed 227249 conv 0 -> -2.252 [seed 227249, window 0, conv 0, stage1 -3.219] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is_.no_t.in._uain.that_.the.far_mer
+
+seeds 0..2^22, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+Java Random(word.hashCode()) best -3.420 [seed 1062, window 16, conv 3, stage1 -3.264 = "alemeth", seg 32]
+   yi._n.th_e.d_eh.jf.lxltyoewg.flmueye.didi.oeo.dfj.sg.d_r.x_mdos.tp.ol.laecfoeaeu.leanri.sc

@@ -1,0 +1,6 @@
+unsolved cipher   lag-5 equality: 102 of 2073 pairs = 4.92%, expected from own rune frequencies 71.7 (3.46%), excess +30.3, z 3.58; top: s->s +8.6 p->p +4.8 a->a +3.8 n->n +3.5 ng->ng +3.1 th->th +2.8
+unsolved cipher   lag-6 map 24-2c: 77 of 1267 pairs = 6.08%, expected from own rune frequencies 43.6 (3.44%), excess +33.4, z 5.06; top: w->i +4.9 t->ng +3.5 th->l +3.1 o->e +3.1 r->t +2.6 ae->o +2.5
+solved plaintext  lag-5 equality: 30 of 402 pairs = 7.46%, expected from own rune frequencies 25.2 (6.27%), excess +4.8, z 0.96; top: e->e +8.0 t->t +3.2 o->o +1.8 g->g +1.0 n->n +0.2 u->u +0.0
+solved plaintext  lag-6 map 24-2c: 10 of 232 pairs = 4.31%, expected from own rune frequencies 11.1 (4.78%), excess -1.1, z -0.32; top: n->g +1.8 i->r +1.0 t->ng +0.7 ia->ea +0.0 ae->o +0.0 d->w +0.0
+English (all)     lag-5 equality: 5862 of 102091 pairs = 5.74%, expected from own rune frequencies 5909.8 (5.79%), excess -47.8, z -0.62; top: e->e +234.7 s->s +218.3 p->p +60.4 w->w +52.3 u->u +45.8 i->i +41.4
+English (all)     lag-6 map 24-2c: 3288 of 61439 pairs = 5.35%, expected from own rune frequencies 2760.2 (4.49%), excess +527.8, z 10.05; top: o->e +355.3 m->s +278.3 n->g +40.3 s->d +7.4 t->ng +5.0 y->u +3.8

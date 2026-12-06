@@ -1,0 +1,299 @@
+corpus 15933 runes, 18 segments; english 758518 runes
+stream mul2:prime_cumsum ready
+stream mul3:prime_cumsum ready
+stream mul4:prime_cumsum ready
+stream mul5:prime_cumsum ready
+stream mul6:prime_cumsum ready
+stream mul7:prime_cumsum ready
+stream mul8:prime_cumsum ready
+stream mul9:prime_cumsum ready
+stream mul10:prime_cumsum ready
+stream mul11:prime_cumsum ready
+stream mul12:prime_cumsum ready
+stream mul13:prime_cumsum ready
+stream mul14:prime_cumsum ready
+stream mul15:prime_cumsum ready
+stream mul16:prime_cumsum ready
+stream mul17:prime_cumsum ready
+stream mul18:prime_cumsum ready
+stream mul19:prime_cumsum ready
+stream mul20:prime_cumsum ready
+stream mul21:prime_cumsum ready
+stream mul22:prime_cumsum ready
+stream mul23:prime_cumsum ready
+stream mul24:prime_cumsum ready
+stream mul25:prime_cumsum ready
+stream mul26:prime_cumsum ready
+stream mul27:prime_cumsum ready
+stream mul28:prime_cumsum ready
+stream mul5:phi_n ready
+stream mul6:phi_n ready
+stream mul7:phi_n ready
+stream mul8:phi_n ready
+stream mul12:phi_n ready
+stream mul17:phi_n ready
+stream mul21:phi_n ready
+stream mul22:phi_n ready
+stream mul23:phi_n ready
+stream mul24:phi_n ready
+stream mul4:sigma_n ready
+stream mul7:sigma_n ready
+stream mul22:sigma_n ready
+stream mul25:sigma_n ready
+stream mul28:sigma_n ready
+stream mul2:prime_indexed_primes ready
+stream mul3:prime_indexed_primes ready
+stream mul4:prime_indexed_primes ready
+stream mul5:prime_indexed_primes ready
+stream mul6:prime_indexed_primes ready
+stream mul7:prime_indexed_primes ready
+stream mul8:prime_indexed_primes ready
+stream mul9:prime_indexed_primes ready
+stream mul10:prime_indexed_primes ready
+stream mul11:prime_indexed_primes ready
+stream mul12:prime_indexed_primes ready
+stream mul13:prime_indexed_primes ready
+stream mul14:prime_indexed_primes ready
+stream mul15:prime_indexed_primes ready
+stream mul16:prime_indexed_primes ready
+stream mul17:prime_indexed_primes ready
+stream mul18:prime_indexed_primes ready
+stream mul19:prime_indexed_primes ready
+stream mul20:prime_indexed_primes ready
+stream mul21:prime_indexed_primes ready
+stream mul22:prime_indexed_primes ready
+stream mul23:prime_indexed_primes ready
+stream mul24:prime_indexed_primes ready
+stream mul25:prime_indexed_primes ready
+stream mul26:prime_indexed_primes ready
+stream mul27:prime_indexed_primes ready
+stream mul28:prime_indexed_primes ready
+stream mul8:primes_stride2 ready
+stream mul21:primes_stride2 ready
+stream mul2:sum_phi_n ready
+stream mul4:sum_phi_n ready
+stream mul5:sum_phi_n ready
+stream mul6:sum_phi_n ready
+stream mul8:sum_phi_n ready
+stream mul9:sum_phi_n ready
+stream mul13:sum_phi_n ready
+stream mul16:sum_phi_n ready
+stream mul20:sum_phi_n ready
+stream mul21:sum_phi_n ready
+stream mul23:sum_phi_n ready
+stream mul24:sum_phi_n ready
+stream mul25:sum_phi_n ready
+stream mul27:sum_phi_n ready
+stream mul2:totient_cumsum ready
+stream mul3:totient_cumsum ready
+stream mul5:totient_cumsum ready
+stream mul6:totient_cumsum ready
+stream mul7:totient_cumsum ready
+stream mul8:totient_cumsum ready
+stream mul9:totient_cumsum ready
+stream mul10:totient_cumsum ready
+stream mul11:totient_cumsum ready
+stream mul12:totient_cumsum ready
+stream mul13:totient_cumsum ready
+stream mul14:totient_cumsum ready
+stream mul15:totient_cumsum ready
+stream mul16:totient_cumsum ready
+stream mul17:totient_cumsum ready
+stream mul18:totient_cumsum ready
+stream mul19:totient_cumsum ready
+stream mul20:totient_cumsum ready
+stream mul21:totient_cumsum ready
+stream mul22:totient_cumsum ready
+stream mul23:totient_cumsum ready
+stream mul24:totient_cumsum ready
+stream mul25:totient_cumsum ready
+stream mul26:totient_cumsum ready
+stream mul27:totient_cumsum ready
+stream mul28:totient_cumsum ready
+37296 jobs, 56 starts, 14 threads
+200/37296 0s
+400/37296 0s
+600/37296 1s
+800/37296 1s
+1000/37296 1s
+1200/37296 1s
+1400/37296 2s
+1600/37296 2s
+1800/37296 2s
+2000/37296 2s
+2200/37296 3s
+2400/37296 3s
+2600/37296 3s
+2800/37296 3s
+3000/37296 4s
+3200/37296 4s
+3400/37296 4s
+3600/37296 4s
+3800/37296 4s
+4000/37296 5s
+4200/37296 5s
+4400/37296 5s
+4600/37296 5s
+4800/37296 6s
+5000/37296 6s
+5200/37296 6s
+5400/37296 6s
+5600/37296 6s
+5800/37296 7s
+6000/37296 7s
+6200/37296 7s
+6400/37296 7s
+6600/37296 8s
+6800/37296 8s
+7000/37296 8s
+7200/37296 8s
+7400/37296 9s
+7600/37296 9s
+7800/37296 9s
+8000/37296 9s
+8200/37296 9s
+8400/37296 10s
+8600/37296 10s
+8800/37296 10s
+9000/37296 10s
+9200/37296 11s
+9400/37296 11s
+9600/37296 11s
+9800/37296 11s
+10000/37296 12s
+10200/37296 12s
+10400/37296 12s
+10600/37296 12s
+10800/37296 12s
+11000/37296 13s
+11200/37296 13s
+11400/37296 13s
+11600/37296 13s
+11800/37296 14s
+12000/37296 14s
+12200/37296 14s
+12400/37296 14s
+12600/37296 14s
+12800/37296 15s
+13000/37296 15s
+13200/37296 15s
+13400/37296 15s
+13600/37296 16s
+13800/37296 16s
+14000/37296 16s
+14200/37296 16s
+14400/37296 17s
+14600/37296 17s
+14800/37296 17s
+15000/37296 17s
+15200/37296 17s
+15400/37296 18s
+15600/37296 18s
+15800/37296 18s
+16000/37296 18s
+16200/37296 19s
+16400/37296 19s
+16600/37296 19s
+16800/37296 19s
+17000/37296 20s
+17200/37296 20s
+17400/37296 20s
+17600/37296 20s
+17800/37296 20s
+18000/37296 21s
+18200/37296 21s
+18400/37296 21s
+18600/37296 21s
+18800/37296 22s
+19000/37296 22s
+19200/37296 22s
+19400/37296 22s
+19600/37296 23s
+19800/37296 23s
+20000/37296 23s
+20200/37296 23s
+20400/37296 23s
+20600/37296 24s
+20800/37296 24s
+21000/37296 24s
+21200/37296 24s
+21400/37296 25s
+21600/37296 25s
+21800/37296 25s
+22000/37296 25s
+22200/37296 26s
+22400/37296 26s
+22600/37296 26s
+22800/37296 26s
+23000/37296 27s
+23200/37296 27s
+23400/37296 27s
+23600/37296 27s
+23800/37296 27s
+24000/37296 28s
+24200/37296 28s
+24400/37296 28s
+24600/37296 28s
+24800/37296 29s
+25000/37296 29s
+25200/37296 29s
+25400/37296 29s
+25600/37296 30s
+25800/37296 30s
+26000/37296 30s
+26200/37296 30s
+26400/37296 30s
+26600/37296 31s
+26800/37296 31s
+27000/37296 31s
+27200/37296 31s
+27400/37296 32s
+27600/37296 32s
+27800/37296 32s
+28000/37296 32s
+28200/37296 32s
+28400/37296 33s
+28600/37296 33s
+28800/37296 33s
+29000/37296 33s
+29200/37296 34s
+29400/37296 34s
+29600/37296 34s
+29800/37296 34s
+30000/37296 35s
+30200/37296 35s
+30400/37296 35s
+30600/37296 35s
+30800/37296 35s
+31000/37296 36s
+31200/37296 36s
+31400/37296 36s
+31600/37296 36s
+31800/37296 37s
+32000/37296 37s
+32200/37296 37s
+32400/37296 37s
+32600/37296 37s
+32800/37296 38s
+33000/37296 38s
+33200/37296 38s
+33400/37296 38s
+33600/37296 39s
+33800/37296 39s
+34000/37296 39s
+34200/37296 39s
+34400/37296 40s
+34600/37296 40s
+34800/37296 40s
+35000/37296 40s
+35200/37296 40s
+35400/37296 41s
+35600/37296 41s
+35800/37296 41s
+36000/37296 41s
+36200/37296 42s
+36400/37296 42s
+36600/37296 42s
+36800/37296 42s
+37000/37296 42s
+37200/37296 43s

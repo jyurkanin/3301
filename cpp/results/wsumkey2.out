@@ -1,0 +1,40 @@
+
+== P primes from the c-th prime ==
+  runes (mod 29) 4-gram        square -3.5652 | null median -3.5634, max -3.5525 | p 0.697   [primes from p(966), GP sums, continuous, S+K, mod 29]
+  letters (mod 26) IoC         square 1.0060 | null median 1.0070, max 1.0121 | p 0.796   [primes from p(312), index sums, restart per segment, S-K, mod 26]
+  ASCII letter share           square 0.2322 | null median 0.2268, max 0.2360 | p 0.065   [primes from p(1311), index sums, continuous, K-S, mod 256]
+  English word-number loglik   square -9.7151 | null median -9.7030, max -9.6181 | p 0.756   [primes from p(204), GP sums, restart per segment, K-S, mod 1033]
+
+== T totients from the c-th prime (An End method) ==
+  runes (mod 29) 4-gram        square -3.5638 | null median -3.5638, max -3.5511 | p 0.502   [totients from p(204), GP sums, restart per segment, S^K, mod 29]
+  letters (mod 26) IoC         square 1.0060 | null median 1.0075, max 1.0121 | p 0.841   [totients from p(312), index sums, restart per segment, S-K, mod 26]
+  ASCII letter share           square 0.2281 | null median 0.2268, max 0.2391 | p 0.368   [totients from p(278), GP sums, continuous, S+K, mod 256]
+  English word-number loglik   square -9.6497 | null median -9.7019, max -9.6497 | p 0.010   [totients from p(204), GP sums, restart per segment, K-S, mod 1033]
+
+== E every c-th prime ==
+  runes (mod 29) 4-gram        square -3.5689 | null median -3.5636, max -3.5529 | p 0.925   [every 1311-th prime, index sums, continuous, S+K, mod 29]
+  letters (mod 26) IoC         square 1.0065 | null median 1.0070, max 1.0113 | p 0.731   [every 809-th prime, index sums, continuous, S^K, mod 26]
+  ASCII letter share           square 0.2357 | null median 0.2316, max 0.2452 | p 0.209   [every 966-th prime, index sums, restart per segment, S-K, mod 256]
+  English word-number loglik   square -9.6235 | null median -9.7071, max -9.5434 | p 0.065   [every 934-th prime, GP sums, restart per segment, K-S, mod 1033]
+
+== M multiples of c ==
+  runes (mod 29) 4-gram        square -3.5614 | null median -3.5637, max -3.5490 | p 0.433   [multiples of 434, index sums, restart per segment, K-S, mod 29]
+  letters (mod 26) IoC         square 1.0080 | null median 1.0080, max 1.0109 | p 0.682   [multiples of 934, GP sums, continuous, S+K, mod 26]
+  ASCII letter share           square 0.2254 | null median 0.2268, max 0.2906 | p 0.801   [multiples of 620, index sums, continuous, S^K, mod 256]
+  English word-number loglik   square -9.8302 | null median -9.7947, max -5.2577 | p 0.930   [multiples of 809, GP sums, continuous, S-K, mod 1033]
+
+== C running totals of read orders ==
+  runes (mod 29) 4-gram        square -3.5560 | null median -3.5511, max -3.5352 | p 0.965   [running total of rows, phase 1, GP sums, continuous, S^K, mod 29]
+  letters (mod 26) IoC         square 1.0102 | null median 1.0118, max 1.0199 | p 0.950   [running total of spiral 0ccw, phase 2, GP sums, continuous, S-K, mod 26]
+  ASCII letter share           square 0.2326 | null median 0.2363, max 0.3388 | p 0.950   [running total of columns, phase 21, GP sums, continuous, S+K, mod 256]
+  English word-number loglik   square -9.3874 | null median -9.1973, max -8.8576 | p 0.980   [running total of spiral 1cw reversed, phase 21, GP sums, restart per segment, S-K, mod 1033]
+
+== D decimal digits of read orders ==
+  runes (mod 29) 4-gram        square -3.5538 | null median -3.5490, max -3.5395 | p 1.000   [digits of spiral 0cw, phase 19, GP sums, continuous, K-S, mod 29]
+  letters (mod 26) IoC         square 1.0120 | null median 1.0136, max 1.0186 | p 0.945   [digits of spiral 1ccw, phase 47, index sums, continuous, S^K, mod 26]
+  ASCII letter share           square 0.3354 | null median 0.3371, max 0.3453 | p 0.881   [digits of diagonals, phase 5, index sums, restart per segment, S+K, mod 256]
+  English word-number loglik   square -5.2389 | null median -5.2335, max -5.2201 | p 0.950   [digits of 13 distinct reversed, phase 6, index sums, restart per segment, S+K, mod 1033]
+
+real	0m51.759s
+user	6m44.136s
+sys	0m0.296s

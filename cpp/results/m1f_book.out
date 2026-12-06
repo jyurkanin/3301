@@ -1,0 +1,13 @@
+TOP 8 by z of best offset vs all offsets (144 jobs)
+{"stream":"lp_plain_gpsum","seg":15,"conv":2,"offset":2279,"gain":-0.0996,"second":-0.0996,"mean":-0.1645,"sd":0.0188,"z":3.45}
+{"stream":"lp_plain_gpsum","seg":15,"conv":0,"offset":2279,"gain":-0.0996,"second":-0.0996,"mean":-0.1645,"sd":0.0188,"z":3.45}
+{"stream":"lp_plain","seg":8,"conv":1,"offset":2371,"gain":-0.0970,"second":-0.0970,"mean":-0.1608,"sd":0.0186,"z":3.44}
+{"stream":"lp_plain","seg":7,"conv":1,"offset":2680,"gain":-0.0989,"second":-0.0989,"mean":-0.1635,"sd":0.0189,"z":3.41}
+{"stream":"lp_plain_gpsum","seg":12,"conv":1,"offset":274,"gain":-0.1017,"second":-0.1017,"mean":-0.1657,"sd":0.0188,"z":3.41}
+{"stream":"lp_plain","seg":11,"conv":1,"offset":1448,"gain":-0.1021,"second":-0.1021,"mean":-0.1647,"sd":0.0185,"z":3.38}
+{"stream":"lp_plain_gp","seg":14,"conv":1,"offset":2324,"gain":-0.1024,"second":-0.1024,"mean":-0.1640,"sd":0.0184,"z":3.35}
+{"stream":"lp_plain_gp","seg":7,"conv":1,"offset":2303,"gain":-0.1014,"second":-0.1014,"mean":-0.1653,"sd":0.0192,"z":3.33}
+
+real	11m47.283s
+user	91m51.361s
+sys	0m1.862s

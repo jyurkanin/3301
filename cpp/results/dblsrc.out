@@ -1,0 +1,24 @@
+
+DS1b: within-word doublets per word by cipher word length
+  len  words  pages   E56 rate  HF rate
+   1      99   0 (0.000)  0.000    0.000
+   2     465   1 (0.002)  0.008    0.000
+   3     726  10 (0.014)  0.013    0.020
+   4     513  12 (0.023)  0.020    0.023
+   5     317   7 (0.022)  0.027    0.028
+   6     252   7 (0.028)  0.035    0.028
+   7     214   7 (0.033)  0.043    0.031
+   8     159  10 (0.063)  0.047    0.032
+   9      77   2 (0.026)  0.057    0.029
+  10      51   3 (0.059)  0.067    0.033
+  11      28   0 (0.000)  0.071    0.035
+  12      18   4 (0.222)  0.075    0.042
+  13       4   0 (0.000)  0.089    0.023
+  14       3   0 (0.000)  0.107    0.028
+  total doublets: pages 63; E56 expects 69.3, HF 59.9; log-likelihood HF - E56 = -19.86
+pages: lag1 86/12939 (0.0066), lag2 441/12931 (0.0341), lag3 439/12923 (0.0340)
+E56 (q 0.81, fillers 9.1%, checked)          lag1 0.0068  lag2 0.0352 (+-0.0017; pages z -0.6)  lag3 0.0344
+HF (perfect repair, fillers 10.5% unchecked) lag1 0.0069  lag2 0.0324 (+-0.0015; pages z +1.1)  lag3 0.0342
+HF at the E56 filler rate (9.1%)             lag1 0.0060  lag2 0.0329 (+-0.0016; pages z +0.7)  lag3 0.0345
+no rule (iid uniform)                        lag1 0.0344  lag2 0.0344 (+-0.0016; pages z -0.2)  lag3 0.0345
+seg 14 page 50 pos 11427: e.sux.soel.jn.peob.[thth]iaelsngjjia.oeheou

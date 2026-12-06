@@ -1,0 +1,26 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+pages mode: key restarts at each of 52 page starts (attempts PRNG2; the seg column below is the page number)
+check: Python random.seed(0); random() = 0.8444218515250481 (gives 0.8444218515250481); numpy seed 0 randint(10, size=5) = 5 0 3 3 7 (gives 5 0 3 3 7)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant Java Random.nextInt(29)      seed 653511 conv 0 -> -2.228 [seed 653511, window 0, conv 0, stage1 -3.206] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is_.no_t.in._uain.that_.the.far_mer
+plant MSVC rand() % 29             seed 265204 conv 2 -> -2.271 [seed 265204, window 0, conv 2, stage1 -3.164] OK
+   w_ater._tried.tho_ugh.it_.is_._the.coldest.that.i.cnow.o_f.in.summer.w_hen.besid
+plant Python 2 randrange(29)       seed 631482 conv 3 -> -2.471 [seed 631482, window 0, conv 3, stage1 -3.155] OK
+   foolishly.d_riue.a.nail_.in_to._there.lath_.aand.plasterng.such.a.dred.would.c_e
+plant numpy RandomState.randint(29) seed 839340 conv 2 -> -2.361 [seed 839340, window 0, conv 2, stage1 -3.256] OK
+   _as.what._are.called.the._means.a_re.increased._the.best.th_ng.a.man.ca_n.do.f_o
+
+seeds 0..2^20, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+Java Random.nextInt(29)      best -3.440 [seed 998481, window 37, conv 1, stage1 -3.237, seg 54]
+   ou.r.cpnaoe.eaou.hcdoyeo.rjyye.cciw._rit.bethyp_eax.eahraae.maeb._obaengg.ngthngsi_n.yfeu.
+MSVC rand() % 29             best -3.408 [seed 869266, window 49, conv 3, stage1 -3.242, seg 67]
+   t._o._tretcsr.seaaomew.ro_.beh_im.a.heia.nbw.tti_.mesay.eods.aeoe.u.yxeopgfg.iw.hgwu.gxnxc
+Python 2 randrange(29)       best -3.435 [seed 643027, window 36, conv 5, stage1 -3.241, seg 53]
+   mstaen.in_ume.c_.ir_w.artyeoweoxfeo.lbx.eura.ryf.plsmdioecaefia.thjmbj.cioe.ongueoiu.dosx.
+numpy RandomState.randint(29) best -3.386 [seed 883842, window 2, conv 3, stage1 -3.243, seg 17]
+   o_.n._th.emsince.tra.ueeiaus.dxsu_oae.bngd.peaiaoem.eongaet.ob_ebgx.geawogpyoebeo.ccdlrcp.
+
+real	56m37.068s
+user	901m5.306s
+sys	0m2.679s

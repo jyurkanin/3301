@@ -1,0 +1,8 @@
+plain text key: stage-1 recall at K=20/100/500: window 120 runes 30/30/30 of 30, window 200 runes 30/30/30 of 30; stage 2 reads the true key (>-2.8): 30 of 30
+running-sum key: stage-1 recall at K=20/100/500: window 120 runes 30/30/30 of 30, window 200 runes 30/30/30 of 30; stage 2 reads the true key (>-2.8): 30 of 30
+
+real	19m19.353s
+user	150m52.500s
+sys	0m1.364s
+
+[exited with code 0]

@@ -1,0 +1,42 @@
+block starts on transcription page 64 (unsolved page 49), (the file header contains one extra % sign, subtracted)
+block: 256 tokens, 32 text rows, 2 page breaks inside
+
+WHOLE BLOCK as one number:
+  bytes, base 256, first byte most significant          2048 bits  not prime (small factors: 2 2 2 2 5)
+  bytes, base 256, last byte most significant           2047 bits  not prime (small factors: 5 5)
+  512 base-60 digits as one base-60 number              3021 bits  not prime (small factors: 2 2 2 2 2 5)
+  same, digits reversed                                 3023 bits  not prime (small factors: 3)
+  tokens as base-3600 digits (= base-60 pairs)          3021 bits  not prime (small factors: 2 2 2 2 2 5)
+  byte values written in decimal, concatenated          2204 bits  not prime (small factors: 2 2 5)
+  same, reversed order                                  2206 bits  not prime (small factors: none <= 13)
+  byte values as 3-digit decimal, concatenated          2549 bits  not prime (small factors: 2 2 2 5)
+  complemented bytes (255 - b), base 256                2046 bits  not prime (small factors: 5)
+  all 2048 bits reversed                                2044 bits  not prime (small factors: none <= 13)
+  bytes base 256, minus 1                               2048 bits  not prime (small factors: none <= 13)
+  bytes base 256, plus 1                                2048 bits  not prime (small factors: 3 3)
+  distance to the next prime above (base 256): 629 (typical gap ~ ln N = 1419)
+
+PIECES:
+  1 of 32 text rows (8 bytes = 64-bit numbers) are prime; random odd/even 64-bit numbers: ~0.7 expected
+  page part 1 (80 bytes), base 256                       640 bits  not prime (small factors: 2 3)
+  page part 2 (104 bytes), base 256                      832 bits  not prime (small factors: 3 5 5 5 13)
+  page part 3 (72 bytes), base 256                       576 bits  not prime (small factors: 2 2 2 2)
+  quarter 1 (64 bytes = 512 bits), base 256              512 bits  not prime (small factors: 3 3 5)
+  quarter 2 (64 bytes = 512 bits), base 256              511 bits  not prime (small factors: 7 11)
+  quarter 3 (64 bytes = 512 bits), base 256              512 bits  not prime (small factors: 3)
+  quarter 4 (64 bytes = 512 bits), base 256              504 bits  not prime (small factors: 2 2 2 2 7)
+  half 1 (128 bytes = 1024 bits), base 256              1024 bits  not prime (small factors: 13)
+  half 2 (128 bytes = 1024 bits), base 256              1024 bits  not prime (small factors: 2 2 2 2)
+
+WORDS in the unsolved text (word = run of runes between separators):
+  segment  7:  160 words,   729 runes
+  segment  8:  259 words,  1145 runes
+  segment  9:  385 words,  1729 runes
+  segment 10:    2 words,     9 runes
+  segment 11:  439 words,  1894 runes
+  segment 12:  227 words,  1021 runes
+  segment 13:  352 words,  1524 runes
+  segment 14:  357 words,  1589 runes
+  segment 15:  747 words,  3316 runes
+  TOTAL: 2928 words, 12956 runes (mean 4.42)
+  page breaks that fall inside a word (rune on both sides, no separator): 32 -> 2896 words if those are joined

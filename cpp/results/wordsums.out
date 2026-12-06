@@ -1,0 +1,31 @@
+
+unsolved cipher (2928 words). Null: same runes re-dealt into the same word lengths.
+  share of prime sums                  0.2114   null   0.2102 ± 0.0065   z  +0.19   p(two-sided) 0.869
+  share of emirp sums                  0.0471   null   0.0511 ± 0.0038   z  -1.04   p(two-sided) 0.306
+  sums mod 29: chi-square (28 df)     23.8593   null  29.8156 ± 7.9627   z  -0.75   p(two-sided) 0.464
+  sums mod 29: IoC (x29)               0.9986   null   1.0006 ± 0.0027   z  -0.75   p(two-sided) 0.464
+  sums mod 29 as runes: 4-gram        -3.5767   null  -3.5959 ± 0.0116   z  +1.66   p(two-sided) 0.106
+  first 30 sums: 347 315 160 122 41 563 183 220 133 83 326 193 242 618 126 64 67 185 267 234 524 64 290 150 149 44 119 48 291 302 
+  as runes (sum mod 29): eaaesgeoeonbbaewminignjgththgfcrsomueotheodwjubmcoe
+
+solved cipher (743 words). Null: same runes re-dealt into the same word lengths.
+  share of prime sums                  0.1696   null   0.1939 ± 0.0121   z  -2.00   p(two-sided) 0.064
+  share of emirp sums                  0.0390   null   0.0480 ± 0.0076   z  -1.19   p(two-sided) 0.290
+  sums mod 29: chi-square (28 df)     81.3728   null  29.9008 ± 8.1560   z  +6.31   p(two-sided) 0.002
+  sums mod 29: IoC (x29)               1.0719   null   1.0026 ± 0.0110   z  +6.31   p(two-sided) 0.002
+  sums mod 29 as runes: 4-gram        -3.5999   null  -3.5989 ± 0.0227   z  -0.04   p(two-sided) 0.971
+  first 30 sums: 11 277 327 294 336 213 328 292 204 213 340 142 68 276 156 134 521 260 310 348 548 310 118 114 213 152 198 223 213 328 
+  as runes (sum mod 29): jthrbinthuingyisjeeaealfylthiaiwalinaeithiiexah
+
+solved plaintext (743 words). Null: same runes re-dealt into the same word lengths.
+  share of prime sums                  0.1871   null   0.1978 ± 0.0117   z  -0.92   p(two-sided) 0.388
+  share of emirp sums                  0.0861   null   0.0531 ± 0.0080   z  +4.10   p(two-sided) 0.002
+  sums mod 29: chi-square (28 df)    262.3984   null  32.4799 ± 8.5650   z +26.84   p(two-sided) 0.002
+  sums mod 29: IoC (x29)               1.3159   null   1.0060 ± 0.0115   z +26.84   p(two-sided) 0.002
+  sums mod 29 as runes: 4-gram        -3.5525   null  -3.6022 ± 0.0222   z  +2.24   p(two-sided) 0.022
+  first 30 sums: 97 235 369 120 91 89 88 296 198 113 68 66 128 140 238 72 381 151 124 78 442 124 203 96 95 246 18 279 89 88 
+  as runes (sum mod 29): iongrrthugayiheoagxrghlwhfnhxeethuexmseawxceia
+
+SQUARES, cells mod 29 as runes (row order):
+  1033 square: j.oe.oe.s.g | e.ae.x.u.e | d.p.r.p.d | e.u.x.ae.e | g.s.oe.oe.j | 
+  3301 square: ea.g.oe.b.n | u.f.g.m.ia | b.j.y.j.b | ia.m.g.f.u | n.b.oe.g.ea | 

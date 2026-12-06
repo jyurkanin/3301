@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 576
+margin 0.074 {"stream":"pi29","seg":14,"unit":"word","conv":"sub","offset":15560,"score":-3.870,"second":-3.944,"text":"blth|geaxy|mgtmjh|oeiangaeoyea|heodea|owf|ufbt|fhea|earwx|xthobxmfeo|sdaudethth|m"}
+margin 0.067 {"stream":"e29","seg":7,"unit":"clause","conv":"sub+atbash","offset":8355,"score":-3.461,"second":-3.529,"text":"ybeojghgsjmspf|ixaeeotjeobxatianoesbbeojgxeth|sswmlngxroeppoehirlhgjieaosh|mucoey"}
+margin 0.063 {"stream":"pi29","seg":12,"unit":"line","conv":"add","offset":2819,"score":-3.510,"second":-3.573,"text":"huciaiawhulhriaoeialthethix|lpbcrrytheufxdjwpt|eapeaiwaeeoahmbhhfsxr|ufaaecmmnggt"}
+margin 0.052 {"stream":"e29","seg":13,"unit":"word","conv":"beau+atbash","offset":19006,"score":-3.826,"second":-3.878,"text":"eoui|potxenaee|poeo|thaemllng|teax|igd|eus|ywra|idinngeu|eofseoaiwu|jeaboe|fil|cng"}
+margin 0.045 {"stream":"pi29","seg":11,"unit":"word","conv":"add+atbash","offset":6458,"score":-3.907,"second":-3.953,"text":"nathm|eotweaia|mape|wfeoead|eamntgn|oyorc|wjaeyja|lue|abm|twxytoeof|psgtxdw|ydea|"}
+margin 0.041 {"stream":"pi29","seg":14,"unit":"line","conv":"beau","offset":16431,"score":-3.540,"second":-3.581,"text":"udyngthnfwnljeengiarngngp|osyhiawhthaoyelpbrrae|isyweaeacytyaiathjnggoey|uemyeaia"}
+margin 0.040 {"stream":"pi29","seg":15,"unit":"word","conv":"add","offset":18987,"score":-3.906,"second":-3.946,"text":"smd|eotiaead|idefd|ianwng|ththo|gllcs|ccnng|thxynxflf|biy|ngaey|haml|oengngfcngd|"}
+margin 0.039 {"stream":"pi29","seg":8,"unit":"line","conv":"beau","offset":2706,"score":-3.546,"second":-3.585,"text":"uwguhctettaxeathosfxc|andobeniaeouthjiapmtreong|rlmjmwuuoweoaglxhdring|eauycceoeo"}
+margin 0.038 {"stream":"pi29","seg":8,"unit":"clause","conv":"sub+atbash","offset":11783,"score":-3.520,"second":-3.558,"text":"atmxdojusympathyi|fxiateeaejeatylongesyoeoaufhg|ormyaosceofeahgtyaneangaegrthi|hng"}
+margin 0.037 {"stream":"pi29","seg":13,"unit":"line","conv":"add","offset":8506,"score":-3.519,"second":-3.556,"text":"iddwaeeaeolpbueowswheoat|eatiaxetbtgrfglialtg|tdealfgcremebmpreeow|enthrtjfcdythth"}

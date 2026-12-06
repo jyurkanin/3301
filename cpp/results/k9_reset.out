@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 1728
+margin 0.072 {"stream":"lp_sha_hex_ctr_rej","seg":12,"unit":"clause","conv":"sub+atbash","offset":13229,"score":-3.444,"second":-3.517,"text":"ueangthuieuegiiarpt|owtbahxaeeaarsgjbxthueaumcll|ureofymoebtoffungthbiatoianiai|th"}
+margin 0.062 {"stream":"lp_sha_hex_chain_rej","seg":9,"unit":"word","conv":"add","offset":18624,"score":-3.882,"second":-3.944,"text":"ccis|ngnsuntyea|ereo|reaoe|dfaseanhth|eoceoea|thab|gscm|aeoeoec|byj|tngxjngaej|mea"}
+margin 0.061 {"stream":"lp_sha_hash_ctr","seg":15,"unit":"line","conv":"beau","offset":9330,"score":-3.514,"second":-3.575,"text":"eiwaeoeehiueaxajiaxagi|meatcteoangfaemgtmrjxp|oethaeoujeoteohiaeoeiroiacag|ngfaeoe"}
+margin 0.057 {"stream":"lp_sha_hex_chain_rej","seg":13,"unit":"word","conv":"sub+atbash","offset":19863,"score":-3.801,"second":-3.858,"text":"had|woebebjgg|woesf|efxeosjae|rym|imi|thae|defh|ithddxthu|hhoexhthlea|nyti|fic|sr"}
+margin 0.055 {"stream":"lp_sha_b60_ctr","seg":15,"unit":"word","conv":"sub","offset":4143,"score":-3.908,"second":-3.963,"text":"smth|eotgiae|idyeae|iansl|ththj|glearf|ccwea|thxchnxrg|bic|ngaec|haiam|oengfeafgw"}
+margin 0.054 {"stream":"lp_sha_hash_chain_rej","seg":15,"unit":"word","conv":"beau+atbash","offset":11898,"score":-3.914,"second":-3.968,"text":"rox|ufepoe|eawnxoe|toeiag|lst|arjmx|defg|liabdpgnge|gdb|ini|yhic|jceoxriaa|hraeiae"}
+margin 0.054 {"stream":"lp_sha_hash_chain","seg":11,"unit":"clause","conv":"sub","offset":17887,"score":-3.505,"second":-3.559,"text":"iuathpobiatoex|fupduiajeaedeaxhdiaypytheabaefw|owneaiaaaiaraesdthofeoialjngpathm|"}
+margin 0.053 {"stream":"lp_sha_hex_chain","seg":8,"unit":"word","conv":"sub+atbash","offset":10123,"score":-3.876,"second":-3.930,"text":"awaugnaj|lxd|ngtheof|igngfaerj|ffewenia|dgmjoego|nteae|riaeoyby|oaaeblepl|olefspr"}
+margin 0.053 {"stream":"lp_sha_hex_chain_rej","seg":12,"unit":"word","conv":"sub","offset":8522,"score":-3.862,"second":-3.914,"text":"ngrfwsj|afr|ainsa|peneceobs|ydg|nglr|ljjdepa|gmayw|bidll|hcaeeoyxeo|hxeoyri|ndns|"}
+margin 0.052 {"stream":"lp_sha_hex_chain_rej","seg":8,"unit":"word","conv":"beau+atbash","offset":7110,"score":-3.872,"second":-3.925,"text":"eoiathwiasf|tlae|soean|yeamnboea|wmngeooeib|peangialuw|bdus|oweaeoaei|risngoeeeay"}

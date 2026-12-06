@@ -1,0 +1,27 @@
+baselines (no key): ciphertext -3.587; GP sum -> n-th solved word -2.289; -> n-th solved rune -3.743; English ~ -2.1, shuffled English words ~ -2.24
+
+== cells cycled (30 read orders, every phase) ==
+  A place value: best -3.573 | null median -3.573 max -3.569 | p 0.613
+     [spiral0cw rev ph23, continuous, W+K, last rune most significant, rep-digit key]
+     ngxaneoaerweoatmoujgaeueodlymwbgtdxngjnlfectmjaeciasgjoebhdngyxeaxgteth
+  B book cipher: best -2.216 | null median -2.211 max -2.202 | p 0.968
+     [spiral0ccw rev ph22, continuous, W-K on GP sums, n-th word of solved text]
+     youwillyourstudentbyanpagecanbengdogmatothestudentownyoustarte
+== primes / totients from the c-th prime (13 cells) ==
+  A place value: best -3.576 | null median -3.577 max -3.570 | p 0.387
+     [primes from p(620), continuous, W+K, last rune most significant, plain key]
+     tngdogmiafaiangcbajaengaiapdwgrpbasoeeoinguhjeoithjosiaoeosdyweohosjimoexgx
+  B book cipher: best -2.225 | null median -2.225 max -2.215 | p 0.484
+     [primes from p(626), restart/segment, W-K on GP sums, n-th word of solved text]
+     youritisisanareitemergeandalltripheaddutyinhabitngownthngsareexp
+== decimal digits of read orders ==
+  A place value: best -3.574 | null median -3.573 max -3.570 | p 0.968
+     [digits spiral1cw ph24, restart/segment, W+K, last rune most significant, rep-digit key]
+     bilchngfodciafxthjgaeueodonthtaexathdflbeahiywjoxdsrsmjebhydeatbdpoethce
+  B book cipher: best -2.207 | null median -2.207 max -2.194 | p 0.548
+     [digits spiral0ccw rev ph70, continuous, K-W on GP sums, n-th word of solved text]
+     domuchanyourexistsencryptedgreatorwhatinofhaueisarriuesaidanc
+
+real	0m45.577s
+user	6m0.696s
+sys	0m0.080s

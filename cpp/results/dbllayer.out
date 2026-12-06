@@ -1,0 +1,26 @@
+pairs 12939, doublets 86 (0.19x chance)
+
+A: by pair position (second rune's position in its word; 0 = across a word break)
+  pos  0 : pairs  2918  doublets  23  (0.23x)
+  pos  1 : pairs  2827  doublets  12  (0.12x)
+  pos  2 : pairs  2362  doublets  21  (0.26x)
+  pos  3 : pairs  1636  doublets   7  (0.12x)
+  pos  4 : pairs  1123  doublets   8  (0.21x)
+  pos  5 : pairs   806  doublets   6  (0.22x)
+  pos  6 : pairs   554  doublets   5  (0.26x)
+  pos  7 : pairs   340  doublets   1  (0.09x)
+  pos  8 : pairs   181  doublets   2  (0.32x)
+  pos  9 : pairs   104  doublets   0  (0.00x)
+  pos 10 : pairs    53  doublets   0  (0.00x)
+  pos 11+: pairs    35  doublets   1  (0.83x)
+
+B: doublets by position mod n since the start of each unit (p from 2,000 relabellings; 132 tests)
+  tests with p < 0.05: 6 of 132 (chance 6.6)
+  smallest:
+  p 0.0085  chi2 7.9  busiest residue 71% of doublets  [word start, non-F runes, n=2]
+  p 0.0095  chi2 15.9  busiest residue 24% of doublets  [clause start, non-F runes, n=7]
+  p 0.0165  chi2 5.9  busiest residue 69% of doublets  [word start, runes, n=2]
+  p 0.0235  chi2 20.6  busiest residue 16% of doublets  [page start, runes, n=11]
+  p 0.0400  chi2 8.3  busiest residue 41% of doublets  [word start, non-F runes, n=4]
+  p 0.0470  chi2 15.6  busiest residue 21% of doublets  [line start, non-F runes, n=9]
+  a block layer with steps every n would put 100% of doublets on one residue

@@ -1,0 +1,41 @@
+cell contents (word: transliteration = GP sum):
+  272                         138                         shadows=341                 131                         151                       
+  aethereal=366               buffers=199                 uoid=130                    carnal=320                  18                        
+  226                         obscura=245                 form=91                     245                         mobius=226                
+  18                          analog=320                  uoid=130                    mournful=199                aethereal=366             
+  151                         131                         cabal=341                   138                         272                       
+
+as numbers (* = word):
+   272    138    341*   131    151    row sum 1033
+   366*   199*   130*   320*    18    row sum 1033
+   226    245*    91*   245    226*   row sum 1033
+    18    320*   130*   199*   366*   row sum 1033
+   151    131    341*   138    272    row sum 1033
+col sums: 1033 1033 1033 1033 1033
+diagonals: 1033 1033
+
+symmetry: cell (i,j) vs (n-1-i, n-1-j) [180-degree]:
+ = = = = =
+ = = = = =
+ = = = = =
+ = = = = =
+ = = = = =
+transpose symmetry (i,j)==(j,i):
+ = x x x =
+ x = x = x
+ x x = x x
+ x = x = x
+ = x x x =
+anti-transpose (i,j)==(n-1-j,n-1-i):
+ = x x x =
+ x = x = x
+ x x = x x
+ x = x = x
+ = x x x =
+
+layout (W = word, N = number):
+ N N W N N
+ W W W W N
+ N W W N W
+ N W W W W
+ N N W N N

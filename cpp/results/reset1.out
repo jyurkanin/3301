@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 2016
+margin 0.085 {"stream":"primes_stride7","seg":15,"unit":"word","conv":"add+atbash","offset":448,"score":-3.900,"second":-3.985,"text":"ngt|eoneour|xthngfr|ytod|oedw|ecmaeo|mluh|oejplpaxm|wsp|ofp|tuln|threfoeoj|cccrud"}
+margin 0.065 {"stream":"primes_stride3","seg":12,"unit":"clause","conv":"add","offset":17560,"score":-3.449,"second":-3.514,"text":"omnmoeolhoeoeuoneorng|uubdictuatoiaucfdeaipaepuuj|orshctjrgarpoehdtwuthiiatoeia|th"}
+margin 0.058 {"stream":"phi_n","seg":7,"unit":"clause","conv":"sub","offset":11118,"score":-3.465,"second":-3.524,"text":"ytingshjdwieadea|pmiaxnfgyusmluxtoemfcngxlthth|hespuaocaetuxlpcbeajgoengthcae|rob"}
+margin 0.056 {"stream":"n_times_prime","seg":9,"unit":"word","conv":"beau","offset":11270,"score":-3.878,"second":-3.935,"text":"rdof|boftengui|lau|cfl|seaeffxlp|ydut|wrae|ophae|xiioie|ngthth|oewearwiab|mfc|ceo"}
+margin 0.055 {"stream":"phi_n","seg":11,"unit":"clause","conv":"beau","offset":1603,"score":-3.513,"second":-3.568,"text":"ygothueoeshboe|wgxipbaaeathwcsjyiacooeeoylf|rfectljslxngiajgaeaeamoeoegjiax|menci"}
+margin 0.055 {"stream":"primes_stride2","seg":13,"unit":"clause","conv":"beau+atbash","offset":12597,"score":-3.500,"second":-3.555,"text":"cnghhljlpmnguiafoeohlff|atbegreeaugylluiauafaengiawnng|haciiaedcgbmthoijlniacyeaj"}
+margin 0.054 {"stream":"sum_phi_n","seg":7,"unit":"word","conv":"beau","offset":861,"score":-3.871,"second":-3.925,"text":"btrjcxep|biaroeg|upte|opf|fsl|dgsytedu|deatrn|awcp|mwp|lpl|hoaef|sun|xyoefcr|bjgx"}
+margin 0.054 {"stream":"phi_n","seg":15,"unit":"word","conv":"add+atbash","offset":1820,"score":-3.912,"second":-3.966,"text":"fpl|aerfeai|iayniai|ijlg|gea|thfwoee|oseg|gguemiaaea|liu|tau|faehw|seagiaeagoe|ef"}
+margin 0.054 {"stream":"primes","seg":7,"unit":"clause","conv":"beau","offset":3348,"score":-3.492,"second":-3.545,"text":"wasotjwwiacbtn|lngiaioemeorrfymwulrcngrambno|aeoeijuasaeneasaebththnaeiodeoggn|fh"}
+margin 0.051 {"stream":"primes_stride2","seg":12,"unit":"clause","conv":"beau","offset":15124,"score":-3.471,"second":-3.522,"text":"epiyfinngeosboemnow|lththoeoebpeaingsiaiatwcdoiayygwia|eearhiageaeeapxeogppeoseon"}

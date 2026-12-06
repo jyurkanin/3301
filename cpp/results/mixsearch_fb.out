@@ -1,0 +1,37 @@
+MIX_FILL=1 MIX_FB=16
+conv 0 planted  6426 found  6426 gain 0.044 (2nd 0.035, median -0.172)
+conv 1 planted  6375 found  6249 gain -0.090 (2nd -0.094, median -0.172)
+conv 2 planted  2001 found  1999 gain -0.013 (2nd -0.037, median -0.174)
+conv 0 planted 10982 found 10981 gain 0.018 (2nd -0.016, median -0.175)
+MIX_FILL=1 MIX_FB=64
+conv 0 planted  6426 found  6427 gain 0.060 (2nd 0.047, median -0.164)
+conv 1 planted  6375 found  6370 gain -0.062 (2nd -0.082, median -0.164)
+conv 2 planted  2001 found  2000 gain 0.068 (2nd 0.049, median -0.166)
+conv 0 planted 10982 found 10983 gain 0.046 (2nd 0.032, median -0.167)
+MIX_FILL=1 MIX_FB=32 MIX_L=200
+conv 0 planted  6426 found  7181 gain -0.051 (2nd -0.053, median -0.173)
+conv 1 planted  5742 found  5742 gain 0.002 (2nd -0.025, median -0.175)
+conv 2 planted 16795 found 16889 gain -0.065 (2nd -0.069, median -0.182)
+conv 0 planted  7107 found  7099 gain -0.027 (2nd -0.047, median -0.178)
+
+real	0m33.915s
+user	0m30.955s
+sys	0m0.004s
+MIX_FILL=1 MIX_FB=32 MIX_L=400
+conv 0 planted  6426 found  6427 gain 0.057 (2nd 0.049, median -0.168)
+conv 1 planted  6375 found  8650 gain -0.090 (2nd -0.092, median -0.168)
+conv 2 planted  2001 found  1999 gain 0.050 (2nd 0.029, median -0.170)
+conv 0 planted 10982 found 10981 gain 0.025 (2nd 0.006, median -0.171)
+
+real	1m9.134s
+user	1m5.336s
+sys	0m0.016s
+MIX_FILL=1 MIX_FB=64 MIX_L=600
+conv 0 planted  6426 found  6425 gain 0.067 (2nd 0.066, median -0.160)
+conv 1 planted  8710 found  8704 gain -0.027 (2nd -0.057, median -0.160)
+conv 2 planted  7412 found  7413 gain 0.033 (2nd -0.022, median -0.160)
+conv 0 planted  7585 found  7587 gain 0.142 (2nd 0.139, median -0.157)
+
+real	3m46.526s
+user	3m33.672s
+sys	0m0.030s

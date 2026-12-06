@@ -1,0 +1,5 @@
+candidate captions: 161424
+library: grid entries 8840, total 4888892
+BM  fine clock                   lit 0 conv 2 LC 2 key 0 11 0 8 0 19 0 27 0
+BM  fine clock                   lit 1 conv 2 LC 2 key 11 0 8 0 19 0 27 0
+tests 1043340, library hits 0 (chance expectation 0.53), BM LC<=2 flags 2

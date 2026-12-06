@@ -1,0 +1,12 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant mt19937 mod 29               seed 59798791 conv 0 -> -2.138 [seed 59798791, window 0, conv 0, stage1 -3.229] OK
+   perpet_ual.suggestians.and_.prouocat_ians.it.is_.no_t.in._uain.that_.the.far_mer
+
+seeds 0..2^26, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+mt19937 mod 29               best -3.408 [seed 63897234, window 4, conv 2, stage1 -3.210, seg 12]
+   _s.unrthje.ieop.jnwia_.auh_ered.o_f._the.sameccp.reoeoeof.heoeux.aerwswhi.fngeaeothr.oethx
+
+real	230m12.614s
+user	2181m56.214s
+sys	0m15.813s

@@ -1,0 +1,24 @@
+== A: start from square values (index or value) + constant shift ==
+  seg  7: -3.444  [index 245, p, +23, add+atbash]  fsnorcucngxeaialrsyjnoeswjuaeyteojyhaungayoeloaeaelutonfoihb
+  seg  8: -3.435  [value>=18, p, +8, sub+atbash]  ishilorsfhuyeaeiathoythiaoeeaooewbwhcertsmngffyihaelsuiawxom
+  seg  9: -3.445  [index 341, p, +27, sub]  eyouerschrfeuefetngeaegxlmiatngtwgeajfxaefaebxoaaeeaxyaxfeang
+  seg 11: -3.433  [value>=312, p, +19, sub]  redbdngeoiaespgolsseatspareafomrreoioeltoebxcypjoegtialmyuoe
+  seg 12: -3.429  [value>=91, p, +1, sub+atbash]  terseatoegaetpneangathdxaeolafhlmxpiiaaeythtxeahoocfxeojeaeadoesf
+  seg 13: -3.428  [value>=199, p, +5, add]  efulpyeojpmjeaaiaaoeweoticewdthlucoermfoeibjoeaioelfoeopiaglaeg
+  seg 14: -3.430  [value>=1033, p, +28, add+atbash]  allaseoufoeuaeuheooettteomnphgseosuggthsmdaengpwppbjchnngcngyt
+  seg 15: -3.447  [index 341, p, +17, add]  fspecttoecbribmffnadathbblidahoiauhmgppjaeugmgcaengisemo
+  best overall -3.428 | null median -3.418 max -3.392 | p 0.909 | hit threshold -2.55
+== B: every d-th prime, d from the squares, + shift ==
+  seg  7: -3.424  [every 1033th from 0, p, +10, add]  oyoudwxboewsipseoeooeecsiooealiaomeahdeatoegeolaeoemraesatofbea
+  seg  8: -3.431  [every 245th from 0, p, +11, sub]  rsthatiegaleoiwggpthoewmseaeoytheoswxcduthhnxsuxngtswdaemoetjng
+  seg  9: -3.424  [every 812th from 812, p, +24, sub]  thbsbeohajaipfeowaeiacngufjiajlrbmowxlhgfrsoengcmengiathngachec
+  seg 11: -3.445  [every 934th from 934, p, +3, sub+atbash]  ndxejmjjcloehpliagegunexhaxcmmuyhxyxcmiaemtfyaetbnfwlc
+  seg 12: -3.428  [every 320th from 0, p, +16, sub+atbash]  nothteoeaeaeonthpaufjoeoepangcjjwioecaexoxthcaeeasoeealtxhbeoypbeopeo
+  seg 13: -3.430  [every 620th from 620, p, +15, add]  atbodyangnoegofibdbwbshuymthoeydunpsmeongdaegaaegliaoeiaejfx
+  seg 14: -3.448  [every 130th from 0, p, +7, add+atbash]  terbiamngiajaefeaoesyjeayyiawsthngrmmcboedwngshjdhgeaeahhngaehtxyb
+  seg 15: -3.423  [every 278th from 0, p, +22, sub+atbash]  rdlyicxoegxrngngoehriahsxleahthhyeainguoedttheolcltheooeeomchmiwaeng
+  best overall -3.423 | null median -3.420 max -3.405 | p 0.727 | hit threshold -2.55
+
+real	0m3.519s
+user	0m5.650s
+sys	0m0.906s

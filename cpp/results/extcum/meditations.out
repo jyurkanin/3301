@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (48 jobs)
+{"stream":"ext_cumgp:../data/english/meditations.txt","seg":14,"conv":0,"offset":187564,"gain":0.0132,"second":0.0092,"mean":-0.0676,"sd":0.0112,"z":7.19}
+{"stream":"ext_cumgp:../data/english/meditations.txt","seg":14,"conv":2,"offset":187564,"gain":0.0132,"second":0.0092,"mean":-0.0676,"sd":0.0112,"z":7.19}
+{"stream":"ext_cumgp:../data/english/meditations.txt","seg":11,"conv":1,"offset":43856,"gain":0.0089,"second":-0.0043,"mean":-0.0672,"sd":0.0113,"z":6.72}
+{"stream":"ext_cum:../data/english/meditations.txt","seg":15,"conv":2,"offset":199114,"gain":0.0063,"second":0.0062,"mean":-0.0677,"sd":0.0112,"z":6.61}
+{"stream":"ext_cum:../data/english/meditations.txt","seg":15,"conv":0,"offset":199114,"gain":0.0063,"second":0.0062,"mean":-0.0677,"sd":0.0112,"z":6.61}
+{"stream":"ext_cumgp:../data/english/meditations.txt","seg":9,"conv":0,"offset":22740,"gain":0.0076,"second":0.0008,"mean":-0.0673,"sd":0.0114,"z":6.60}
+{"stream":"ext_cumgp:../data/english/meditations.txt","seg":9,"conv":2,"offset":22740,"gain":0.0076,"second":0.0008,"mean":-0.0673,"sd":0.0114,"z":6.60}
+{"stream":"ext_cum:../data/english/meditations.txt","seg":8,"conv":1,"offset":123866,"gain":0.0084,"second":-0.0010,"mean":-0.0660,"sd":0.0114,"z":6.51}

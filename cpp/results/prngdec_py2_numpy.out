@@ -1,0 +1,17 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+check: Python random.seed(0); random() = 0.8444218515250481 (gives 0.8444218515250481); numpy seed 0 randint(10, size=5) = 5 0 3 3 7 (gives 5 0 3 3 7)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant Python 2 randrange(29)       seed 12089927 conv 0 -> -2.119 [seed 12089927, window 0, conv 0, stage1 -3.164] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is_.not.in._uain.that.the.far_mer.r
+plant numpy RandomState.randint(29) seed 7104129 conv 2 -> -2.273 [seed 7104129, window 0, conv 2, stage1 -3.061] OK
+   play.a.strain.on.it.wilder.and.mor_e._melodiaus.if.my.memory.serues.me.than.any.
+
+seeds 0..2^24, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+Python 2 randrange(29)       best -3.408 [seed 2934279, window 0, conv 3, stage1 -3.226, seg 7]
+   adlcngeoce.fthglh.tth_e.rn_.mpea.setoelengththe.adycng.ed_t.oth_.er_.eea_r.thwt.xyiaoexh.s
+numpy RandomState.randint(29) best -3.410 [seed 6495653, window 0, conv 4, stage1 -3.223, seg 7]
+   mo_fthfeoc.hiaiim.asthc.ngeox.ngdy.jllxrrmeasd.sltthb.whjx.eapl.xmeo.cmaeng.psm.laedthxu.c
+
+real	125m1.989s
+user	1094m43.063s
+sys	0m7.121s

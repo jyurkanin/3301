@@ -1,0 +1,53 @@
+
+=== UNSOLVED ===
+  A difference distribution inside vs across words (chi-square, 28 df)
+    lag 1                                        obs   26.258  re-placed breaks   28.051 ± 7.437   z  -0.24  p 0.558
+    lag 2                                        obs   20.519  re-placed breaks   27.880 ± 7.614   z  -0.97  p 0.834
+    lag 3                                        obs   28.795  re-placed breaks   28.119 ± 7.220   z  +0.09  p 0.439
+    lag 4                                        obs   23.381  re-placed breaks   28.686 ± 7.395   z  -0.72  p 0.748
+    lag 5                                        obs   38.549  re-placed breaks   28.437 ± 7.825   z  +1.29  p 0.109
+    lag 6                                        obs   29.924  re-placed breaks   28.009 ± 7.788   z  +0.25  p 0.371
+    lag 7                                        obs   26.462  re-placed breaks   27.794 ± 7.239   z  -0.18  p 0.551
+    lag 8                                        obs   26.853  re-placed breaks   28.187 ± 7.503   z  -0.18  p 0.512
+    lags 1-8 summed                              obs  220.740  re-placed breaks  225.862 ± 20.795  z  -0.25  p 0.597
+  B rune frequencies at word positions vs all other runes (chi-square, 28 df)
+    first rune of word                           obs   23.505  re-placed breaks   29.010 ± 7.599   z  -0.72  p 0.755
+    last rune of word                            obs   33.618  re-placed breaks   28.365 ± 7.347   z  +0.72  p 0.223
+    1-rune words                                 obs   19.416  re-placed breaks   27.300 ± 7.363   z  -1.07  p 0.871
+    2-rune words                                 obs   27.782  re-placed breaks   27.255 ± 7.480   z  +0.07  p 0.426
+  C word length vs content (mutual information, bits)
+    length vs first rune                         obs    0.052  re-placed breaks    0.050 ± 0.005   z  +0.44  p 0.315
+    length vs last rune                          obs    0.046  re-placed breaks    0.050 ± 0.005   z  -0.81  p 0.798
+    length vs rune sum mod 29                    obs    0.054  re-placed breaks    0.050 ± 0.005   z  +0.91  p 0.173
+
+=== SOLVED (control) ===
+  A difference distribution inside vs across words (chi-square, 28 df)
+    lag 1                                        obs   49.338  re-placed breaks   28.103 ± 7.538   z  +2.82  p 0.014
+    lag 2                                        obs   56.299  re-placed breaks   28.579 ± 8.120   z  +3.41  p 0.004  *
+    lag 3                                        obs   60.025  re-placed breaks   28.329 ± 7.462   z  +4.25  p 0.001  *
+    lag 4                                        obs   61.861  re-placed breaks   28.264 ± 7.489   z  +4.49  p 0.002  *
+    lag 5                                        obs   36.450  re-placed breaks   28.059 ± 7.144   z  +1.17  p 0.120
+    lag 6                                        obs   25.286  re-placed breaks   27.493 ± 7.444   z  -0.30  p 0.601
+    lag 7                                        obs   41.497  re-placed breaks   27.820 ± 7.505   z  +1.82  p 0.043
+    lag 8                                        obs   36.086  re-placed breaks   27.675 ± 7.806   z  +1.08  p 0.133
+    lags 1-8 summed                              obs  366.841  re-placed breaks  224.575 ± 20.989  z  +6.78  p 0.001  *
+  B rune frequencies at word positions vs all other runes (chi-square, 28 df)
+    first rune of word                           obs  277.183  re-placed breaks   29.049 ± 7.502   z +33.07  p 0.001  *
+    last rune of word                            obs  130.940  re-placed breaks   29.271 ± 7.824   z +12.99  p 0.001  *
+    1-rune words                                 obs   87.686  re-placed breaks   32.859 ± 9.266   z  +5.92  p 0.001  *
+    2-rune words                                 obs  132.260  re-placed breaks   26.920 ± 6.971   z +15.11  p 0.001  *
+  C word length vs content (mutual information, bits)
+    length vs first rune                         obs    0.486  re-placed breaks    0.217 ± 0.019   z +13.90  p 0.001  *
+    length vs last rune                          obs    0.455  re-placed breaks    0.218 ± 0.020   z +11.94  p 0.001  *
+    length vs rune sum mod 29                    obs    0.498  re-placed breaks    0.225 ± 0.020   z +13.71  p 0.001  *
+
+=== D words per sentence ('.' and paragraph/section marks end a sentence) ===
+  unsolved                           n   167  mean  17.5  CV 0.94  <=2 words   6.6%  <=4 words  18.6%  >=40 words  7.2%
+  solved                             n    95  mean   7.8  CV 0.72  <=2 words  18.9%  <=4 words  33.7%  >=40 words  0.0%
+  English (Walden + Meditations)     n  7678  mean  24.7  CV 0.90  <=2 words   9.9%  <=4 words  12.9%  >=40 words 18.2%
+  random-period null for unsolved: <=2-word share median 10.8% (obs 6.6%, p(as low) 0.0295); CV median 0.95 (obs 0.94, p(as low) 0.4228)
+  random-period null for solved  : <=2-word share median 24.2% (obs 18.9%, p(as low) 0.1239); CV median 0.91 (obs 0.72, p(as low) 0.0020)
+
+=== E line ends at word breaks ===
+  unsolved 537 line ends inside a page, 149 at a word break (27.7%); breaks occur at 22.6% of rune gaps overall
+  solved   140 line ends inside a page, 60 at a word break (42.9%); breaks occur at 24.7% of rune gaps overall

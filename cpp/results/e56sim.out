@@ -1,0 +1,15 @@
+LP2: 2926 words, 12947 runes; E56w+n with r 0.50 f 0.40 q 0.81, 200 replicates of 2926 English words
+
+statistic                          LP2  sim mean      sd       z  P(sim >= LP2)
+doublets                        86.000    86.865   8.847   -0.10  0.527
+doublets inside words           63.000    66.750   8.035   -0.47  0.706
+lag-5 equal (in word)          102.000   113.505  16.184   -0.71  0.776
+lag-5 S..S                      11.000     4.125   2.226   +3.09  0.010
+lag-6 c=24-2c'                  77.000    69.745  13.173   +0.55  0.279
+lag-5 bigram runs                9.000     6.785   2.904   +0.76  0.274
+lag-5 trigram runs               1.000     0.550   0.775   +0.58  0.408
+bigram runs at word start        5.000     2.430   1.461   +1.76  0.104
+words with a run                 8.000     6.230   2.575   +0.69  0.284
+lag-4 equal (in word)          130.000   105.515  12.002   +2.04  0.035
+mean word length                 4.425     4.392   0.081   +0.40  0.313
+2-rune word share                0.159     0.147   0.008   +1.40  0.085

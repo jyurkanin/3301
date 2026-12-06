@@ -1,0 +1,11 @@
+pairs 2073, echoes 102
+c[i] (the echoed rune)                           chi2   37.3  p 0.0737   most over-represented value 15 (11 vs 3.5)
+c[i+4] (rune before the echo)                    chi2   14.6  p 0.9805   most over-represented value 15 (7 vs 3.7)
+c[i+5]-c[i+4]                                    chi2   26.0  p 0.4957   most over-represented value 17 (6 vs 3.0)
+c[i+1]-c[i]                                      chi2   29.5  p 0.3070   most over-represented value 24 (7 vs 3.7)
+c[i-1] or word start (=29)                       chi2   15.3  p 0.9742   most over-represented value 26 (4 vs 1.7)
+position in word (0..6+)                         chi2    2.6  p 0.8471   most over-represented value 6 (3 vs 1.7)
+word length (6..12+)                             chi2    8.6  p 0.1693   most over-represented value 4 (21 vs 12.5)
+distance to nearest doublet (0-4 bins)           chi2    2.1  p 0.6858   most over-represented value 1 (27 vs 21.8)
+segment                                          chi2    4.1  p 0.7501   most over-represented value 2 (18 vs 14.2)
+c[i+5]-c[i+4] == c[i+1]-c[i] (step also repeats) chi2    0.1  p 1.0000   most over-represented value 0 (99 vs 98.6)

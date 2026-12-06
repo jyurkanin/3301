@@ -1,0 +1,18 @@
+unsolved: best LLR  0.6 (P 300 m 8 s 18)  0.5 (P 299 m 8 s 18)  0.4 (P 298 m 8 s 18)  0.4 (P 185 m 15 s 2)  0.4 (P 297 m 8 s 18)
+shuffled 0: best LLR  2.6 (P 259 m 19 s 21)  2.5 (P 260 m 19 s 21)  2.5 (P 261 m 19 s 21)
+shuffled 1: best LLR  1.7 (P 254 m 21 s 25)  1.7 (P 255 m 21 s 25)  1.7 (P 253 m 21 s 25)
+shuffled 2: best LLR  3.4 (P 300 m 11 s 9)  3.2 (P 299 m 11 s 9)  3.0 (P 298 m 11 s 9)
+shuffled 3: best LLR  2.1 (P 262 m 9 s 0)  2.1 (P 263 m 9 s 0)  2.0 (P 261 m 9 s 0)
+shuffled 4: best LLR  2.7 (P 290 m 25 s 19)  2.7 (P 289 m 25 s 19)  2.6 (P 288 m 25 s 19)
+shuffled 5: best LLR  2.6 (P 214 m 5 s 20)  2.6 (P 215 m 5 s 20)  2.6 (P 213 m 5 s 20)
+shuffled 6: best LLR  1.8 (P 259 m 10 s 16)  1.8 (P 139 m 5 s 11)  1.8 (P 140 m 5 s 11)
+shuffled 7: best LLR  3.7 (P 279 m 21 s 17)  3.7 (P 278 m 21 s 17)  3.7 (P 280 m 21 s 17)
+planted P=30: best LLR  4.4 (P 209 m 12 s 24)  4.4 (P 207 m 12 s 24)  4.4 (P 208 m 12 s 24)
+planted P=60: best LLR  3.0 (P 279 m 7 s 5)  3.0 (P 280 m 7 s 5)  2.9 (P 278 m 7 s 5)
+planted P=100: best LLR  2.0 (P 225 m 10 s 16)  2.0 (P 226 m 10 s 16)  1.9 (P 227 m 10 s 16)
+planted P=150: best LLR  2.4 (P 299 m 9 s 28)  2.4 (P 300 m 9 s 28)  2.4 (P 298 m 9 s 28)
+planted P=250: best LLR  1.5 (P 299 m 3 s 18)  1.5 (P 298 m 3 s 18)  1.5 (P 300 m 3 s 18)
+
+real	12m33.426s
+user	194m59.035s
+sys	0m0.606s

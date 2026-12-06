@@ -1,0 +1,57 @@
+1
+validation: shuffled English, key totient offset 311 (sub) -> found 311 conv 2 score -2.953 OK
+validation: shuffled English, key lp_plain offset 2833 (sub) -> found 2833 conv 2 score -2.881 OK
+validation: shuffled English, key 256-byte block offset 228 (sub) -> found 228 conv 2 score -2.964 OK
+validation: shuffled English, key pg45315 GP offset 8085 (sub) -> found 8085 conv 2 score -3.025 OK
+
+key source             length    best over 8 segments (seg, offset, conv) | shuffled-key null (same search)
+lp_text                  15933   -3.433 (seg 9, 14121, 5)   | -3.472   <== look
+lp_plain                  2977   -3.495 (seg 8, 1724, 0)   | -3.492   <== look
+lp_text_gp               15933   -3.475 (seg 7, 1322, 0)   | -3.475   <== look
+lp_plain_gp               2977   -3.516 (seg 11, 487, 4)   | -3.480   <== look
+lp_text_gpsum           100000   -3.440 (seg 11, 25764, 3)   | -3.413   <== look
+lp_plain_gpsum           86333   -3.456 (seg 14, 71464, 3)   | -3.383   <== look
+256-byte block             256   -3.567 (seg 11, 10, 5)   | -3.584   <== look
+3301 square rows            25   -3.619 (seg 12, 17, 2)   | -3.652
+1033 square rows            25   -3.672 (seg 14, 4, 4)   | -3.665
+pg1004 runes            453168   -3.410 (seg 7, 321064, 4)   | -3.389   <== look
+pg1004 GP               453168   -3.416 (seg 12, 221797, 0)   | -3.398   <== look
+pg10 runes             2992847   -3.395 (seg 8, 2339192, 4)   | -3.383   <== look
+pg10 GP                2992847   -3.378 (seg 13, 1979900, 0)   | -3.409   <== look
+pg131 runes             214460   -3.407 (seg 8, 81995, 0)   | -3.431   <== look
+pg131 GP                214460   -3.389 (seg 9, 195952, 1)   | -3.406   <== look
+pg1322 runes            503898   -3.403 (seg 7, 315173, 2)   | -3.421   <== look
+pg1322 GP               503898   -3.429 (seg 13, 160009, 3)   | -3.332   <== look
+pg1934 runes             21202   -3.468 (seg 7, 8836, 2)   | -3.474   <== look
+pg1934 GP                21202   -3.462 (seg 8, 18378, 3)   | -3.480   <== look
+pg1998 runes            460950   -3.417 (seg 11, 285954, 2)   | -3.411   <== look
+pg1998 GP               460950   -3.363 (seg 13, 70078, 1)   | -3.390   <== look
+pg216 runes              41277   -3.431 (seg 13, 30305, 0)   | -3.465   <== look
+pg216 GP                 41277   -3.405 (seg 9, 32740, 5)   | -3.457   <== look
+pg2383 runes           1090314   -3.345 (seg 8, 137375, 5)   | -3.377   <== look
+pg2383 GP              1090314   -3.388 (seg 11, 837722, 2)   | -3.393   <== look
+pg26 runes              340682   -3.408 (seg 9, 232307, 1)   | -3.383   <== look
+pg26 GP                 340682   -3.416 (seg 13, 136853, 3)   | -3.404   <== look
+pg2944 runes            306941   -3.434 (seg 14, 266381, 3)   | -3.403   <== look
+pg2944 GP               306941   -3.377 (seg 11, 117193, 2)   | -3.393   <== look
+pg45315 runes            18531   -3.441 (seg 11, 14446, 2)   | -3.483   <== look
+pg45315 GP               18531   -3.451 (seg 8, 15831, 1)   | -3.463   <== look
+pg58585 runes            47503   -3.477 (seg 9, 10501, 1)   | -3.443   <== look
+pg58585 GP               47503   -3.433 (seg 13, 10555, 0)   | -3.440   <== look
+totient                 100000   -3.437 (seg 9, 66159, 5)   | -3.393   <== look
+primes                  100000   -3.437 (seg 9, 66159, 0)   | -3.431   <== look
+phi_n                   100000   -3.431 (seg 13, 31265, 1)   | -3.424   <== look
+sigma_n                 100000   -3.408 (seg 15, 82279, 0)   | -3.398   <== look
+prime_cumsum            100000   -3.454 (seg 14, 2539, 2)   | -3.345   <== look
+totient_cumsum          100000   -3.442 (seg 11, 98778, 0)   | -3.445   <== look
+prime_indexed_primes    100000   -3.396 (seg 9, 2683, 2)   | -3.408   <== look
+primes_stride2          100000   -3.430 (seg 14, 70119, 2)   | -3.446   <== look
+primes_stride3          100000   -3.432 (seg 8, 3485, 2)   | -3.456   <== look
+totient_stride2         100000   -3.453 (seg 14, 63987, 3)   | -3.448   <== look
+totient_stride3         100000   -3.429 (seg 15, 22201, 1)   | -3.397   <== look
+
+real	10m6.304s
+user	157m5.522s
+sys	0m4.290s
+
+[exited with code 0]

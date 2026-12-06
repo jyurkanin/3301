@@ -1,0 +1,33 @@
+84860 integer seeds from results/dateseeds.txt
+plant mt19937 mod 29               seed 68875 conv 0 -> -2.256 [seed 68875, window 0, conv 0, stage1 -3.198] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is.n_ot._in.uain._that._the.far_mer
+plant mt19937 scaled               seed 59525 conv 0 -> -2.180 [seed 59525, window 0, conv 0, stage1 -2.988] OK
+   th_e.most.inert_.als_o.yieldss.separates.f_rom.the.latter.and.forms.for.itself.a
+plant Python random.randrange(29)  seed 65350 conv 3 -> -2.555 [seed 65350, window 0, conv 3, stage1 -3.215] OK
+   foolishly.d_riue.a.nail_.in_to.m_ere.lath_._and.plast_erng.such.a.deed.would.c_e
+plant glibc rand() mod 29          seed 52524 conv 3 -> -2.451 [seed 52524, window 0, conv 3, stage1 -3.002] OK
+   ceep.sober.a_lways.and.there.are.infin_ite._degrees.of.druncenness.i.belieue.tha
+plant Java Random.nextInt(29)      seed 70858 conv 4 -> -2.302 [seed 70858, window 0, conv 4, stage1 -3.248] OK
+   that.you.cannot.for.a.fe_w.moment_s.detect.what.cind_.o_f.cr_eature._it.is.the.w
+plant MSVC rand() % 29             seed 47302 conv 3 -> -2.441 [seed 47302, window 0, conv 3, stage1 -3.160] OK
+   has.not.th_e.cou_rage._to.bu_rn.great.tru_nc.little.trunc.bandbox.and_.bundle.th
+plant Python 2 randrange(29)       seed 72495 conv 4 -> -2.408 [seed 72495, window 0, conv 4, stage1 -3.106] OK
+   to.the_.bus_iness.as.i._freferred.some.thngs_.to.others._and.especia_lly.ualued.
+plant numpy RandomState.randint(29) seed 5255 conv 3 -> -2.189 [seed 5255, window 0, conv 3, stage1 -3.051] OK
+   _it.i_s.necessary.omit.one.bridge.ouer.the.riuer.go.r_ound.a.little.there.and_._
+mt19937 mod 29               best -3.427 [seed 56749, window 7, conv 4, stage1 -3.295 = 50704, seg 15]
+   bdn.i_xca.renes.enith.wip.jhroew.ngdue.t_.these_contpoea.iagy.cwi.dp.hdgng.hoeibxfm.tsfueo
+mt19937 scaled               best -3.446 [seed 20407, window 4, conv 3, stage1 -3.288 = 15111979, seg 12]
+   tn.ehfthsoe.hoe._wdrl.ngdegryang.trh.lngr.dieorjyh.mtheothy.femie.jewiagjp.xfmlaeg.aeawae.
+Python random.randrange(29)  best -3.402 [seed 23191, window 7, conv 4, stage1 -3.269 = 30061987, seg 15]
+   ine.asthen.d_upi.siamt.usr.sxgieo.cdrg.px.cswxeeahaifta.gnb.iaoer.hng.theotheo.jasxepj.pbe
+glibc rand() mod 29          best -3.409 [seed 50280, window 4, conv 3, stage1 -3.282 = 871018, seg 12]
+   y_.outtes.euc.rfhnb.eofxngoefsu.s_i._nu.setheiri.ns_tw.elbjx.lsywneah.goeecjae.o_eau.dyet.
+Java Random.nextInt(29)      best -3.433 [seed 66155, window 7, conv 5, stage1 -3.302 = 40485, seg 15]
+   yin.tyasi._mieog.btwl.pnn.aetpmi.jxfoe.tht.ngdtlpljthxaehs.thiae.xtf.xea.wsws.eoydltthe.i_
+MSVC rand() % 29             best -3.420 [seed 23479, window 7, conv 1, stage1 -3.310 = 13041988, seg 15]
+   n_o.huteaj.foebdp.faejy.aay._leafw.aogl.y_.thngthe_suppyhr.osc.hla.iap.ybbi.lheoiangbf.yet
+Python 2 randrange(29)       best -3.432 [seed 33207, window 4, conv 2, stage1 -3.287 = 1122014, seg 12]
+   dea.lidosm.tbn.thsxsh.colswhee.sot.fat.c_haler.orb_a.thatc.aaexeeajy.firscw.fwngn.uiac.aia
+numpy RandomState.randint(29) best -3.422 [seed 70158, window 3, conv 4, stage1 -3.304 = 200396, seg 11]
+   a_ul.oem.tajaeb.xiaiai.tuail.iman_d.ngwoeia.noeoeaert.ly_.long.foejaxfugb.oewaepijp.bfng.j

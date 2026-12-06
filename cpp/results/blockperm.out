@@ -1,0 +1,33 @@
+original ciphertext: doublets 86, bigram IoC 1.0256, 4-gram -3.587 (12956 runes)
+
+A  TRANSPOSITION (z vs 300 random permutations applied the same way)
+  runes, 256-blocks from text start: random-perm null doublets 446.4 ± 20.0, IoC 0.9994 ± 0.0031, 4-gram -3.593 ± 0.005
+    rank                       doublets  435 (z -0.57)  IoC 1.0050 (z +1.78)  4-gram -3.596 (z -0.68)
+    rank-inv                   doublets  439 (z -0.37)  IoC 1.0017 (z +0.73)  4-gram -3.591 (z +0.40)
+    rank(ties rev)             doublets  440 (z -0.32)  IoC 1.0036 (z +1.35)  4-gram -3.594 (z -0.29)
+    rank(ties rev)-inv         doublets  461 (z +0.73)  IoC 1.0043 (z +1.55)  4-gram -3.595 (z -0.53)
+    largest |z| over 36 block permutations x 3 metrics: 2.51 (columnar key row 10 inv 4-gram)
+  runes, 256-blocks restarting per segment: random-perm null doublets 441.6 ± 21.1, IoC 0.9997 ± 0.0029, 4-gram -3.593 ± 0.005
+    rank                       doublets  462 (z +0.97)  IoC 0.9998 (z +0.04)  4-gram -3.586 (z +1.41)
+    rank-inv                   doublets  462 (z +0.97)  IoC 0.9983 (z -0.47)  4-gram -3.592 (z +0.30)
+    rank(ties rev)             doublets  446 (z +0.21)  IoC 1.0023 (z +0.89)  4-gram -3.595 (z -0.52)
+    rank(ties rev)-inv         doublets  468 (z +1.25)  IoC 0.9974 (z -0.78)  4-gram -3.589 (z +0.79)
+    largest |z| over 36 block permutations x 3 metrics: 2.63 (columnar key row 12 inv IoC)
+  words, 256-word blocks: random-perm null doublets 164.6 ± 10.3, IoC 1.0133 ± 0.0023, 4-gram -3.589 ± 0.003
+    rank                       doublets  165 (z +0.03)  IoC 1.0118 (z -0.66)  4-gram -3.584 (z +1.62)
+    rank-inv                   doublets  162 (z -0.26)  IoC 1.0162 (z +1.23)  4-gram -3.589 (z -0.12)
+    rank(ties rev)             doublets  178 (z +1.30)  IoC 1.0153 (z +0.84)  4-gram -3.584 (z +1.57)
+    rank(ties rev)-inv         doublets  177 (z +1.20)  IoC 1.0121 (z -0.54)  4-gram -3.591 (z -0.71)
+    largest |z| over 36 block permutations x 3 metrics: 2.40 (columnar key row 9 inv 4-gram)
+
+B  SUBSTITUTION ALPHABETS from the bytes, then the An End method (stream from offsets 0..2000 at segment and page starts)
+  first-appearance order of b mod 29 covers 29 of 29 residues
+  first-appearance(b mod 29)     best -3.278  seg 11 page 19, totient off 1199 conv 0: therswbhtjaejngleoxjxxthjglrndonotorpigmoeeafoa
+  first-appearance inv           best -3.330  seg 12 page 24, totient off 1367 conv 1: angethngslfbneaiasngwaafhhmmmlpngneedseajeomungfgf
+  rank bytes 0-28                best -3.319  seg 15 page 44, primes off 950 conv 4: mycaseooesoebdxfxcwraexfthboutifthoupbhngptxgnd
+  rank bytes 0-28 inv            best -3.318  seg 15 page 52, primes off 1621 conv 2: aloadmebthoexiaaboeyehceaihmxhceacmdgjgfeaiaeaewm
+  rank last 29 bytes             best -3.258  seg 9 page 8, totient off 805 conv 2: ndngsuitxiamyjthwpjjsbjjduxwastoostomgcmocc
+  rank last 29 bytes inv         best -3.307  seg 15 page 49, totient off 1734 conv 5: sthomoreygixmhealtowlengxxuioplaopngeaoeiacpcj
+  rank b[GP(r)]                  best -3.278  seg 12 page 23, totient off 957 conv 4: thywbeaipxeoeadhisretchbwaeneaoeeogeothaelmnfeojngoht
+  rank b[GP(r)] inv              best -3.324  seg 15 page 44, totient off 1792 conv 5: defgyaelrmbmgxjlbthtfcnowfawnbbthsmttjeodthleo
+  random alphabets (16): best -3.323 .. -3.268 (median -3.303); hit threshold -2.55, English ~ -2.1

@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (48 jobs)
+{"stream":"lp_text","seg":12,"conv":2,"offset":8303,"gain":3.2152,"second":3.1985,"mean":-0.0658,"sd":0.0529,"z":62.05}
+{"stream":"lp_text","seg":12,"conv":0,"offset":8303,"gain":3.2152,"second":3.1985,"mean":-0.0658,"sd":0.0529,"z":62.05}
+{"stream":"lp_text","seg":9,"conv":0,"offset":4671,"gain":3.2152,"second":3.1985,"mean":-0.0652,"sd":0.0559,"z":58.68}
+{"stream":"lp_text","seg":9,"conv":2,"offset":4671,"gain":3.2152,"second":3.1985,"mean":-0.0652,"sd":0.0559,"z":58.68}
+{"stream":"lp_text","seg":7,"conv":2,"offset":2796,"gain":3.2152,"second":3.2152,"mean":-0.0654,"sd":0.0572,"z":57.38}
+{"stream":"lp_text","seg":7,"conv":0,"offset":2796,"gain":3.2152,"second":3.2152,"mean":-0.0654,"sd":0.0572,"z":57.38}
+{"stream":"lp_text","seg":8,"conv":0,"offset":3526,"gain":3.2152,"second":3.1985,"mean":-0.0652,"sd":0.0574,"z":57.19}
+{"stream":"lp_text","seg":8,"conv":2,"offset":3526,"gain":3.2152,"second":3.1985,"mean":-0.0652,"sd":0.0574,"z":57.19}

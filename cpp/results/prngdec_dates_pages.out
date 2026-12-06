@@ -1,0 +1,16 @@
+mt19937 mod 29               best -3.421 [seed 5583, window 36, conv 5, stage1 -3.265 = 19850415, seg 53]
+   iccnlf.ngmtnnth.mb.aeolae.athyxeaiaeouji.ce_.a_ne.xhea.aixtoengngaeaoey.iaeangga.ceaj.tpdu
+mt19937 scaled               best -3.449 [seed 30607, window 21, conv 3, stage1 -3.249 = 19102007, seg 38]
+   pe.stmeeb._uj.aeaexrea.gsl_neoyea.eouea.axd.wtmlxab.iadbeong.yfhfd.thgdxwoeoe.uaeih_s.eaaw
+Python random.randrange(29)  best -3.380 [seed 56814, window 13, conv 3, stage1 -3.273 = 50907, seg 28]
+   _meatyo.flaefdn._wgf.jx_ngrng.eoms_d.j.rpea.cthe.yheo.bc.yhlu.esoc.a_pi.relwgh.eon.iaeoth_
+glibc rand() mod 29          best -3.411 [seed 77630, window 14, conv 5, stage1 -3.268 = 43083, seg 30]
+   ulth_.rx.hiyeom.eofld.xbngll._xlpaej.oefeoej._urest.aax.ybi.tinsedto_.nlijaecj.lnoe.uythae
+Java Random.nextInt(29)      best -3.439 [seed 6651, window 36, conv 5, stage1 -3.270 = 19880318, seg 53]
+   tuireod.oeoctheoo.aeoe.ia_ye.wuxaeiapemaea.oepth.sdbh.nil.eomuptcwa_te._nwhx.djo.ent_lea.s
+MSVC rand() % 29             best -3.435 [seed 20282, window 5, conv 3, stage1 -3.283 = 13071979, seg 20]
+   os.iwdmcon.d_i.ga_.tiathxjteay.rxdae.wtws_ae.moec.hno.yof_.p.awueody.eohsh.ofu.nwt.oeo.tht
+Python 2 randrange(29)       best -3.437 [seed 56052, window 35, conv 0, stage1 -3.263 = 30807, seg 52]
+   ubpd.bcria.ithtrpi.h_ir.esleageaxnaia.bueoia.ciaiaaednb.deaiothj.ycual.p_._roc.jms.aeft.er
+numpy RandomState.randint(29) best -3.419 [seed 45833, window 20, conv 2, stage1 -3.218 = 750815, seg 36]
+   cwa.it_.ng_b.ysiyniais.xj.yhth.e_thissataec.l_o.th_ngb.fjaeyf.yxdeapwipnga.jpohjth.yth.caa

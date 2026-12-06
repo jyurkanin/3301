@@ -1,0 +1,17 @@
+
+GK2b: class-preserving null (line start / word start / interior)
+  (line, rune column)    all cells      pages 1.0106  null 1.0047 +- 0.0097 (z +0.6)
+  (line, rune column)    col 0 dropped  pages 1.0061  null 1.0001 +- 0.0104 (z +0.6)
+  (line, slot column)    all cells      pages 1.0292  null 1.0054 +- 0.0104 (z +2.3)
+  (line, slot column)    col 0 dropped  pages 1.0248  null 0.9996 +- 0.0113 (z +2.2)
+  index within page      all cells      pages 1.0031  null 0.9996 +- 0.0095 (z +0.4)
+  index within page      col 0 dropped  pages 1.0009  null 1.0002 +- 0.0105 (z +0.1)
+
+GK3: table key + page shift (sum over page pairs of best-shift LLR)
+  (line, rune column)    pages 1239.3  null 1225.4 +- 65.5 (max 1401.3; z +0.2)  plant 5867.7
+  (line, slot column)    pages 1628.2  null 1653.3 +- 53.5 (max 1770.0; z -0.5)  plant 5416.2
+  index within page      pages 1174.1  null 1136.4 +- 61.1 (max 1293.4; z +0.6)  plant 6310.6
+12797 runes on 54 whole unsolved pages
+(line, rune column)    pairs 293347  pages IoC 1.0106  null 0.9998 +- 0.0101 (z +1.1)  plant 1.662
+(line, slot column)    pairs 241392  pages IoC 1.0292  null 1.0003 +- 0.0108 (z +2.7)  plant 1.661
+index within page      pairs 302877  pages IoC 1.0031  null 0.9998 +- 0.0090 (z +0.4)  plant 1.679

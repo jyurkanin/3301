@@ -1,0 +1,23 @@
+                    runes  words  mean | % words of 1/2/3/4/5/6/7/8+ runes
+unsolved cipher     12947   2926  4.42 |  3.4 15.9 24.8 17.5 10.8  8.6  7.3 11.6
+solved cipher        2977    743  4.01 |  3.9 24.2 23.7 17.8  7.5  8.7  6.3  7.8
+solved plaintext     2977    743  4.01 |  3.9 24.2 23.7 17.8  7.5  8.7  6.3  7.8
+English             12947   3247  3.99 |  4.8 25.1 22.7 15.9 10.0  7.6  5.0  8.9
+
+consecutive word-length correlation (word-order shuffle null; English blocks of the same word count):
+  unsolved cipher    r -0.008 | shuffled: 2.5% -0.038 median -0.002 97.5% +0.036, p(as negative) 0.363 | English same size: -0.172 .. -0.072 (median -0.118)
+  solved cipher      r -0.089 | shuffled: 2.5% -0.080 median -0.003 97.5% +0.072, p(as negative) 0.012 | English same size: -0.231 .. -0.013 (median -0.127)
+  solved plaintext   r -0.089 | shuffled: 2.5% -0.074 median -0.004 97.5% +0.072, p(as negative) 0.009 | English same size: -0.231 .. -0.013 (median -0.127)
+  English            r -0.133 | shuffled: 2.5% -0.033 median -0.000 97.5% +0.033, p(as negative) 0.001 | English same size: -0.168 .. -0.071 (median -0.125)
+
+equal runes at lag d, inside one word vs across a word break (x 29, so 1.00 = chance):
+  unsolved cipher     d1 0.18/0.23  d2 1.01/0.96  d3 1.07/0.93  d4 1.18/0.98  d5 1.43/1.01  d6 0.71/1.05
+  solved cipher       d1 0.69/0.90  d2 1.18/1.81  d3 1.35/1.53  d4 1.43/1.55  d5 1.59/1.64  d6 1.50/1.41
+  solved plaintext    d1 0.68/0.98  d2 1.18/1.99  d3 1.50/1.75  d4 1.66/1.63  d5 2.16/1.69  d6 1.62/1.75
+  English             d1 0.92/0.82  d2 0.89/1.58  d3 1.40/1.88  d4 1.63/1.59  d5 1.83/1.83  d6 1.59/1.91
+
+word-internal echoes, z (true breaks) and p vs re-placed breaks:
+  unsolved cipher    lag-5 equality z  3.61 (shuffled lengths mean  0.65 p 0.001; random breaks mean  0.87 p 0.003) | lag-6 map z  5.04 ( 0.47 p 0.001;  0.80 p 0.001)
+  solved cipher      lag-5 equality z  2.19 (shuffled lengths mean  2.36 p 0.595; random breaks mean  3.17 p 0.799) | lag-6 map z  1.41 ( 0.22 p 0.158;  0.33 p 0.134)
+  solved plaintext   lag-5 equality z  4.33 (shuffled lengths mean  2.76 p 0.130; random breaks mean  3.72 p 0.286) | lag-6 map z  0.71 ( 0.14 p 0.338;  0.21 p 0.280)
+  English            lag-5 equality z  6.50 (shuffled lengths mean  6.47 p 0.520; random breaks mean  8.45 p 0.952) | lag-6 map z  4.58 ( 0.92 p 0.001;  1.43 p 0.001)

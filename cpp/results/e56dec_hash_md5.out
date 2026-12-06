@@ -1,0 +1,25 @@
+plant pg10 runes       off 1644628 conv 0 -> found 1644628 conv 0  s1 -3.105 s2 -2.383 fillers read 18  OK
+   _the.old_.ph_ilosopher.and.explore.thyself.herein.are.demanded.th_e.eye.and._the.ner_ue.on
+plant pg131 GP         off   74705 conv 2 -> found   74705 conv 2  s1 -3.167 s2 -2.459 fillers read 19  OK
+   th_e.moistur_e.calculated.the.silicates.and.the.potash.but._in.all.dells.a_nd._pond.hole_s
+plant lp_plain         off     273 conv 4 -> found     273 conv 4  s1 -3.152 s2 -2.249 fillers read 18  OK
+   t_old.me.tha_t.they.h_ad.some.in.the_.ice.houses.at._fresh.pond.fiue.year_s.old_.w_hich.wa
+plant pg2944 runes     off  104169 conv 1 -> found  104169 conv 1  s1 -3.215 s2 -2.509 fillers read 15  OK
+   perhaps._the.musi_cian.bru_tus.the.liberat_er.of.the.ro_man.people.fr_om.their.cngs.and.th
+plant 256-byte block   off     206 conv 0 -> found     206 conv 0  s1 -3.213 s2 -2.313 fillers read 21  OK
+   _the.ou_tside.o_f.six.o_r.seuen.feet.and._yet.the.r_ater.she_d.b_y.the.surroundng.hi_lls.i
+plant phi_n            off   14827 conv 0 -> found   14827 conv 0  s1 -3.267 s2 -2.312 fillers read 20  OK
+   be.i.may.b_e.earth.ag_ain.and.wh_y.should.i.trou_ble.myself._any._more.whilst.i.seec.to.pl
+
+source                 length   best stage-2 (4-gram/rune; English ~ -2.2, plants above) over 8 windows | shuffled-key null
+md5("abc") = 900150983cd2...
+hash mode: 5622 passphrases x 6 streams x 8 segment starts x 6 conventions, stage 2 directly (offset 0)
+real: best -3.346 [his hand to | counter bytes<232 mod 29 | seg 7 conv 3]
+   _chtupthy.tthhdm.xsgth.ceai.omd.wbeasyeobpjwp.uxiaaed.nngrp.eaua._ria.uerth.est.orre_c.wae
+null (5622 random passphrases): best -3.349
+plant (chain bytes<232, "SOMEWISDOMAMASS"): -2.320
+   men.s_ay.that.a.stitc_h.i_n.time.saues.nine_.a_nd.at_.they.tace.a.thousand.stitches.t_o.da
+
+real	45m27.905s
+user	56m23.669s
+sys	0m0.395s

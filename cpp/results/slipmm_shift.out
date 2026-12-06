@@ -1,0 +1,21 @@
+unsolved: best LLR  -0.7 (P 504 s 7)  -0.7 (P 503 s 7)  -0.7 (P 505 s 7)  -0.7 (P 502 s 7)  -0.7 (P 501 s 7)
+shuffled 0: best LLR  2.8 (P 1086 s 23)  2.8 (P 1085 s 23)  2.8 (P 1084 s 23)
+shuffled 1: best LLR  4.5 (P 1041 s 6)  4.5 (P 1040 s 6)  4.5 (P 1042 s 6)
+shuffled 2: best LLR  4.1 (P 527 s 17)  4.1 (P 526 s 17)  4.0 (P 528 s 17)
+shuffled 3: best LLR  10.2 (P 572 s 15)  10.2 (P 571 s 15)  10.2 (P 570 s 15)
+shuffled 4: best LLR  1.9 (P 797 s 1)  1.9 (P 798 s 1)  1.9 (P 799 s 1)
+shuffled 5: best LLR  3.3 (P 1200 s 28)  3.3 (P 1199 s 28)  3.2 (P 1198 s 28)
+shuffled 6: best LLR  3.1 (P 625 s 17)  3.1 (P 624 s 17)  3.1 (P 626 s 17)
+shuffled 7: best LLR  1.6 (P 509 s 13)  1.6 (P 510 s 13)  1.6 (P 508 s 13)
+planted P=500: best LLR  14.5 (P 500 s 7)  14.5 (P 501 s 7)  14.5 (P 499 s 7)
+planted P=500: best LLR  5.4 (P 499 s 7)  5.4 (P 498 s 7)  5.4 (P 497 s 7)
+planted P=500: best LLR  6.9 (P 500 s 7)  6.9 (P 499 s 7)  6.9 (P 501 s 7)
+planted P=1000: best LLR  1.7 (P 796 s 9)  1.7 (P 797 s 9)  1.7 (P 795 s 9)
+planted P=1000: best LLR  8.9 (P 991 s 7)  8.9 (P 990 s 7)  8.9 (P 992 s 7)
+planted P=1000: best LLR  5.0 (P 1098 s 15)  5.0 (P 1099 s 15)  5.0 (P 1097 s 15)
+planted P=1000: best LLR  5.2 (P 997 s 7)  5.2 (P 998 s 7)  5.2 (P 996 s 7)
+planted P=1000: best LLR  3.6 (P 996 s 7)  3.6 (P 995 s 7)  3.6 (P 997 s 7)
+
+real	3m2.483s
+user	48m0.779s
+sys	0m0.161s

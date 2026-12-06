@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 480
+margin 0.063 {"stream":"nt_carm","seg":7,"unit":"clause","conv":"sub","offset":6222,"score":-3.458,"second":-3.520,"text":"ytwffeoujianeoey|pmaoedraexngxoseayixbyiaplimb|heeongseaoeoetsxneaeeanyheaxiangoe"}
+margin 0.050 {"stream":"nt_phi_2n1","seg":15,"unit":"clause","conv":"sub","offset":4984,"score":-3.498,"second":-3.548,"text":"fcensulbixrtaegaeoethxoethoehlng|dustthpdejelhcaeamgrtaeeojyr|eanmoismffjhngoihlae"}
+margin 0.050 {"stream":"nt_phi_p1","seg":14,"unit":"clause","conv":"beau","offset":9128,"score":-3.508,"second":-3.558,"text":"rtiangyjoep|thuprfsetfwlrndmeangymhooeeoia|ntiatphwpyeopfealngoengtthpngnget|raue"}
+margin 0.046 {"stream":"nt_phi_p1","seg":9,"unit":"clause","conv":"beau","offset":9698,"score":-3.514,"second":-3.560,"text":"eowngoeugbeamsoedoeeeongriangcanfth|diadtiayfbiyeancthththoyoxeaith|lfueabsiajeap"}
+margin 0.042 {"stream":"nt_carm","seg":13,"unit":"clause","conv":"beau","offset":5514,"score":-3.526,"second":-3.568,"text":"emebashngfaeiajbngfcugea|eaanwbthbsbxcsgnuaaeoseadpau|stngsioelsoengnfileobngpoes"}
+margin 0.041 {"stream":"nt_phi_p1","seg":15,"unit":"line","conv":"add+atbash","offset":13175,"score":-3.503,"second":-3.545,"text":"eiwwngfleorxplgjnglctn|meatbaedyaednreoiamiabad|oethaesioexlgngeoariianhsdw|ngfae"}
+margin 0.039 {"stream":"nt_gap_cum2","seg":12,"unit":"clause","conv":"beau","offset":10676,"score":-3.467,"second":-3.506,"text":"ofaleomhoewfaeeofnyae|cettcyeofcgdbhtudoexaempeiai|osethisbydiaoethtpwuxdwceaogd|"}
+margin 0.039 {"stream":"nt_carm","seg":12,"unit":"clause","conv":"add+atbash","offset":1432,"score":-3.484,"second":-3.523,"text":"rhthngsthfwreeoialway|gydbhnrxthaioeaxeahgiaaeoeotrng|rdfjhceaeoeooyxangwthouswyr"}
+margin 0.039 {"stream":"nt_carm","seg":12,"unit":"line","conv":"add","offset":4295,"score":-3.527,"second":-3.566,"text":"yhaewaeaeueagjithoeiaymapthy|nlhxthoemfrrgedjpuoe|blmmcxcoedoedeohfngthi|mswmthtth"}
+margin 0.038 {"stream":"nt_phi_p1","seg":9,"unit":"line","conv":"beau","offset":14941,"score":-3.518,"second":-3.556,"text":"udiehciaaiiageoihaeeay|thfiacrliahgyeeatwaea|rrooeeidyoeeapaexiaetn|ethneoeouthsm"}

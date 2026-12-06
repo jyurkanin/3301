@@ -1,0 +1,16 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant Java Random.nextInt(29)      seed 12089927 conv 0 -> -2.192 [seed 12089927, window 0, conv 0, stage1 -3.111] OK
+   perpet_ual.suggestians.and_.prouocat_ians._it.is._not.in_.uain.that.the.farmer.r
+plant MSVC rand() % 29             seed 2436336 conv 1 -> -2.280 [seed 2436336, window 0, conv 1, stage1 -3.097] OK
+   _me.name._of.the.last.of.that.race.in.the.s_and._and.the_a.resumed.his.worc.by.t
+
+seeds 0..2^24, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+Java Random.nextInt(29)      best -3.395 [seed 11431235, window 0, conv 0, stage1 -3.211, seg 7]
+   rthirtue_.o_eoje.thcboe.neaf.upn.wxidnpeommxoe.iaweany.d_if.one._lw.oealm.n_i.feophi.gnedt
+MSVC rand() % 29             best -3.409 [seed 9425305, window 3, conv 2, stage1 -3.218, seg 11]
+   isod.a_.sight.ourr.eogyee.hmaste.nmyau.flyaua._sj.iahj.cpwpdthlcm.eaibeooeoh.iyea.luufm.nh
+
+real	68m21.016s
+user	1089m49.853s
+sys	0m3.101s

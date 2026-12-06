@@ -1,0 +1,21 @@
+pages: 12947 runes, IoC 0.9998, unigram chi2 25.7 (28 df), max rune excess z 2.11
+
+fillers English letters (unencrypted plaintext)  at  9.0% of runes: IoC 1.0059, chi2   103.9 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers English letters (unencrypted plaintext)  at  4.5% of runes: IoC 1.0014, chi2    45.7 | share as flat as the pages: IoC 0.0190, chi2 0.0190
+fillers English letters (unencrypted plaintext)  at  2.0% of runes: IoC 1.0002, chi2    30.4 | share as flat as the pages: IoC 0.3015, chi2 0.3015
+fillers one fixed rune                           at  9.0% of runes: IoC 1.2156, chi2  2818.6 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers one fixed rune                           at  4.5% of runes: IoC 1.0536, chi2   721.9 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers one fixed rune                           at  2.0% of runes: IoC 1.0105, chi2   163.5 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers one of the 4 commonest English runes     at  9.0% of runes: IoC 1.0481, chi2   650.9 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers one of the 4 commonest English runes     at  4.5% of runes: IoC 1.0119, chi2   182.6 | share as flat as the pages: IoC 0.0000, chi2 0.0000
+fillers one of the 4 commonest English runes     at  2.0% of runes: IoC 1.0023, chi2    57.5 | share as flat as the pages: IoC 0.0015, chi2 0.0015
+fillers uniform (the E56w+n model)               at  9.0% of runes: IoC 0.9999, chi2    26.6 | share as flat as the pages: IoC 0.4845, chi2 0.4845
+
+largest share f of English-letter fillers the pages allow (IoC as flat in >= 5% of 2,000 sims):
+  f 0.00: 0.5225
+  f 0.01: 0.4500
+  f 0.02: 0.2990
+  f 0.03: 0.1365
+  f 0.04: 0.0525
+  f 0.05: 0.0090
+  f 0.06: 0.0005

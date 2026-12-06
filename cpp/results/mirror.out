@@ -1,0 +1,50 @@
+seg 7: 729 runes
+seg 8: 1145 runes
+seg 9: 1729 runes
+seg 11: 1894 runes
+seg 12: 1021 runes
+seg 13: 1524 runes
+seg 14: 1589 runes
+seg 15: 3316 runes
+plant n=300 (B keyed by A's key reversed, fillers 0.4, skips): mirrored score 4.4 z -0.9 | forward 5.3 z -0.2
+plant n=600 (B keyed by A's key reversed, fillers 0.4, skips): mirrored score 7.5 z +0.1 | forward 6.8 z -0.4
+plant n=1200 (B keyed by A's key reversed, fillers 0.4, skips): mirrored score 8.6 z -1.1 | forward 8.7 z -0.8
+
+pair                 mirrored (A vs B reversed)   forward (A vs B)
+seg  7 vs  7 (self)       6.0 z -2.83       -
+seg  7 vs  8              8.5 z -0.31       8.758 z 0.433
+seg  7 vs  9              7.3 z -1.48       8.237 z -0.49
+seg  7 vs 11              8.9 z -0.22       9.598 z 0.495
+seg  7 vs 12              8.2 z -0.18       8.315 z 0.219
+seg  7 vs 13              9.3 z +0.53       7.029 z -1.76
+seg  7 vs 14              9.0 z +0.23       8.230 z -0.37
+seg  7 vs 15              9.6 z +0.28       8.156 z -1.14
+seg  8 vs  8 (self)       6.4 z -3.24       -
+seg  8 vs  9             11.4 z +1.53       10.08 z -0.22
+seg  8 vs 11              9.9 z -0.14       8.258 z -1.46
+seg  8 vs 12              9.4 z +0.91       7.471 z -1.47
+seg  8 vs 13              9.8 z +0.05       9.854 z 0.139
+seg  8 vs 14             11.1 z +1.33       10.00 z 0.034
+seg  8 vs 15             11.2 z +0.48       11.61 z 0.916
+seg  9 vs  9 (self)       8.8 z -1.99       -
+seg  9 vs 11             10.4 z -0.35       13.33 z 1.927
+seg  9 vs 12              8.5 z -1.55       11.41 z 1.386
+seg  9 vs 13             11.1 z +0.82       9.391 z -0.55
+seg  9 vs 14             11.4 z +0.73       10.36 z -0.25
+seg  9 vs 15             12.4 z +0.78       10.11 z -1.32
+seg 11 vs 11 (self)       9.6 z -1.14       -
+seg 11 vs 12             10.1 z +0.06       9.672 z 0.059
+seg 11 vs 13              9.6 z -0.86       11.06 z -0.20
+seg 11 vs 14              9.8 z -0.72       11.03 z 0.416
+seg 11 vs 15             11.7 z -0.57       15.57 z 1.910
+seg 12 vs 12 (self)       7.1 z -1.68       -
+seg 12 vs 13              9.0 z -0.45       9.660 z -0.02
+seg 12 vs 14              9.0 z -0.22       8.675 z -0.70
+seg 12 vs 15             10.7 z +0.15       8.820 z -1.42
+seg 13 vs 13 (self)       9.0 z -1.24       -
+seg 13 vs 14             11.8 z +1.42       9.288 z -0.98
+seg 13 vs 15             10.3 z -0.97       12.20 z 0.370
+seg 14 vs 14 (self)       8.2 z -2.18       -
+seg 14 vs 15             12.2 z +0.31       10.85 z -0.17
+seg 15 vs 15 (self)       9.9 z -2.41       -
+max z: mirrored +1.53 over 36 tests, forward +1.93 over 28 (the max of ~30 null z's is about +2.0 to +2.5)

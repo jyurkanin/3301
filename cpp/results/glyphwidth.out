@@ -1,0 +1,4 @@
+506 full lines used; fitted widths (relative to the mean rune), separator 0.26; rms line-width error 0.035
+  ea1.73 u1.29 x1.27 e1.22 t1.20 d1.19 y1.18 ia1.17 p1.16 m1.15 c1.12 ng1.05 h1.00 oe0.99 w0.98 j0.96 g0.94 eo0.91 n0.88 s0.85 f0.83 r0.83 o0.82 ae0.79 th0.77 l0.77 a0.75 b0.74 i0.48
+unsolved: 537 line starts; correlation of fitted width with line-start excess r = +0.758 (permutation p 0.0000); mean width of line-start runes 1.063
+solved  : 140 line starts; correlation of fitted width with line-start excess r = +0.437 (permutation p 0.0105); mean width of line-start runes 1.053

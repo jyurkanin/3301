@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 2016
+margin 0.075 {"stream":"gfib_blocks","seg":8,"unit":"clause","conv":"beau+atbash","offset":16748,"score":-3.487,"second":-3.562,"text":"ethejsbiaecmbbjrean|litteothexftrleojlbwwmngnwaea|mgrhlngxpoyedesholprheangthm|yi"}
+margin 0.072 {"stream":"lp_text_gp","seg":14,"unit":"line","conv":"beau","offset":14828,"score":-3.509,"second":-3.581,"text":"dngfeospyyiambteaeltheaea|foetaeobteomeaaeaoecfpla|paaeuucjaeaeleodluere|ngneareh"}
+margin 0.063 {"stream":"lp_text","seg":8,"unit":"clause","conv":"sub","offset":4160,"score":-3.477,"second":-3.540,"text":"hucrixiaewtnguxgooe|inonweagwthphrspauplxyugcng|nclusethgcdoewngbeotyyeaplljt|tno"}
+margin 0.056 {"stream":"sigma_n","seg":9,"unit":"clause","conv":"beau","offset":5924,"score":-3.498,"second":-3.554,"text":"bmaefxooeoecdrnthbiaeiaxeapael|meansofixwbseaecngngthngiaeotseaeo|rhaboysfelthiaae"}
+margin 0.055 {"stream":"lp_sha_hash_ctr","seg":15,"unit":"line","conv":"beau","offset":6509,"score":-3.521,"second":-3.576,"text":"xprdwuoerliaxardboeaex|yutrthyaewtgxpfswndea|eesnleahbaedywbngeynpg|stdcngiayctng"}
+margin 0.054 {"stream":"sum_phi_n","seg":12,"unit":"clause","conv":"add","offset":1537,"score":-3.490,"second":-3.544,"text":"ucnfhtnrjbpafaethh|yyiathhxeetalriaxtaengxeaoemj|eearneoeaeongxoedjheiaptheopnfeo"}
+margin 0.054 {"stream":"pi29","seg":15,"unit":"clause","conv":"beau+atbash","offset":15948,"score":-3.487,"second":-3.541,"text":"sediedjxwneaygangaeoeigjfajj|etthwdfsileafpmooxaengeweathom|atealicngiaxylooethmc"}
+margin 0.051 {"stream":"sigma_n","seg":11,"unit":"line","conv":"add","offset":13299,"score":-3.524,"second":-3.574,"text":"ddarcaelmnjucigyaejooey|thyoawbeodonghthhingneo|aeraianglfaeeoeamgyeaepmowy|obaew"}
+margin 0.050 {"stream":"lp_sha_hash_ctr","seg":13,"unit":"clause","conv":"beau","offset":4434,"score":-3.507,"second":-3.558,"text":"baseprbwaesaepieoujgial|walhdgmtyitrceagaeltreacgal|toefwsngoxnyocealnneaweaaepea"}
+margin 0.050 {"stream":"n_times_prime","seg":12,"unit":"clause","conv":"add","offset":18682,"score":-3.481,"second":-3.531,"text":"runrxmhoeybeoyeongtha|foeiagxbbwthguyxcffthngwftpny|ngarpethjifoeoeplxiaftoejfaeae"}

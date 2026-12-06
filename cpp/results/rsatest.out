@@ -1,0 +1,5 @@
+256 bytes
+tokens as printed, big-endian: bits 2048, even, smallest factor < 1e7: 2, Fermat-2 fail, perfect power no, gcd(n, 3301*1033) 1
+tokens as printed, little-endian: bits 2047, odd, smallest factor < 1e7: 5, Fermat-2 fail, perfect power no, gcd(n, 3301*1033) 1
+tokens reversed, big-endian: bits 2047, odd, smallest factor < 1e7: 5, Fermat-2 fail, perfect power no, gcd(n, 3301*1033) 1
+tokens reversed, little-endian: bits 2048, even, smallest factor < 1e7: 2, Fermat-2 fail, perfect power no, gcd(n, 3301*1033) 1

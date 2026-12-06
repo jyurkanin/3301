@@ -1,0 +1,4 @@
+           words | short (<=2) right after long (>=6) | long right after short             | short after short              | long after long               
+unsolved    2926 |  20.5% (shuffled 19.2%, p 0.163)   |  28.4% (shuffled 27.7%, p 0.338)   |  19.5% (shuffled 19.2%, p 0.587) |  25.3% (shuffled 27.5%, p 0.055)
+solved       743 |  34.3% (shuffled 28.2%, p 0.022)   |  31.1% (shuffled 23.0%, p 0.001)   |  21.5% (shuffled 27.9%, p 0.006) |  18.9% (shuffled 22.9%, p 0.103)
+English     2926 |  38.2% (shuffled 30.3%, p 0.000)   |  26.4% (shuffled 21.1%, p 0.000)   |  20.1% (shuffled 30.3%, p 0.000) |  17.3% (shuffled 21.2%, p 0.006)

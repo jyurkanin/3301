@@ -1,0 +1,39 @@
+
+key = English with probability lam, else uniform (sub sign):
+  lam 0.1: IoC 1.0005 +- 0.0007, pages' z  -0.9, share of windows as flat as the pages 0.165
+  lam 0.2: IoC 1.0020 +- 0.0010, pages' z  -2.3, share of windows as flat as the pages 0.010
+  lam 0.3: IoC 1.0047 +- 0.0014, pages' z  -3.5, share of windows as flat as the pages 0.000
+  lam 0.5: IoC 1.0131 +- 0.0022, pages' z  -6.1, share of windows as flat as the pages 0.000
+  lam 0.7: IoC 1.0255 +- 0.0030, pages' z  -8.7, share of windows as flat as the pages 0.000
+
+per segment (English running key, sub, fillers 40%, repair):
+  seg  7 ( 729 runes): IoC 0.9884 | running key 1.0386, share as flat 0.0000 | flat key: share as flat 0.128
+  seg  8 (1145 runes): IoC 1.0044 | running key 1.0398, share as flat 0.0000 | flat key: share as flat 0.750
+  seg  9 (1729 runes): IoC 0.9994 | running key 1.0403, share as flat 0.0000 | flat key: share as flat 0.455
+  seg 11 (1894 runes): IoC 1.0004 | running key 1.0405, share as flat 0.0000 | flat key: share as flat 0.568
+  seg 12 (1021 runes): IoC 0.9940 | running key 1.0390, share as flat 0.0000 | flat key: share as flat 0.220
+  seg 13 (1524 runes): IoC 0.9923 | running key 1.0396, share as flat 0.0000 | flat key: share as flat 0.048
+  seg 14 (1589 runes): IoC 0.9961 | running key 1.0398, share as flat 0.0000 | flat key: share as flat 0.193
+  seg 15 (3316 runes): IoC 0.9994 | running key 1.0400, share as flat 0.0000 | flat key: share as flat 0.362
+pages: 12947 runes, IoC 0.9998
+English plaintext alone: IoC 1.7654
+
+key Meditations  sub p+k       fillers no : IoC 1.0498 +- 0.0044   pages' z  -11.5
+key Meditations  sub p+k       fillers 40%: IoC 1.0409 +- 0.0035   pages' z  -11.8
+key Meditations  add p-k       fillers no : IoC 1.0468 +- 0.0046   pages' z  -10.1
+key Meditations  add p-k       fillers 40%: IoC 1.0383 +- 0.0039   pages' z   -9.8
+key Meditations  Beaufort k-p  fillers no : IoC 1.0462 +- 0.0038   pages' z  -12.1
+key Meditations  Beaufort k-p  fillers 40%: IoC 1.0384 +- 0.0041   pages' z   -9.3
+key Bible        sub p+k       fillers no : IoC 1.0500 +- 0.0054   pages' z   -9.3
+key Bible        sub p+k       fillers 40%: IoC 1.0416 +- 0.0049   pages' z   -8.5
+key Bible        add p-k       fillers no : IoC 1.0472 +- 0.0057   pages' z   -8.3
+key Bible        add p-k       fillers 40%: IoC 1.0394 +- 0.0052   pages' z   -7.7
+key Bible        Beaufort k-p  fillers no : IoC 1.0466 +- 0.0053   pages' z   -8.9
+key Bible        Beaufort k-p  fillers 40%: IoC 1.0393 +- 0.0050   pages' z   -7.8
+key Emerson      sub p+k       fillers no : IoC 1.0478 +- 0.0044   pages' z  -10.8
+key Emerson      sub p+k       fillers 40%: IoC 1.0389 +- 0.0036   pages' z  -10.7
+key Emerson      add p-k       fillers no : IoC 1.0446 +- 0.0043   pages' z  -10.4
+key Emerson      add p-k       fillers 40%: IoC 1.0371 +- 0.0039   pages' z   -9.4
+key Emerson      Beaufort k-p  fillers no : IoC 1.0447 +- 0.0043   pages' z  -10.4
+key Emerson      Beaufort k-p  fillers 40%: IoC 1.0370 +- 0.0038   pages' z   -9.8
+uniform key (reference): IoC 1.0000 +- 0.0006   pages' z   -0.3

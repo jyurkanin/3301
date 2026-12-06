@@ -1,0 +1,18 @@
+block: 256 bytes
+
+variant                               print  maxrun OpenPGP chain (bytes: tags)  DER        zlib/raw/gzip  signature
+as is                                  0.40       5   0:                         no         -3/-3(2)/-3    -
+as is + bytes reversed                 0.40       5   0:                         no         -3/-3(0)/-3    -
+nibble-swapped                         0.34       6 189: 15(126) 7(59)           no         -3/-3(0)/-3    -
+nibble-swapped + bytes reversed        0.34       6   0:                         no         -3/-3(0)/-3    -
+bit-reversed                           0.38       5   0:                         no         -3/-3(4)/-3    -
+bit-reversed + bytes reversed          0.38       5   0:                         no         -3/-3(89)/-3   -
+complemented                           0.38       4   0:                         no         -3/-3(0)/-3    -
+complemented + bytes reversed          0.38       4 256: 11(255)                 no         -3/-3(0)/-3    -
+quarters reversed                      0.40       5   0:                         no         -3/-3(4)/-3    -
+quarters reversed + bytes reversed     0.40       5   0:                         no         -3/-3(0)/-3    -
+byte pairs swapped                     0.40       5   0:                         no         -3/-3(0)/-3    -
+byte pairs swapped + bytes reversed    0.40       5   0:                         no         -3/-3(0)/-3    -
+
+zlib codes: 1 = stream end (valid), -3 = data error, -5 = needs more input (valid so far). raw deflate output bytes in ().
+OpenPGP: a random first byte starts a well-formed packet about half the time, so only a chain to exactly 256 bytes means anything.

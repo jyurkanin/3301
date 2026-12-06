@@ -1,0 +1,10 @@
+280 keywords x 2 signs x 8 streams x 1000 offsets x 8 windows x 6 conventions
+plant (totient + divinity, offset 377, conv 2): -2.381 [totient + diuinity, offset 377, seg 0, conv 2, stage1 -3.193]
+   th_e.r_eality.this_._is.always.exhilaratng.and.sub_lime.by_.closng.the.eyes.and.slumb_erng
+real: best -3.427 [totient + belong, offset 669, seg 15, conv 2, stage1 -3.245]
+   the_._mfoeb.btedw.ashe.edn.iailbae.ioeom.um.thngps_welsmch.jtb.ngaeo.dj.ndoeth.tngsiapia.r
+null (streams shuffled): best -3.431 [primes - for, offset 784, seg 11, conv 1, stage1 -3.237]
+
+real	19m18.418s
+user	307m11.626s
+sys	0m1.108s

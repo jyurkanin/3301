@@ -1,0 +1,13 @@
+page/segment start     n  56 IoC 1.092 : f1 u2 th2 o0 r1 c4 g1 w1 h5 n2 i0 j0 eo1 p3 x2 s2 t1 b0 e1 m2 l5 ng4 oe1 d4 a2 ae0 y2 ia3 ea4
+line starts a word     n 149 IoC 1.220 : f5 u4 th3 o2 r1 c5 g4 w5 h8 n1 i3 j3 eo7 p13 x7 s3 t0 b3 e2 m2 l4 ng6 oe9 d10 a5 ae5 y13 ia8 ea8
+line starts mid-word   n 388 IoC 1.058 : f13 u18 th13 o10 r4 c17 g9 w7 h14 n9 i6 j13 eo10 p17 x15 s10 t13 b9 e17 m22 l12 ng17 oe17 d18 a10 ae15 y9 ia18 ea26
+last rune of the previous line: before a word-start line IoC 1.044 (n 149); before any line IoC 1.007
+word-start lines on 53 pages; leave-one-page-out IoC 1.185 .. 1.253 (dropping page 23 gives the lowest)
+same line number within page: coincidence x29 0.811; p vs shuffled line numbers 0.9908
+unsolved (7-9, 11-15)      word starts  2918, line-starting  149: chi2 vs pool   55.9, perm p 0.0007 | P 13 (exp 5.5), Y 13 (exp 5.1)
+unsolved first half        word starts  1239, line-starting   74: chi2 vs pool   48.9, perm p 0.0040 | P 10 (exp 2.7), Y 8 (exp 2.6)
+unsolved second half       word starts  1679, line-starting   75: chi2 vs pool   41.2, perm p 0.0349 | P 3 (exp 2.8), Y 5 (exp 2.5)
+solved sections            word starts   735, line-starting   60: chi2 vs pool   25.6, perm p 0.4616 | P 2 (exp 2.1), Y 4 (exp 2.0)
+line-starting words (n 149): best fixed-key fit 5.37 nats (conv 0, k 18, English share 0.3)
+null (149 random word-initial runes): median 2.28, 95% 4.73, max 10.19; p 0.0280
+plant at that share: mean 6.87 nats

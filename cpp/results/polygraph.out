@@ -1,0 +1,20 @@
+
+PG1b: z against a doublet-rule null (q 0.81)
+unsolved                           w1.039/1.023(+2.0) 1.016/1.022(-0.8) 1.033/1.022(+1.6) | w1.157/1.035(+1.8) 1.080/1.049(+0.6) 0.985/1.045(-1.1) 1.061/1.038(+0.5) |
+
+PG1c: unigram IoC (x29) after the table, 100 tables x random start; pages 0.9998, flat-key sd ~0.004
+  random pair table      mean 1.0623 sd 0.0182  min 1.0266 max 1.1266  (pages z -3.4)
+  random triple table    mean 1.0080 sd 0.0027  min 1.0020 max 1.0164  (pages z -3.0)
+  Hill 2x2               mean 1.0675 sd 0.0586  min 1.0156 max 1.2764  (pages z -1.2)
+  Hill 3x3               mean 1.0076 sd 0.0093  min 1.0006 max 1.0909  (pages z -0.8)
+columns per n: word-aligned (w), then global alignments 0..n-1; IoC x 29^n (z vs shuffle)
+unsolved                           w1.039(+5.4) 1.016(+2.9) 1.033(+5.2) | w1.157(+2.3) 1.080(+1.5) 0.985(-0.2) 1.061(+1.2) |
+shuffle mean (sd)                  w1.000(0.007) 1.000(0.006) 1.000(0.006) | w1.004(0.067) 1.001(0.053) 0.996(0.050) 0.997(0.052) |
+plant n=2 global                   w2.842 4.998 1.401 | w12.077 5.008 5.031 4.680 |
+plant n=2 word-aligned             w7.840 2.642 2.554 | w73.753 10.788 11.244 9.968 |
+plant n=2 global +fillers          w2.182 1.748 1.682 | w6.647 3.334 3.395 3.383 |
+plant n=2 word-aligned +fillers    w4.612 2.129 2.215 | w34.711 6.837 7.207 6.787 |
+plant n=3 global                   w1.258 1.166 1.147 | w11.840 19.532 2.246 2.256 |
+plant n=3 word-aligned             w3.750 1.891 1.928 | w92.712 9.918 9.905 9.232 |
+plant n=3 global +fillers          w1.164 1.090 1.110 | w5.879 2.367 2.406 2.297 |
+plant n=3 word-aligned +fillers    w2.460 1.624 1.662 | w39.131 6.156 6.329 5.948 |

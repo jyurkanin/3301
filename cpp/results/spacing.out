@@ -1,0 +1,12 @@
+runes: whole transcription 15933; unsolved segments 7-15 12956; solved 2977
+word length % (1..11, 12+):
+unsolved               words   2928  mean 4.42  |  3.4 15.9 24.8 17.6 10.9  8.6  7.3  5.4  2.6  1.7  1.0  0.9
+solved LP plaintext    words    743  mean 4.01  |  3.9 24.2 23.7 17.8  7.5  8.7  6.3  3.4  2.0  1.2  0.5  0.7
+English (Walden+Med.)  words  60000  mean 4.00  |  4.7 24.9 21.8 16.7 10.8  7.6  4.9  3.4  2.6  1.4  0.7  0.6
+chi2 unsolved vs solved-LP shape: 196 (11 df)
+consecutive word-length correlation: unsolved -0.008, solved -0.089, English -0.121
+words per clause/sentence: unsolved 17.4 (168), solved 7.8 (95)
+echo z with TRUE breaks: lag-5 equality 3.61, lag-6 map 5.04
+same runes, breaks re-placed (1000 each):
+  word lengths shuffled              lag-5 z median  0.65 95%  2.19 (p 0.003) | lag-6 z median  0.50 95%  2.01 (p 0.001) | both p 0.001
+  breaks thrown at random            lag-5 z median  0.88 95%  2.36 (p 0.004) | lag-6 z median  0.72 95%  2.31 (p 0.001) | both p 0.001

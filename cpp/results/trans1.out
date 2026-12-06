@@ -1,0 +1,11 @@
+TOP 10 of 9504
+{"stream":"sigma_n","seg":8,"conv":"beau","perm":"spiral_corner5","offset":10799,"pre":-3.261,"full":-3.335,"text":"atitudyppreoxifbengithngexpygoewmeotnthmeandhiaciaoeddymhuofyeobteoaeaouiaoeoybwaeeorh"}
+{"stream":"primes_stride3","seg":14,"conv":"beau","perm":"spiral_corner5","offset":811,"pre":-3.312,"full":-3.349,"text":"eareparrysyaeraexfyeoealotheeljthmfoecadebpehlnggolrxxfcaeodgsaengccxeooeaeiafthbaeaeeoma"}
+{"stream":"prime_cumsum","seg":12,"conv":"add","perm":"spiral_corner3","offset":14330,"pre":-3.252,"full":-3.359,"text":"riuiaubhbaeythmhjciaajrjdpiaththwxthrxthufhgieaeaaeuiarwhoethfuommenmohuyjeothtwnyaexuu"}
+{"stream":"totient_cumsum","seg":8,"conv":"add","perm":"spiral_centre5","offset":8069,"pre":-3.307,"full":-3.362,"text":"eruaeowupbyyaemoeianggbxmbxxethxhnmaysolmtcoeeodceaxmpbaedoethtxlfipeieooegoeieathnjwea"}
+{"stream":"prime_cumsum","seg":8,"conv":"beau","perm":"spiral_corner_inv5","offset":3252,"pre":-3.297,"full":-3.365,"text":"owwetthythoaiajgiglaebtejmjiaeoeothbeaeahaaxeaeuoeiafsepailbythtmrpngeotgeiaehhyiahhaenthx"}
+{"stream":"n_times_prime","seg":8,"conv":"add","perm":"spiral_centre3","offset":959,"pre":-3.275,"full":-3.365,"text":"sprosayjuoxcdeojytaeleugfpjhiauiiajjongjrlgnthjaeaeaijlaoenuoerjtujiaoejyaeaeieofujngf"}
+{"stream":"primes_stride3","seg":15,"conv":"sub+atbash","perm":"spiral_centre3","offset":17347,"pre":-3.183,"full":-3.366,"text":"rhoodswwaesoyengiaydaeugdngnoxclthwbdoenaeaelwhergyrcpeayjahiaceabgjdfweooeniafjeanon"}
+{"stream":"primes","seg":7,"conv":"sub+atbash","perm":"spiral_centre_rev3","offset":7192,"pre":-3.113,"full":-3.372,"text":"omedthatthoutijjiaioengjrngulcthigeiawaxwghteosiaialweauaeiauoetdcpxocoetcjthyfthaeiawgmli"}
+{"stream":"sum_phi_n","seg":8,"conv":"sub+atbash","perm":"spiral_centre5","offset":6749,"pre":-3.272,"full":-3.376,"text":"lnottermeiatteodljyaeymyyealrrnoenmbateoroyueohgongnoeeotegaeehianmealsgeaabycureafbae"}
+{"stream":"primes","seg":7,"conv":"add","perm":"spiral_corner_inv5","offset":1796,"pre":-3.292,"full":-3.377,"text":"hatewteaxhjxroenthheogjgsxexdaugxsaedaeeapeahjyiuliangfiateotewhmlxiadfeocljluyiayfiau"}

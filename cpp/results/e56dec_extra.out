@@ -1,0 +1,111 @@
+plant pg10 runes       off 1644628 conv 0 -> found 1644628 conv 0  s1 -3.105 s2 -2.383 fillers read 18  OK
+   _the.old_.ph_ilosopher.and.explore.thyself.herein.are.demanded.th_e.eye.and._the.ner_ue.on
+plant pg131 GP         off   74705 conv 2 -> found   74705 conv 2  s1 -3.167 s2 -2.459 fillers read 19  OK
+   th_e.moistur_e.calculated.the.silicates.and.the.potash.but._in.all.dells.a_nd._pond.hole_s
+plant lp_plain         off     273 conv 4 -> found     273 conv 4  s1 -3.152 s2 -2.249 fillers read 18  OK
+   t_old.me.tha_t.they.h_ad.some.in.the_.ice.houses.at._fresh.pond.fiue.year_s.old_.w_hich.wa
+plant pg2944 runes     off  104169 conv 1 -> found  104169 conv 1  s1 -3.215 s2 -2.509 fillers read 15  OK
+   perhaps._the.musi_cian.bru_tus.the.liberat_er.of.the.ro_man.people.fr_om.their.cngs.and.th
+plant 256-byte block   off     206 conv 0 -> found     206 conv 0  s1 -3.213 s2 -2.313 fillers read 21  OK
+   _the.ou_tside.o_f.six.o_r.seuen.feet.and._yet.the.r_ater.she_d.b_y.the.surroundng.hi_lls.i
+plant phi_n            off   14827 conv 0 -> found   14827 conv 0  s1 -3.267 s2 -2.312 fillers read 20  OK
+   be.i.may.b_e.earth.ag_ain.and.wh_y.should.i.trou_ble.myself._any._more.whilst.i.seec.to.pl
+
+source                 length   best stage-2 (4-gram/rune; English ~ -2.2, plants above) over 8 windows | shuffled-key null
+extra mode: 46 small sources from the number clues (attempts E56D3)
+block base-60 digits      512   -3.427 (seg 15, off 358, conv 0, s1 -3.443, fillers 10) | -3.431
+   _ne.ywdxh.thplxh.ueape.oengm.lngtgf._lce.da.tmoereawaeeufbeo.thgoe.mst.io.oedsea.wfbcmthea
+block base-60 digits (rev)      512   -3.433 (seg 15, off 268, conv 2, s1 -3.428, fillers 11) | -3.414
+   cno.ytdthh.ngpiyd.eooeo_.xngx.lnt_o.fame.nc.eriagcneabrexu.iafia.gfoe.sp.eoxngs.wh_ydum.rc
+block low base-60 digit      256   -3.441 (seg 12, off 117, conv 1, s1 -3.314, fillers 2) | -3.409
+   ai.thliapug.nfh.xbioey.aewiptcoeb.thaae.eaaeb.wfmygtae.ynxaeia.xaebme.ngxoethmml.dfaetboe.
+block low base-60 digit (rev)      256   -3.429 (seg 11, off 210, conv 4, s1 -3.411, fillers 8) | -3.413
+   o_gg.dae.caeuoer.foebia.afycf.iaehbbw.ecarl._ajthwl.thoef.hrae.ydpyyngc_o.mbiunges.alt.oeo
+block bytes quantised b*29/256      256   -3.424 (seg 8, off 134, conv 5, s1 -3.522, fillers 12) | -3.423
+   eh.i_mrfxdnseow.syl.xeothth.aew_onew.ceaagxaea.iwaeng_tx.yiay_.ftthgma.thbbtsrgg_ymt.l.tho
+block bytes quantised b*29/256 (rev)      256   -3.435 (seg 11, off 193, conv 2, s1 -3.449, fillers 10) | -3.438
+   lod_.gu.bjeud.pueoth.aiapthea.thntxps.eaungyb.aesfthhu.eoyw.ugj.xeicothjiac.e_epcuw.ooae.e
+block nibble-swapped      256   -3.427 (seg 15, off 44, conv 2, s1 -3.425, fillers 5) | -3.432
+   ogm.ufama._oueae.oethml.wthj.umpthr._apth.bae.iweoaetoeeobrnwl.saec.deaf.tf.aedgi.earbpnlh
+block nibble-swapped (rev)      256   -3.426 (seg 9, off 175, conv 4, s1 -3.422, fillers 8) | -3.432
+   th_of.ther_eiil._lb.ueo.aegs.wsoyjraejs.iagwia.eorh.jbioe.wo.cx.aengmth_.liay.youasd_.ard.
+block bytes as 2-digit base-60 value      256   -3.441 (seg 12, off 117, conv 1, s1 -3.314, fillers 2) | -3.412
+   ai.thliapug.nfh.xbioey.aewiptcoeb.thaae.eaaeb.wfmygtae.ynxaeia.xaebme.ngxoethmml.dfaetboe.
+block bytes as 2-digit base-60 value (rev)      256   -3.429 (seg 11, off 210, conv 4, s1 -3.411, fillers 8) | -3.423
+   o_gg.dae.caeuoer.foebia.afycf.iaehbbw.ecarl._ajthwl.thoef.hrae.ydpyyngc_o.mbiunges.alt.oeo
+An End hash bytes          64   -3.432 (seg 12, off 60, conv 5, s1 -3.481, fillers 5) | -3.421
+   ho.faniih.ieow.ccfear.aeoedguieoe.ljth.exy.ihal_lb.eao_wng.lxwje.gcdjytx.eaaebrma.raehn.gx
+An End hash bytes (rev)       64   -3.441 (seg 15, off 41, conv 0, s1 -3.462, fillers 8) | -3.448
+   ue_.bfiax_.goeth_g.leth.im_.tjmmy.deaeaa.op.oengtngnfre_eeow.ohs.eahg.dr.woeog.xsxcjxm.eol
+An End hash hex digits      128   -3.428 (seg 7, off 25, conv 3, s1 -3.431, fillers 5) | -3.421
+   usungtoma.uerthl.axpoe.aetc.phm.ensia_nfssdp.co_nt._osea.ioi.prx.yththx.fun.gssrwia.whisht
+An End hash hex digits (rev)      128   -3.413 (seg 15, off 55, conv 2, s1 -3.455, fillers 4) | -3.421
+   ctth.inorp.yboewb.eopbth.aoec.adoeou.ygbm.ah.ypaehthxthupoeeaw.hrth.jiaea.xb.yoebo._nganoe
+An End hash quantised       64   -3.422 (seg 15, off 59, conv 1, s1 -3.411, fillers 0) | -3.428
+   hau.ngpjnr.sciasy.fiaib.oexeo.tpngft.xwaoe.eoae.hldwrcaeleabmoe.aij.gjt.re.ebyl.wngflfaen.
+An End hash quantised (rev)       64   -3.437 (seg 12, off 38, conv 3, s1 -3.452, fillers 8) | -3.427
+   so.urbythp.dog._cuga.safythhme._ri.sfea.uathfjthp._beosf.oeeaesm.woengiaaeag.iaaeuthih._pe
+block xor An End hash      256   -3.440 (seg 11, off 139, conv 5, s1 -3.419, fillers 10) | -3.420
+   r_id.eh.cthtdb.eneat.oinu_.ejiroea.cmdyc.xpfwfng.wpth.mhw.aeiaoeaxuyaeia.eowlneaei.wjg.teo
+block xor An End hash (rev)      256   -3.423 (seg 7, off 1, conv 4, s1 -3.405, fillers 8) | -3.422
+   ws_libpb.oeaeeoxg.tngdh.aeoet.h_a.thn_oeaeaeeajngb._eend.o_fp.siax.oengae.bupc.fiw.aeaeoeo
+page-30 grid rows          16   -3.428 (seg 7, off 15, conv 4, s1 -3.506, fillers 7) | -3.440
+   wathmaodae.aelust.sutx.onf.iapm.toeitheogafi_n.datl_.xrtp.rthia.ngi.iaegg.cwn.oiajopw.grae
+page-30 grid rows (rev)       16   -3.409 (seg 15, off 11, conv 4, s1 -3.508, fillers 2) | -3.427
+   upu.greatn.ydclo.poemeo.rjj.ththumw.foegw.iab.xeiayjpt_tome.s_e.mgf.ln.iaeac.cimoeiaiy.beo
+grid prime indices         16   -3.407 (seg 12, off 0, conv 2, s1 -3.444, fillers 5) | -3.426
+   thy.nailol._it.imbeoia.uwbiatjaeh.yre.cji.hfmtheaif.aepieh.naeoiau.aaongweoe.fjoyeo.iajbd.
+grid prime indices (rev)       16   -3.437 (seg 15, off 11, conv 3, s1 -3.527, fillers 6) | -3.423
+   atw.fngothe.reotaeia.thlmg.ncia.wtjaea.ggbb.aeb.hngrleabthniawpng.rxy.tno.tp.ceoeon.ngxpae
+grid primes                16   -3.424 (seg 7, off 15, conv 3, s1 -3.488, fillers 3) | -3.442
+   uewoebthbc.eaigca.nsil.yxo.leop.aeaefwthxexgaae.tfbjp.yyiay.p_l.eas_.ngafj.hfh.ytwilf.aepf
+grid primes (rev)          16   -3.422 (seg 11, off 4, conv 3, s1 -3.462, fillers 8) | -3.442
+   n_cs.thp.bgcdr.saegs._uffu.dufoethw.yycthth.deopiaeae.iamf.xsx.eowbxpaeuthoe.hyyoeingb.oed
+Fibonacci mod 29         2000   -3.423 (seg 11, off 1906, conv 1, s1 -3.497, fillers 8) | -3.432
+   nfia.thj.otxiah.eeamf.nhaeeoa.oa_sts.othjnoe.mggdoeea.lr_.eadng._pacnmdiay.jmjba_a.eatheo.
+Fibonacci mod 29 (rev)     2000   -3.419 (seg 15, off 1891, conv 3, s1 -3.459, fillers 6) | -3.402
+   th_r.in_as.uppul.sudp.wst.fpnaia.hroej.oy._mxnngxfnynjy.iayn.bngoe.ii.oeoeoi.ngteofeooeh.t
+Lucas mod 29             2000   -3.436 (seg 15, off 1853, conv 0, s1 -3.438, fillers 3) | -3.412
+   elm.hbtfc.aejpdr.uiof.iaxae.nghseaae.eopte.ct.nhmwyhoepdweau.pjs.ieod.heo.mihg.ejeaheocae.
+Lucas mod 29 (rev)       2000   -3.429 (seg 15, off 1869, conv 4, s1 -3.458, fillers 10) | -3.396
+   wa_._ywgl.heooengi.bmhe.b_r.i_syo._uthf.aa.thwxiarnggjthwmb.tfae.cngj.oeb.nxbh.fwuoeaih.fo
+primes at Fibonacci indices       17   -3.419 (seg 12, off 13, conv 2, s1 -3.521, fillers 7) | -3.435
+   ow.mdnbeap.djth.tetiaea.jethiatia_.mag.ngfx.hiaco_ln.hnrwl.ijdeol.iaauwwngy.irngw_i.thanw.
+primes at Fibonacci indices (rev)       17   -3.444 (seg 7, off 7, conv 2, s1 -3.488, fillers 10) | -3.413
+   mfoymyoo.eeacrb.reac_.thsx.bos.tdilythcaeonf.jfiaaae.ngaxu._lj.eadx.ynaet.ngsia.eojwmno._s
+3301 square columns        25   -3.418 (seg 11, off 9, conv 0, s1 -3.504, fillers 4) | -3.441
+   ohao.eop.iaiatdeo.eopnth.dadtht.agoal_.lth_eng.coiaaeeau.ngdg.thcng.snothng_lij.ipjmbia.oa
+3301 square columns (rev)       25   -3.418 (seg 11, off 9, conv 0, s1 -3.504, fillers 4) | -3.437
+   ohao.eop.iaiatdeo.eopnth.dadtht.agoal_.lth_eng.coiaaeeau.ngdg.thcng.snothng_lij.ipjmbia.oa
+3301 square decimal digits       79   -3.438 (seg 8, off 74, conv 4, s1 -3.485, fillers 3) | -3.403
+   im.ngaeoeaubcngxta.xun.ngacf.noeciaaenoe.thowoeluo.tiarjtte.ruim.geialso.thinepaeangmojl.n
+3301 square decimal digits (rev)       79   -3.423 (seg 11, off 52, conv 2, s1 -3.449, fillers 15) | -3.433
+   _ndp.hi.mi_hae.iot_.eac_ho.ohssxs.ff_eab.ye_ceof.iiag.oweo.ngaejhnixiag.ejaethng.jrae.bpxf
+3301 square boustrophedon       25   -3.407 (seg 15, off 23, conv 1, s1 -3.486, fillers 2) | -3.404
+   ceh.hsoeeoe.issmth.pjpj.eopm.giafmc.hofo.oeo.ixeooeuwxhniajb.ahd.smc.bng.eathoen.jdjoyny.g
+3301 square boustrophedon (rev)       25   -3.407 (seg 15, off 23, conv 1, s1 -3.486, fillers 2) | -3.396
+   ceh.hsoeeoe.issmth.pjpj.eopm.giafmc.hofo.oeo.ixeooeuwxhniajb.ahd.smc.bng.eathoen.jdjoyny.g
+1033 square columns        25   -3.392 (seg 11, off 23, conv 5, s1 -3.465, fillers 6) | -3.430
+   uenm.ij.deothiac.tscs.eannsea.weaabdth.xnaecw._lubgeo.snf.seooe.jreo_ndlox.riaiabsoeeo.gbo
+1033 square columns (rev)       25   -3.392 (seg 11, off 23, conv 5, s1 -3.465, fillers 6) | -3.429
+   uenm.ij.deothiac.tscs.eannsea.weaabdth.xnaecw._lubgeo.snf.seooe.jreo_ndlox.riaiabsoeeo.gbo
+1033 square decimal digits       72   -3.454 (seg 13, off 21, conv 2, s1 -3.501, fillers 5) | -3.427
+   lty.dbo_ytoelexaf.ngbne.jieothgjo.bu.yjth.yiap.thg.x.uxo.wldn.ewfiau_o._r.ngwffhaenfu.mxcr
+1033 square decimal digits (rev)       72   -3.428 (seg 15, off 19, conv 4, s1 -3.433, fillers 6) | -3.426
+   n_j.oywga.pbngcd.oeceaeo.oepc.jaesfh.jcyx.g_.tytothyi_theobf.eauh.iabs.oeb.noetx.fllgjfc.e
+1033 square boustrophedon       25   -3.405 (seg 11, off 6, conv 5, s1 -3.412, fillers 8) | -3.410
+   esam.it.eoangia.aeal_.snbgp.eeolaega.apdcm.hnpweth._no._tth.yas_letrb.nlsyscng.iabf.ltoeae
+1033 square boustrophedon (rev)       25   -3.405 (seg 11, off 6, conv 5, s1 -3.412, fillers 8) | -3.433
+   esam.it.eoangia.aeal_.snbgp.eeolaega.apdcm.hnpweth._no._tth.yas_letrb.nlsyscng.iabf.ltoeae
+cuneiform 17 13 55 1        4   -3.451 (seg 11, off 3, conv 4, s1 -3.631, fillers 3) | -3.433
+   itngb.aeeo.nnguyn.weotf.absung.eoltcfeo._thyeeo.hos_eth.heng.fjr.peohjdfwsoe.xwaexaebw.dea
+cuneiform 17 13 55 1 (rev)        4   -3.436 (seg 13, off 0, conv 0, s1 -3.581, fillers 5) | -3.433
+   etp.oxgjhwdcanoew.oxhf.ngwnbiwr.reo.oexb.fbp.eoeo.eo.eafx.ooewb.tnpthialeo.hc.geoythngfcea
+digits 3301 1033            8   -3.449 (seg 15, off 4, conv 0, s1 -3.625, fillers 0) | -3.425
+   eant.dolaew.dpjdc.neathb.teae.bwtuea.mngths.lc.sooeoaegoebfbbia.eaym.gxng.ii.mjeob.gibdtia
+digits 3301 1033 (rev)        8   -3.449 (seg 15, off 4, conv 0, s1 -3.625, fillers 0) | -3.428
+   eant.dolaew.dpjdc.neathb.teae.bwtuea.mngths.lc.sooeoaegoebfbbia.eaym.gxng.ii.mjeob.gibdtia
+
+real	2m23.924s
+user	15m36.512s
+sys	0m0.444s

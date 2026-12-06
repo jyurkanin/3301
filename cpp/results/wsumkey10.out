@@ -1,0 +1,384 @@
+permutation 0 of 24
+no key, each map mod 29 as runes:  GP sum -3.588  index sum -3.598  (index+1) sum -3.585  Atbash GP sum -3.608  position-weighted GP sum -3.594  first rune -3.575  last rune -3.580  length -3.766
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.537 max -3.495 | p 0.810
+  [diagonals ph6, length, continuous, k-y]
+  hngtwaeyoeaelgtsswoeamaeaegjdbryaengylopasgaengdaeiathpoesgaiadddgileowiayaiangg
+== primes / totients from the c-th prime ==
+  best -3.558 | null median -3.557 max -3.551 | p 0.619
+  [totients from p(278), length, restart/segment, y-k]
+  ngolwfpfddteoeutxwlsiaaehybxwwrdoeihdjfdtnguypnoemxhwflfjreasiaiaoexoy
+== decimal digits of read orders ==
+  best -3.504 | null median -3.502 max -3.495 | p 0.810
+  [digits spiral1ccw ph62, length, restart/segment, k-y]
+  mrorearreaoeeaiangyeaiaiayrygiaeaiaygaerfaethaftheaydcaehaeiaryeaiaiaufyongdfeahorffc
+permutation 1 of 24
+no key, each map mod 29 as runes:  GP sum -3.593  index sum -3.588  (index+1) sum -3.578  Atbash GP sum -3.584  position-weighted GP sum -3.583  first rune -3.600  last rune -3.580  length -3.732
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.535 max -3.499 | p 0.857
+  [diagonals ph5, length, continuous, k-y]
+  rhatgaeaeoeyliatasongadaelgbdbrdaeeyoeosatgaengaeaengcpdswaddydoiaeogiaiaayng
+== primes / totients from the c-th prime ==
+  best -3.556 | null median -3.556 max -3.549 | p 0.571
+  [primes from p(278), length, restart/segment, y-k]
+  xheweaeoeaoeblmniabphbpiafthabinwthiatnwaheaoeipthoaeiilmjnnaebuwgoemeaangpiaf
+== decimal digits of read orders ==
+  best -3.495 | null median -3.503 max -3.498 | p 0.048
+  [digits columns ph4, length, restart/segment, k-y]
+  aoereaoiaaeoiauaoeaeaadoiaiaiaeaiaeagayoffaaecuucyuheayeaaeaiacraecyuaelgdeafueaiath
+permutation 2 of 24
+no key, each map mod 29 as runes:  GP sum -3.609  index sum -3.593  (index+1) sum -3.574  Atbash GP sum -3.607  position-weighted GP sum -3.587  first rune -3.583  last rune -3.581  length -3.745
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.547 | null median -3.536 max -3.501 | p 0.952
+  [diagonals ph5, length, continuous, k-y]
+  gtseowaaelyauhoebuaeyaaaerxdtwaeddaeaewsmtcaeaeoedyctaexgddedltheliryaeoeiay
+== primes / totients from the c-th prime ==
+  best -3.555 | null median -3.557 max -3.550 | p 0.333
+  [totients from p(626), Atbash GP sum, continuous, y-k]
+  sxiabwfwaengrsaddleodmmcfyeofneoengbriafnaeoeeolteooiasxaelcdfenaeapdnftia
+== decimal digits of read orders ==
+  best -3.493 | null median -3.500 max -3.496 | p 0.048
+  [digits columns ph13, length, restart/segment, k-y]
+  goaduyythiaiaialaeffyeacofaeygfthcdgcftheadeaiarriathiatheaeaoiayaaaoethcfngacythfr
+permutation 3 of 24
+no key, each map mod 29 as runes:  GP sum -3.602  index sum -3.597  (index+1) sum -3.586  Atbash GP sum -3.605  position-weighted GP sum -3.586  first rune -3.602  last rune -3.577  length -3.733
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.549 | null median -3.534 max -3.495 | p 0.952
+  [diagonals ph4, length, continuous, k-y]
+  drtdbubaeangacpdsgaeiangyaeghmbroenglngaecslbwaoedaeagengtgoeyoeynggjdbthmngay
+== primes / totients from the c-th prime ==
+  best -3.553 | null median -3.557 max -3.552 | p 0.095
+  [totients from p(434), length, restart/segment, y-k]
+  eaxhfttwaeboetththeaaepgclxgiiafuiaiaptnriadsnnfngihyoeigmtoewiaiangoesngehuxp
+== decimal digits of read orders ==
+  best -3.501 | null median -3.502 max -3.497 | p 0.333
+  [digits spiral1ccw rev ph75, length, restart/segment, k-y]
+  aoygthaoeyuoeyeaaeaiarcwuoiayaedryfddaeueafaueayaeiaiaiarwrooayoiaeaeaiaeaiayeaoefg
+permutation 4 of 24
+no key, each map mod 29 as runes:  GP sum -3.591  index sum -3.601  (index+1) sum -3.591  Atbash GP sum -3.598  position-weighted GP sum -3.599  first rune -3.584  last rune -3.578  length -3.735
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.541 | null median -3.535 max -3.496 | p 0.667
+  [diagonals ph0, length, restart/segment, k-y]
+  leoeialgtseowdadyycsltcaeyaaaegsoepwaeddaeaerpepuyaemyactaexgngleiaaethelir
+== primes / totients from the c-th prime ==
+  best -3.554 | null median -3.555 max -3.551 | p 0.286
+  [totients from p(620), index sum, restart/segment, k-y]
+  lytthsngbnbeaeeahtuembjtngngaengoegmpngeapgthyoeehwealhgjiablealehpiafgwyngsb
+== decimal digits of read orders ==
+  best -3.500 | null median -3.501 max -3.492 | p 0.476
+  [digits rows ph13, length, restart/segment, k-y]
+  uathfngucmawiaeaeaciayaeuiatheaoryycaecffyfeathiaauoeaefiacaeuryeauauthyiafruthaoeae
+permutation 5 of 24
+no key, each map mod 29 as runes:  GP sum -3.601  index sum -3.599  (index+1) sum -3.580  Atbash GP sum -3.604  position-weighted GP sum -3.586  first rune -3.599  last rune -3.580  length -3.745
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.549 | null median -3.535 max -3.503 | p 0.905
+  [diagonals ph1, length, restart/segment, k-y]
+  ydiadgtdhthyaeoedaecxngtgyngsaeyusderaeylyagboeeogaalngoeutoesoyeangaeoegeoaepfd
+== primes / totients from the c-th prime ==
+  best -3.556 | null median -3.557 max -3.549 | p 0.333
+  [totients from p(626), (index+1) sum, restart/segment, k-y]
+  ioufthsmcdlobbeoueaiaowxaeoeaejxngthriagtwcaepaeoceaefotjoojoxnbbewothbcpng
+== decimal digits of read orders ==
+  best -3.494 | null median -3.502 max -3.496 | p 0.048
+  [digits spiral1cw rev ph60, length, restart/segment, k-y]
+  eaofaeacyiaaethryaeoiaaoygwiaaiacfeaiauaefiaaueaufaeyoiauanguoegththaecwiayaeiaaefaaia
+permutation 6 of 24
+no key, each map mod 29 as runes:  GP sum -3.606  index sum -3.592  (index+1) sum -3.577  Atbash GP sum -3.602  position-weighted GP sum -3.594  first rune -3.595  last rune -3.587  length -3.756
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.543 | null median -3.539 max -3.496 | p 0.714
+  [diagonals ph6, length, restart/segment, k-y]
+  xngtgyydengwjsswlydiadgsoepgaalngoeutltcaeyoeaeoewsderaeiaoeoeaeceodjgyoeaedmr
+== primes / totients from the c-th prime ==
+  best -3.552 | null median -3.557 max -3.548 | p 0.095
+  [totients from p(434), length, restart/segment, y-k]
+  eaxhftjeaooeyoedfuoaepgclswcdthuiaiaptngyngtinyahhyoeigexygeaiangoesngefeangs
+== decimal digits of read orders ==
+  best -3.502 | null median -3.502 max -3.499 | p 0.381
+  [digits spiral1ccw rev ph48, length, restart/segment, k-y]
+  uyyugiaeaiaaethdyaerdyceaygeafaecaeuaengthnggiaffiafyyyeaiaeagogrthdyododofoeoiadea
+permutation 7 of 24
+no key, each map mod 29 as runes:  GP sum -3.606  index sum -3.595  (index+1) sum -3.580  Atbash GP sum -3.601  position-weighted GP sum -3.591  first rune -3.599  last rune -3.578  length -3.747
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.544 | null median -3.539 max -3.496 | p 0.667
+  [diagonals ph3, length, restart/segment, k-y]
+  ngbcbetgyadaeaotoexraeyayaeiaeoatcadaaeaehxdbcngyoeaoeupetoaeaedoemubderadd
+== primes / totients from the c-th prime ==
+  best -3.554 | null median -3.555 max -3.547 | p 0.333
+  [totients from p(434), index sum, restart/segment, k-y]
+  ynyxngwhondfxyjtnaeuwngxthelmuxhjthwweaawloeaexbbeathdaeseasorlxjojeaaex
+== decimal digits of read orders ==
+  best -3.501 | null median -3.501 max -3.491 | p 0.571
+  [digits rows ph62, length, continuous, k-y]
+  aeiathrdrcuaeeayeaaiafiaeaufthiafmduiaiaiaugcocyythrdeaciaiadthngiadryoayiafywacfea
+permutation 8 of 24
+no key, each map mod 29 as runes:  GP sum -3.601  index sum -3.596  (index+1) sum -3.584  Atbash GP sum -3.606  position-weighted GP sum -3.597  first rune -3.588  last rune -3.577  length -3.754
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.548 | null median -3.538 max -3.497 | p 0.952
+  [spiral1cw rev ph19, GP sum, restart/segment, k-y]
+  eadaeiawufiapfoephngrthcaebueseofiaeahplfdyfbpiadeotiiaeatneothaeeiateaiarhngoeoeiae
+== primes / totients from the c-th prime ==
+  best -3.561 | null median -3.554 max -3.547 | p 1.000
+  [primes from p(812), length, continuous, y-k]
+  liofaengjyaphthrngithaeaetjnthtmmoemeaeaeiirpjrybtnrbeoaehlspooejpththoetiaeaeaae
+== decimal digits of read orders ==
+  best -3.497 | null median -3.501 max -3.493 | p 0.095
+  [digits spiral1ccw rev ph41, length, restart/segment, k-y]
+  oiaiathiauyoeaiaucmaweafaecaeialaegoeiagtheaeaodiaaengcdgffthyaeiayfyiaaecwrthfiaoeroeof
+permutation 9 of 24
+no key, each map mod 29 as runes:  GP sum -3.598  index sum -3.603  (index+1) sum -3.588  Atbash GP sum -3.592  position-weighted GP sum -3.605  first rune -3.594  last rune -3.593  length -3.725
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.533 max -3.505 | p 0.857
+  [diagonals ph8, length, restart/segment, k-y]
+  jiaaiaeadgtascoeyoeyaeiaeoatgyadyacpaxoldeiaathtoetoaeaedaeaehxdeofliadoeaeuta
+== primes / totients from the c-th prime ==
+  best -3.558 | null median -3.555 max -3.550 | p 0.667
+  [totients from p(434), Atbash GP sum, continuous, k-y]
+  iaufruhngngneoeweabydomthergitmaeauaaewtiapajyeonheamjthbehugjynlxoeugti
+== decimal digits of read orders ==
+  best -3.504 | null median -3.501 max -3.494 | p 0.952
+  [digits spiral1cw ph15, length, continuous, k-y]
+  ialaegoeyrfufraeayoiaoleafyuthiauiaeayauaeaedufwtheaiaaeraoiaoiayoeafyngaeaiaaeiadeac
+permutation 10 of 24
+no key, each map mod 29 as runes:  GP sum -3.595  index sum -3.601  (index+1) sum -3.589  Atbash GP sum -3.597  position-weighted GP sum -3.599  first rune -3.590  last rune -3.580  length -3.730
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.542 | null median -3.537 max -3.503 | p 0.810
+  [diagonals ph1, length, continuous, k-y]
+  angyaewsoepgaydiadgjsswlydengwxljoliaoeoeaecsderaeyoeaeoewtltcaeoedngaewboeswy
+== primes / totients from the c-th prime ==
+  best -3.555 | null median -3.557 max -3.547 | p 0.286
+  [totients from p(280), Atbash GP sum, restart/segment, y+k]
+  aewmaloangrubgeoleayathealiawuaaaeearyfrurdndueoedmyeangngoufglrtrgecnhcu
+== decimal digits of read orders ==
+  best -3.500 | null median -3.502 max -3.497 | p 0.429
+  [digits spiral1cw rev ph66, length, continuous, k-y]
+  arfugyiafeaaecywroialogaiaeamaeeaaeiaaiadiafeaeathyygaegothiaugfaeayfdiaaefthfaefrf
+permutation 11 of 24
+no key, each map mod 29 as runes:  GP sum -3.609  index sum -3.603  (index+1) sum -3.590  Atbash GP sum -3.597  position-weighted GP sum -3.598  first rune -3.591  last rune -3.594  length -3.745
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.536 max -3.505 | p 0.857
+  [diagonals ph0, length, continuous, k-y]
+  aeysoeygtaxgaaelyauhoebudadyygpdsgayaeaaewsmtcaeaeoedyrpepungealldhxoepg
+== primes / totients from the c-th prime ==
+  best -3.559 | null median -3.557 max -3.548 | p 0.857
+  [primes from p(620), (index+1) sum, continuous, y+k]
+  hoemmdxiaimaewubosoetiaoehiathaeiayeaajcaepxeadeomtimtaangeldntroewfleaeanfaefx
+== decimal digits of read orders ==
+  best -3.491 | null median -3.501 max -3.492 | p 0.048
+  [digits spiral0cw rev ph69, length, restart/segment, k-y]
+  yeayoewfugagfeaiaeaaeaeaiaroeathiagroaerrfyeafiaiaeafaeuiayfthaeraedeaaueacaeiaothaeiaaf
+permutation 12 of 24
+no key, each map mod 29 as runes:  GP sum -3.607  index sum -3.604  (index+1) sum -3.576  Atbash GP sum -3.592  position-weighted GP sum -3.585  first rune -3.593  last rune -3.590  length -3.755
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.541 | null median -3.536 max -3.500 | p 0.571
+  [diagonals ph5, length, restart/segment, k-y]
+  gbngsrliadyyosatiaaemydutoetgoeyliadgpdsungaeaengaecsoepryyoeyaehxdbongiaaeay
+== primes / totients from the c-th prime ==
+  best -3.554 | null median -3.557 max -3.550 | p 0.238
+  [totients from p(626), (index+1) sum, continuous, k-y]
+  xenlgceotrjnoedwmnrowrjhlbbwcneaeomyjgallymxftiajuhthaiaeaemeompilungy
+== decimal digits of read orders ==
+  best -3.501 | null median -3.502 max -3.497 | p 0.238
+  [digits spiral1ccw ph78, length, restart/segment, k-y]
+  ugacudiaeaciaoeathcmiaaayyfycfuthiaaefaufeathoeoeofuothiaothiaeaeayfiafeafthaeoethrur
+permutation 13 of 24
+no key, each map mod 29 as runes:  GP sum -3.598  index sum -3.587  (index+1) sum -3.575  Atbash GP sum -3.593  position-weighted GP sum -3.557  first rune -3.608  last rune -3.595  length -3.751
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.544 | null median -3.538 max -3.501 | p 0.762
+  [diagonals ph8, length, restart/segment, k-y]
+  tgayeaaethhoehgyaeliaaegbexcdiadyaectaxoaaeoeylhsmjcaeddayotlxgaoedoeaefia
+== primes / totients from the c-th prime ==
+  best -3.556 | null median -3.557 max -3.553 | p 0.429
+  [totients from p(934), last rune, continuous, k-y]
+  loplcngthsweacngsprdxoerjgfianeatxxhiabaeaumlooebcwraeeahraeoengroeeotacathyi
+== decimal digits of read orders ==
+  best -3.500 | null median -3.502 max -3.485 | p 0.333
+  [digits spiral0cw rev ph1, length, continuous, k-y]
+  fuiayaeueaeamaeaeiawthffrcuoeyyiaeaiauffeaiaeafiathyyeafceaiaiarthfaefafaaecyaoayoeeaia
+permutation 14 of 24
+no key, each map mod 29 as runes:  GP sum -3.586  index sum -3.594  (index+1) sum -3.593  Atbash GP sum -3.616  position-weighted GP sum -3.597  first rune -3.598  last rune -3.588  length -3.748
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.547 | null median -3.539 max -3.503 | p 0.857
+  [diagonals ph2, length, restart/segment, k-y]
+  oengbubdbrdylaeactsbgaeoeayaegxoebcaedengoerpmscyydyoegsaetgaaeymthbebgngy
+== primes / totients from the c-th prime ==
+  best -3.556 | null median -3.554 max -3.547 | p 0.810
+  [primes from p(966), index sum, continuous, y+k]
+  oocngcbrjdapongeeagnlewoeoeowrwrseaofiathiaaaaeaelnhnasceomeaolyntdjepleo
+== decimal digits of read orders ==
+  best -3.493 | null median -3.503 max -3.498 | p 0.048
+  [digits spiral1cw ph0, length, restart/segment, k-y]
+  rngiaiafygaeygyfiaryafycdfgfuyriayyuoeiaaeuaeoeffuuiafaiaeafeaeaoouoydiaeaeaoao
+permutation 15 of 24
+no key, each map mod 29 as runes:  GP sum -3.590  index sum -3.587  (index+1) sum -3.593  Atbash GP sum -3.612  position-weighted GP sum -3.588  first rune -3.600  last rune -3.591  length -3.730
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.536 | null median -3.538 max -3.505 | p 0.476
+  [diagonals ph0, length, continuous, k-y]
+  bngoengyrxdbgaaelaeaegtsbthaeyaydctoebooeaengoecbmsgoeydyagsaetrmoeeyygeoebg
+== primes / totients from the c-th prime ==
+  best -3.560 | null median -3.556 max -3.545 | p 0.905
+  [totients from p(809), length, continuous, y-k]
+  udjyiwuymieayeioyelufdbicybngtngdcfaxjuijgangtigeniagngbmcfxjthreaeoea
+== decimal digits of read orders ==
+  best -3.494 | null median -3.502 max -3.496 | p 0.048
+  [digits spiral0ccw rev ph59, length, continuous, k-y]
+  mdcathyoyreaaeraiagfuyiathgoriaaoiathffaeaaeaeyfeaaeyiayiaeaeaocccoaelfoeofoangthu
+permutation 16 of 24
+no key, each map mod 29 as runes:  GP sum -3.589  index sum -3.607  (index+1) sum -3.569  Atbash GP sum -3.603  position-weighted GP sum -3.600  first rune -3.583  last rune -3.582  length -3.750
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.544 | null median -3.536 max -3.507 | p 0.667
+  [diagonals ph4, length, continuous, k-y]
+  lcbsjraeyngiaaotoesgboediaaewxdtgadoeiadupljwngyoeaeaegsltciaadyngubbtthlydia
+== primes / totients from the c-th prime ==
+  best -3.554 | null median -3.557 max -3.550 | p 0.286
+  [totients from p(966), GP sum, continuous, y-k]
+  aeaputrwoexciydsngdeoyrmaemtrgcheebpdoedngirfngxxbwutwopcoedeaymtnoeiacf
+== decimal digits of read orders ==
+  best -3.501 | null median -3.502 max -3.495 | p 0.333
+  [digits spiral1cw rev ph44, length, continuous, k-y]
+  aethfaoeariaygaeoffrialeaeaiaeagagfuraiaryngthduweaoiaocfyaeiaeafaeufydiaaoaiaiayc
+permutation 17 of 24
+no key, each map mod 29 as runes:  GP sum -3.598  index sum -3.602  (index+1) sum -3.589  Atbash GP sum -3.601  position-weighted GP sum -3.591  first rune -3.606  last rune -3.561  length -3.727
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.545 | null median -3.535 max -3.502 | p 0.857
+  [diagonals ph4, length, continuous, k-y]
+  lwssjwaeyngaagpoeswngedyaerbdtwoeaeoeylojlxcaeoeoeiaaectltgdeadaeaewjbeowaengdoe
+== primes / totients from the c-th prime ==
+  best -3.562 | null median -3.557 max -3.548 | p 1.000
+  [totients from p(434), Atbash GP sum, continuous, y+k]
+  lmmoedhnayedunjiaubthtaeumngftfgmgfseaxaeohythncxxcjdeoseoiauchngthhiathhbs
+== decimal digits of read orders ==
+  best -3.499 | null median -3.502 max -3.486 | p 0.190
+  [digits boustrophedon ph40, length, continuous, k-y]
+  uriaeiafoeaaeariaaeceathayyiaytheagoraeorfoeaeoeyaeyuaefthffiayiaiaiafeaiarguyeaeayeaiaa
+permutation 18 of 24
+no key, each map mod 29 as runes:  GP sum -3.611  index sum -3.584  (index+1) sum -3.585  Atbash GP sum -3.598  position-weighted GP sum -3.589  first rune -3.617  last rune -3.605  length -3.745
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.543 | null median -3.540 max -3.507 | p 0.667
+  [diagonals ph7, length, continuous, k-y]
+  oejubiadayrtlscaysyygeoatgaeaoeyycpexuoedmiaactdtgoeaeaeaeaegxeeogmiaeoeygt
+== primes / totients from the c-th prime ==
+  best -3.559 | null median -3.557 max -3.552 | p 0.810
+  [primes from p(966), GP sum, continuous, y+k]
+  eohaeaoeeondcjtfelloersthoeiarleueonptxhiagthwfgnyaoemrxaeaoheeangthnenghseap
+== decimal digits of read orders ==
+  best -3.495 | null median -3.502 max -3.497 | p 0.048
+  [digits spiral0cw ph59, length, continuous, k-y]
+  iadeaywoueaarathiatheaeuthfygyggiafeagaefdafaaethufiacyoeadrfiaiafaeoeaeiaoefeauwoo
+permutation 19 of 24
+no key, each map mod 29 as runes:  GP sum -3.601  index sum -3.601  (index+1) sum -3.586  Atbash GP sum -3.597  position-weighted GP sum -3.586  first rune -3.613  last rune -3.573  length -3.738
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.543 | null median -3.540 max -3.506 | p 0.714
+  [diagonals ph4, length, continuous, k-y]
+  lwsehraeyaaagpoesgngeayaerbdtgoeaeaaedojepwaeoeoeaeaectdpcdeadyngwjdithaengay
+== primes / totients from the c-th prime ==
+  best -3.551 | null median -3.556 max -3.549 | p 0.143
+  [primes from p(1071), last rune, restart/segment, y+k]
+  syajbrecihgloeycgaefcnglgjpiaaecialoedmtregoeudsfeiiaewwiddillsyiaoeuoa
+== decimal digits of read orders ==
+  best -3.494 | null median -3.503 max -3.497 | p 0.048
+  [digits spiral0ccw rev ph64, length, continuous, k-y]
+  dgaeialaciafreauthaecgeaaeayraereaoeadftheaeaaaoeauiaaiaoccooaaethfoeaeafnguaaeuoeuia
+permutation 20 of 24
+no key, each map mod 29 as runes:  GP sum -3.584  index sum -3.593  (index+1) sum -3.592  Atbash GP sum -3.607  position-weighted GP sum -3.613  first rune -3.603  last rune -3.575  length -3.728
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.539 max -3.501 | p 0.952
+  [diagonals ph0, length, restart/segment, k-y]
+  leaaelwxdtraaeddawtmhgaeyngiaaewslsgldlngdcsdeowaedoeyaegtngecaelangngwtdjth
+== primes / totients from the c-th prime ==
+  best -3.556 | null median -3.557 max -3.548 | p 0.333
+  [primes from p(278), length, restart/segment, y+k]
+  eaxsfeooeixeoeaeiawoeyulybjrildeafgtlfwsfeosyeathhpythtbdiafeoththeojaejhpngpx
+== decimal digits of read orders ==
+  best -3.500 | null median -3.500 max -3.494 | p 0.571
+  [digits spiral1cw rev ph0, length, restart/segment, k-y]
+  uariaeagiaiaeaaeeayiaiaeatheaoeoeoeaoaeiareacftheaeathyoeyyeaiadthfiaiayuoeaufaerngffoewfufd
+permutation 21 of 24
+no key, each map mod 29 as runes:  GP sum -3.598  index sum -3.603  (index+1) sum -3.588  Atbash GP sum -3.592  position-weighted GP sum -3.605  first rune -3.594  last rune -3.593  length -3.725
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.533 max -3.505 | p 0.857
+  [diagonals ph8, length, restart/segment, k-y]
+  jiaaiaeadgtascoeyoeyaeiaeoatgyadyacpaxoldeiaathtoetoaeaedaeaehxdeofliadoeaeuta
+== primes / totients from the c-th prime ==
+  best -3.558 | null median -3.555 max -3.550 | p 0.667
+  [totients from p(434), Atbash GP sum, continuous, k-y]
+  iaufruhngngneoeweabydomthergitmaeauaaewtiapajyeonheamjthbehugjynlxoeugti
+== decimal digits of read orders ==
+  best -3.504 | null median -3.501 max -3.494 | p 0.952
+  [digits spiral1cw ph15, length, continuous, k-y]
+  ialaegoeyrfufraeayoiaoleafyuthiauiaeayauaeaedufwtheaiaaeraoiaoiayoeafyngaeaiaaeiadeac
+permutation 22 of 24
+no key, each map mod 29 as runes:  GP sum -3.594  index sum -3.589  (index+1) sum -3.589  Atbash GP sum -3.593  position-weighted GP sum -3.580  first rune -3.605  last rune -3.575  length -3.726
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.543 | null median -3.538 max -3.506 | p 0.571
+  [diagonals ph0, length, continuous, k-y]
+  yngsngagxngbgaeaeoeaeoethtdbiadydyyotoebcoealnglgboesthaylyaersdthyoebylgeodbu
+== primes / totients from the c-th prime ==
+  best -3.558 | null median -3.555 max -3.539 | p 0.810
+  [primes from p(934), length, restart/segment, y-k]
+  heoeaduceeooeceaiancufswaeeatgthaeoetjfdmseoueaxlsjlmhufexthamclblngjngihnghf
+== decimal digits of read orders ==
+  best -3.500 | null median -3.502 max -3.494 | p 0.333
+  [digits spiral0cw ph3, length, continuous, k-y]
+  waoedryuyiaciaiaceaiaacyrlaciaeaeayiayuyaeyufuoryaefyoaeoeaafufoeaaengiaaiaaeacf
+permutation 23 of 24
+no key, each map mod 29 as runes:  GP sum -3.593  index sum -3.595  (index+1) sum -3.578  Atbash GP sum -3.597  position-weighted GP sum -3.593  first rune -3.624  last rune -3.581  length -3.728
+(English ~ -2.1, random ~ -3.6)
+
+== cells cycled (read orders, every phase) ==
+  best -3.546 | null median -3.533 max -3.501 | p 0.905
+  [diagonals ph0, length, continuous, k-y]
+  yngoengbgbdxraeaelaeathbstgdyayaeoboetcoengeaoegsmbcaydyoertaesgyyeoemgbeeog
+== primes / totients from the c-th prime ==
+  best -3.558 | null median -3.555 max -3.543 | p 0.905
+  [totients from p(434), last rune, continuous, k-y]
+  cdioxhnganopmrcwuoeiawowcoewfmoespxiaeoditpngaeiactiabaenspjfoealbuxsaluia
+== decimal digits of read orders ==
+  best -3.500 | null median -3.501 max -3.497 | p 0.429
+  [digits spiral1ccw rev ph43, length, restart/segment, k-y]
+  iaeayialofyeaoiaiaoeafageoeaaceaeagythiacaefdngodgfaethyeaiaiafayeagrgrooeoeiaiardeaea

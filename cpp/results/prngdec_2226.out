@@ -1,0 +1,18 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+check: Python random.seed(0); random() = 0.8444218515250481 (gives 0.8444218515250481); numpy seed 0 randint(10, size=5) = 5 0 3 3 7 (gives 5 0 3 3 7)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant glibc rand() mod 29          seed 1015239 conv 0 -> -2.159 [seed 1015239, window 0, conv 0, stage1 -3.147] OK
+   perpet_ual.suggestians.and_.prouocat_ians.it.is_.no_t.in._uain.that_.the.farmer.
+plant Python random.randrange(29)  seed 2681818 conv 0 -> -2.156 [seed 2681818, window 0, conv 0, stage1 -3.098] OK
+   usually.w_ith.light.basce_ts.an_d.left.the.world.to.darcness.and.to_.m_e.and_.th
+
+seeds 0..2^22, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+real sweep over seeds 4194304..67108864 (PRNG_S0/S1)
+glibc rand() mod 29          best -3.426 [seed 37446341, window 0, conv 2, stage1 -3.170, seg 7]
+   hbgtongxd.aeyeoeh.nhcy.eathoe.oyy.urlsen_cyto.theimi.seo_.ne_.cw_.iacgb.oeyae.mxllngx.tpna
+Python random.randrange(29)  best -3.422 [seed 38441672, window 0, conv 2, stage1 -3.220, seg 7]
+   eatthptrlo.gdend.aweoa.wcg.dio.rthcaeewsaeosh.dngoethm.thygm.rngp.nau.eogij.wob.oeoaehwj.o
+
+real	257m48.857s
+user	4086m20.:00s
+sys	0m28.597s

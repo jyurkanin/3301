@@ -1,0 +1,17 @@
+Letters A-Z a-z (52 inputs):
+  A->0xff    B->0x19    C->0xc0    D->0xc7    E->'I'     F->0xa9    G->'l'     H->0xa4    I->'O'     J->0xcd    K->0xb1    L->'r'     M->0x90  
+  N->'.'     O->'R'     P->0x8e    Q->':'     R->0xc9    S->0xc1    T->0xad    U->0x1c    V->'o'     W->'A'     X->0xd3    Y->0xdc    Z->0xc6  
+  a->0x96    b->'H'     c->'"'     d->'S'     e->0xe5    f->' '     g->0xce  
+  h->'z'     i->'?'     j->0x1f    k->0xda    l->0x0e    m->0xb8    n->' '     o->'s'     p->'I'     q->0x8f    r->0xc5    s->0xf7    t->'6'   
+  u->0xab    v->'#'     w->0xb8    x->'*'     y->0xed    z->'V'   
+
+  space (32) -> 's'   period (46) -> 0xc7   comma (44) -> 0xe6   newline (10) -> 0x9c   0 -> 0xcb
+
+  letters -> letters (of 52)       observed  13   shuffled table mean  12.0   p(as many) 0.4155
+  upper -> upper (of 26)           observed   4   shuffled table mean   3.4   p(as many) 0.4631
+  lower -> lower (of 26)           observed   2   shuffled table mean   2.5   p(as many) 0.7525
+  printable -> printable (of 95)   observed  46   shuffled table mean  38.2   p(as many) 0.0278
+  digits -> digits (of 10)         observed   0   shuffled table mean   0.5   p(as many) 1.0000
+  space and period both to letters: one of them; chance per character 0.23, both 0.053
+
+  sample: "within the deep web there exists a page that hashes to" -> ".?6z? s6z.sS..Is..Hs6z...s.*?.6.s.sI...s6z.6sz..z..s6s"

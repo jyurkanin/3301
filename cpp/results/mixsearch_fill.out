@@ -1,0 +1,15 @@
+MIX_FILL=0
+conv 0 planted  6426 found  6426 gain 0.290 (2nd 0.286, median -0.067)
+conv 1 planted  4702 found  4702 gain 0.267 (2nd 0.256, median -0.065)
+conv 2 planted 10857 found 10857 gain 0.315 (2nd 0.294, median -0.066)
+conv 0 planted  4950 found  4950 gain 0.322 (2nd 0.318, median -0.066)
+MIX_FILL=1
+conv 0 planted  6426 found  4070 gain -0.007 (2nd -0.011, median -0.064)
+conv 1 planted  6375 found 10506 gain 0.001 (2nd -0.004, median -0.064)
+conv 2 planted  2001 found 11685 gain -0.015 (2nd -0.016, median -0.066)
+conv 0 planted 10982 found    50 gain -0.005 (2nd -0.015, median -0.066)
+MIX_FILL=2
+conv 0 planted  6426 found  6427 gain 0.246 (2nd 0.182, median -0.065)
+conv 1 planted  4983 found  4985 gain 0.143 (2nd 0.013, median -0.065)
+conv 2 planted  2001 found  2001 gain 0.265 (2nd 0.245, median -0.065)
+conv 0 planted 15869 found 15870 gain 0.141 (2nd 0.105, median -0.068)

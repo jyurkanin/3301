@@ -1,0 +1,18 @@
+
+real	0m14.798s
+user	3m17.682s
+sys	0m0.124s
+planted: found offset 4321 (planted 4321) score -2.186
+TOP 10 of 600 (English ~ -2.1, hit if > -2.55)
+  -3.402 lp_text seg 12 rule C conv 3 off 8303  eaeaeaeaeaeaeafeaeaeaeaeaeaeaeaeaeaeaeaealsseaeaeaeaeaeaeaeaeaeaeayueaeaeaeaeaeaeaeaeaeaeaeaeaeaeapweaeaeaeaeabeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeatheaea
+  -3.403 lp_text seg 15 rule C conv 5 off 12437  eaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeanglddefaeeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaoeteaeaeaeaeaceaeaeaeaeaeaeaeaeaeaeaea
+  -3.405 lp_text seg 13 rule C conv 3 off 9324  eaeaeaeaeaeaeaeajdpjxfdeaeaeaeaeaeaeaeaeafgeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaneaeaeaeaeaeaeauoeuiaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaea
+  -3.406 lp_text seg 11 rule C conv 3 off 6409  eaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaseaeaeaeaeaeaeaeaeaeaoeeaeaeaeaeaeaeaeaeaeaeajwiyeaeaeaeaeasoeaeaeaeaeaeaeaeaeaeaeaeaeangaegeaeaeaeaea
+  -3.406 lp_text seg 7 rule C conv 5 off 2797  eaeaeaeaeaoeieaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeacorngaeleaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaieaeaeaeaeaxwnlfjeaeaeaeaeaeaea
+  -3.413 lp_text seg 14 rule C conv 5 off 10848  eaeaeaeaeaeaeaeaeaeaeaeaeageaeaeaeaeangfeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeajxnoeaeaeaeaeanaweaeaeaeaeaeaeaeaeaeaeaeaeangp
+  -3.418 lp_text seg 8 rule C conv 3 off 3526  eaeaeaeaeaeaeaajnbtoeaeaeaeaeaeaeaeaeaeaeaeareaeaeaeaeaeawueaeaeaeaeaoeleaeaeaeaeaeaeaeaeaoeaeaeaeaeaaeijiatitheaeaeaeaeaealwwleaeaeaeaeaeaea
+  -3.427 lp_text seg 9 rule C conv 5 off 4671  eaeaeaeaeaeaeaeaeajbyeaeaeaeaeaeaeaeaeaeaeaeaeathhlieaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeayeaeaeaeaeaeaeaeaaemeaeaeaeaeaeaeaeaeaeaeaeaeaeaeacnieaea
+  -3.448 lp_sha_hex_chain seg 11 rule C conv 5 off 18180  uciaeathceabbxtnmtheaiyoeajhyfiangngcxhjyealdeajcgfxheojboeooemcxnganxcoehoeithngeareaooemoeclaeiafhpypgcg
+  -3.451 gfib_blocks seg 8 rule C conv 1 off 12711  fgogxxxwdraeyeabdiaeeomccbeooemfbdbwopssxrlngileoeodbgafaexaelthgiaseocastalontheeboiiiaefjthsjrj
+
+[exited with code 0]

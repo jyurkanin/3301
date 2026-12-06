@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (504 jobs)
+{"stream":"lp_text","seg":8,"conv":2,"offset":19459,"gain":3.2152,"second":3.1985,"mean":-0.0590,"sd":0.0532,"z":61.52}
+{"stream":"lp_text","seg":8,"conv":0,"offset":19459,"gain":3.2152,"second":3.1985,"mean":-0.0590,"sd":0.0532,"z":61.52}
+{"stream":"lp_text","seg":7,"conv":2,"offset":18730,"gain":3.2152,"second":3.1985,"mean":-0.0604,"sd":0.0535,"z":61.26}
+{"stream":"lp_text","seg":7,"conv":0,"offset":18730,"gain":3.2152,"second":3.1985,"mean":-0.0604,"sd":0.0535,"z":61.26}
+{"stream":"lp_text_gp","seg":7,"conv":0,"offset":18730,"gain":0.3347,"second":0.3036,"mean":-0.0617,"sd":0.0213,"z":18.63}
+{"stream":"lp_text_gp","seg":7,"conv":2,"offset":18730,"gain":0.3347,"second":0.3036,"mean":-0.0617,"sd":0.0213,"z":18.63}
+{"stream":"lp_text_gp","seg":8,"conv":2,"offset":19459,"gain":0.3169,"second":0.2285,"mean":-0.0604,"sd":0.0230,"z":16.40}
+{"stream":"lp_text_gp","seg":8,"conv":0,"offset":19459,"gain":0.3169,"second":0.2285,"mean":-0.0604,"sd":0.0230,"z":16.40}

@@ -1,0 +1,62 @@
+HISTOGRAM (% of words)  unsolved n=2926 mean 4.42 | solved n=743 mean 4.01 | English n=189297 mean 4.01
+len  unsolved  solved  English
+ 1     3.38    3.90    3.96
+ 2    15.89   24.23   24.77
+ 3    24.81   23.69   23.35
+ 4    17.53   17.77   16.38
+ 5    10.83    7.54   10.07
+ 6     8.61    8.75    7.72
+ 7     7.31    6.33    5.06
+ 8     5.43    3.36    3.42
+ 9     2.63    2.02    2.60
+10     1.74    1.21    1.41
+11     0.96    0.54    0.75
+12     0.62    0.27    0.32
+13     0.14    0.27    0.15
+14+    0.10    0.13    0.05
+longest word: unsolved 14, solved 14
+
+unsolved vs English: chi2 181.8 df 12 p 2.7e-28
+solved   vs English: chi2 10.3 df 10 p 0.41
+unsolved vs solved : chi2 39.8 df 11 p 4.7e-05
+English blocks of 743 words vs English: chi2 median 23.3, 95% 51.0 (n=254)
+English blocks of 2926 words vs English: chi2 median 56.9, 95% 96.4 (n=64)
+
+PER SEGMENT   words  mean  %1-2 runes  %7+ runes
+  solved   seg  0    45   4.09    24.4    13.3
+  solved   seg  1   124   4.15    21.8    17.7
+  solved   seg  2    31   5.06    12.9    22.6
+  solved   seg  3   210   3.70    29.0    10.0
+  solved   seg  4   182   4.15    29.7    17.0
+  solved   seg  5    88   3.62    40.9     9.1
+  solved   seg  6    18   4.94    11.1    22.2
+  solved   seg 16    25   3.40    36.0     4.0
+  solved   seg 17    20   4.75    25.0    25.0
+  unsolved seg  7   160   4.56    21.9    23.8
+  unsolved seg  8   259   4.42    17.8    17.0
+  unsolved seg  9   385   4.49    17.9    18.7
+  unsolved seg 11   439   4.31    22.3    18.2
+  unsolved seg 12   227   4.50    17.6    21.1
+  unsolved seg 13   352   4.33    20.7    17.9
+  unsolved seg 14   357   4.45    18.5    18.8
+  unsolved seg 15   747   4.44    18.3    19.0
+
+CLAUSE POSITION (clauses split at . & $ section marks)   mean length: clause-initial / clause-final / other  (counts)
+  solved    3.85 / 5.38 / 3.81   (95 / 89 / 559)
+  unsolved  4.41 / 4.24 / 4.44   (167 / 165 / 2594)
+
+MODELS for the unsolved histogram (fitted parameter, chi2, df, p); and same models for solved as a check
+  English as is                          unsolved: param 0.000  chi2   181.8 df 12 p 2.7e-28
+  English as is                          solved  : param 0.000  chi2    10.3 df 10 p 0.41
+  random breaks (geometric, param = 1/mean) unsolved: param 0.228  chi2  1142.7 df 13 p 6.4e-155
+  random breaks (geometric, param = 1/mean) solved  : param 0.262  chi2   273.9 df 13 p 1.8e-42
+  English, each break deleted w.p. param unsolved: param 0.080  chi2   131.3 df 13 p 9.8e-20
+  English, each break deleted w.p. param solved  : param 0.000  chi2    10.3 df 10 p 0.41
+  English, each word +1 rune w.p. param  unsolved: param 0.350  chi2    45.4 df 12 p 1.1e-05
+  English, each word +1 rune w.p. param  solved  : param 0.020  chi2    10.1 df 10 p 0.43
+  English, +Poisson(param) runes per word unsolved: param 0.415  chi2    45.7 df 12 p 9.9e-06
+  English, +Poisson(param) runes per word solved  : param 0.025  chi2    10.2 df 10 p 0.42
+  English, 1-2 rune words dropped w.p. param unsolved: param 0.410  chi2    49.9 df 12 p 2.1e-06
+  English, 1-2 rune words dropped w.p. param solved  : param 0.040  chi2    10.1 df 10 p 0.43
+  English, 1-2 rune words merged into next unsolved: param 0.335  chi2    30.5 df 12 p 0.0024
+  English, 1-2 rune words merged into next solved  : param 0.020  chi2    10.1 df 10 p 0.43

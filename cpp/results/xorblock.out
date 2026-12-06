@@ -1,0 +1,5 @@
+11289 keys x 3 ops
+no key: printable 0.406 letters 0.242 (random bytes: 0.375 / 0.215)
+best printable 0.512 [chain sha512(could not) sub] | random keys: median 0.496 max 0.512
+best letters 0.316 [sha512(this shadows) sub] | random keys: median 0.316 max 0.344
+(plain English text would be ~1.00 printable, ~0.95 letters)

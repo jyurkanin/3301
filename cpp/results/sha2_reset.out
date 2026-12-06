@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 6144
+margin 0.077 {"stream":"lp_sha_s:EMERGE_chain_rej","seg":15,"unit":"line","conv":"beau","offset":17144,"score":-3.493,"second":-3.570,"text":"eiscugaetfwwoslodeosj|meaascfthfmthiaaweanlthoe|oethrpmeamathxgwpmneosxaeg|ngfroo"}
+margin 0.075 {"stream":"lp_sha_s:1033_ctr_rej","seg":12,"unit":"line","conv":"add","offset":5272,"score":-3.514,"second":-3.589,"text":"tnglcwaecwecjnthweahjwsp|earoeopoedhtiawaeolsmn|wrxbtxnugtambndly|neathbptgeodith"}
+margin 0.073 {"stream":"lp_sha_s:A+WARNING_ctr_rej","seg":9,"unit":"clause","conv":"beau+atbash","offset":11433,"score":-3.499,"second":-3.572,"text":"ayuuliaeaaeiahbheomthtoeiengeootd|pgeawdwtwwyjoefgeogdjweohthfb|trngareepeiliiaea"}
+margin 0.071 {"stream":"lp_sha_s:3301_chain_rej","seg":13,"unit":"line","conv":"add+atbash","offset":18083,"score":-3.511,"second":-3.583,"text":"sidoixspjseojhgoyfyngeo|ybmaebtoenaeafgfsiabth|niemgycngpnjaufxsaeth|wasgmngilhth"}
+margin 0.069 {"stream":"lp_sha_s:AN+END_chain_rej","seg":12,"unit":"clause","conv":"sub","offset":3349,"score":-3.464,"second":-3.533,"text":"rwillniexrngngngiiae|theeaiathgjtiadtpogiaxsnrsngrh|rngtnoepuxiagathcgfloegiaefwae"}
+margin 0.069 {"stream":"lp_sha_s:EMERGE_ctr_rej","seg":9,"unit":"line","conv":"add","offset":19635,"score":-3.500,"second":-3.569,"text":"ljheajeoidhelpjtcpc|mcleosyiieomhycbcb|busauwxngaebpfwxcaeoe|ooncwtgoeaoetfaelisr"}
+margin 0.066 {"stream":"lp_sha_s:PRIMUS_chain_rej","seg":8,"unit":"line","conv":"beau+atbash","offset":3961,"score":-3.483,"second":-3.548,"text":"idbeaybmaejcwdoegoceocxae|tngfybrytslfypbsngdtaen|wiresscpaxmpcilfruen|eofyafishg"}
+margin 0.066 {"stream":"lp_sha_s:TOTIENT_ctr_rej","seg":8,"unit":"line","conv":"beau","offset":1479,"score":-3.504,"second":-3.570,"text":"boytuhlngcxsliaaewngjonn|jcxeingpuueaoebwxacfngiaae|ltiyeoicrngcousngmymwcae|sybl"}
+margin 0.063 {"stream":"lp_sha_s:DEEP+WEB_chain_rej","seg":7,"unit":"clause","conv":"beau+atbash","offset":12184,"score":-3.473,"second":-3.536,"text":"puoeeosiamjerclo|fricnmxxeonaebcguntfacleaxia|aoiaruxjoewiwjacmraeueawngiee|lbfua"}
+margin 0.062 {"stream":"lp_sha_s:DIVINITY_chain_rej","seg":13,"unit":"line","conv":"beau","offset":15082,"score":-3.503,"second":-3.565,"text":"sidlwngthgpaefluenpgthyu|ybmpxdnthiacbsoeiarrh|nieworngxsmeardeolththw|wasdteaypi"}

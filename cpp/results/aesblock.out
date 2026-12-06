@@ -1,0 +1,8 @@
+5650 passphrases
+real: best printable 0.542 [MESSAGE CONTAINED WITHIN | nibble-swapped | sha256 | cast5-cbc | iv first block]
+   ......'A'.{.U.T. E.H.z.6.K..D..G....s..c.....+f...-%:_.W.].2
+      best rune-UTF8 share 0.025 [AND SUFFERNG YOUR | nibble-swapped | sha512[:32] | aes-256-cfb | iv first block]
+      PKCS#7 padding >= 2 in ECB/CBC decrypts: 34
+null (5650 random passphrases): best printable 0.550, best rune share 0.025, padding hits 65
+(English text decrypts to ~1.00 printable)
+plant (aes-256-cbc, sha256("YOUWILLDISCOUER"), iv 0): best 1.000 [YOUWILLDISCOUER | plant | sha256 | aes-256-cbc | iv zero]

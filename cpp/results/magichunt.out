@@ -1,0 +1,13 @@
+sanity (1033 square planted at word 1000): exact magic blocks found 1, best spread 0.0000 at 1000
+
+ n  blocks/layout  equal-row blocks  exact magic  best line-sum spread (rel.)  shuffled best spread (median of 20)
+ 3           2920                 0            0  0.0174 (spiral from centre, word 2675)  0.0205
+ 4           2913                 0            0  0.0383 (spiral from corner, word 1289)  0.0405
+ 5           2904                 0            0  0.0729 (spiral from corner, word 2181)  0.0558
+ 6           2893                 0            0  0.0572 (spiral from centre, word 2256)  0.0666
+ 7           2880                 0            0  0.0689 (spiral from corner, word 2285)  0.0796
+ 8           2865                 0            0  0.0708 (spiral from corner, word 2270)  0.0799
+ 9           2848                 0            0  0.0857 (spiral from centre, word 2229)  0.0815
+10           2829                 0            0  0.0791 (rows, word 2188)  0.0815
+11           2808                 0            0  0.0653 (spiral from centre, word 2626)  0.0844
+12           2785                 0            0  0.0926 (spiral from centre, word 2730)  0.0839

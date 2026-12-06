@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 2016
+margin 0.047 {"stream":"prime_indexed_primes","seg":13,"unit":"word","conv":"add+atbash","offset":676830,"score":-3.769,"second":-3.816,"text":"hay|woeloyearm|woeex|efbyaead|ryoe|imp|thang|deooe|ithyhdmea|hhaeeabmeeo|nyma|fic"}
+margin 0.044 {"stream":"totient","seg":15,"unit":"word","conv":"add+atbash","offset":818973,"score":-3.885,"second":-3.929,"text":"fyd|nwuuoe|jfifoe|dxngh|mngae|sohau|temh|mnthlthuar|rpth|fiath|peann|eathwfjnng|th"}
+margin 0.043 {"stream":"primes_stride2","seg":13,"unit":"line","conv":"beau+atbash","offset":542553,"score":-3.468,"second":-3.511,"text":"addngryiaiabpeangwuaejcsoeb|ptiaeayalthorjysngulo|udeachxhmsmfhxwxoeni|ontheamoll"}
+margin 0.040 {"stream":"sigma_n","seg":11,"unit":"line","conv":"beau","offset":922571,"score":-3.496,"second":-3.536,"text":"uddifayoeichgeadycddeea|siogleasjthlwthththmeai|ymxpaeeoaeoeatheagthfjbthoepa|mfc"}
+margin 0.039 {"stream":"primes_stride2","seg":13,"unit":"word","conv":"add","offset":110404,"score":-3.801,"second":-3.840,"text":"eoyd|peaflhcoem|peathn|thngoyico|taia|ithw|eyea|yobu|imdsjxia|eopaabxhy|jauea|fit"}
+margin 0.038 {"stream":"totient","seg":13,"unit":"clause","conv":"sub","offset":438000,"score":-3.458,"second":-3.496,"text":"ccuyiaihmxiihooeangngos|afiwisxjgpoyhjpfumdsgeoeob|hhiaeabajjugeaeorfthwcnteaad|t"}
+margin 0.038 {"stream":"primes_stride7","seg":13,"unit":"word","conv":"add","offset":295522,"score":-3.770,"second":-3.808,"text":"eoui|potigscj|poeea|thaemthss|teax|igd|eus|ywrl|idicnai|eofseoliapi|jeabe|fil|cng"}
+margin 0.037 {"stream":"sigma_n","seg":12,"unit":"clause","conv":"add+atbash","offset":832111,"score":-3.430,"second":-3.467,"text":"onwaceamtxoetehmhng|creeorddeoeaxdtyeomsiamortpm|oulrhoeeajeacyrujwyoejpdfdno|iwo"}
+margin 0.037 {"stream":"prime_cumsum","seg":13,"unit":"word","conv":"beau+atbash","offset":131243,"score":-3.775,"second":-3.813,"text":"eoyg|peaeoaetxgoe|peaxx|thngsthext|tai|ithm|eyj|yofg|imglmdj|eopwfaedngf|japr|fit"}
+margin 0.037 {"stream":"primes_stride2","seg":12,"unit":"clause","conv":"beau","offset":186894,"score":-3.434,"second":-3.471,"text":"ofacoenhhnoewtwoeap|cetustaliagtteoeareotdypcwin|osetlcbeoaelrgdwneseonuiaff|rial"}

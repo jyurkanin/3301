@@ -1,0 +1,12 @@
+== word-start share ==
+  largest |z| 2.55 at e (value 0.255); family-wise p 0.246
+  e +2.5  
+== word-end share ==
+  largest |z| 2.41 at y (value 0.262); family-wise p 0.377
+  b +2.1  e -2.2  y +2.4  
+== chi2 of step after ==
+  largest |z| 1.53 at m (value 37.805); family-wise p 0.964
+  
+== chi2 of step before ==
+  largest |z| 1.56 at m (value 16.252); family-wise p 0.970
+  

@@ -1,0 +1,12 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+check: Python random.seed(0); random() = 0.8444218515250481 (gives 0.8444218515250481); numpy seed 0 randint(10, size=5) = 5 0 3 3 7 (gives 5 0 3 3 7)
+check: Java new Random(0).nextInt() = -1155484576 (JDK gives -1155484576); MSVC srand(1) rand() = 41 (gives 41)
+plant MSVC rand() % 29             seed 1015239 conv 0 -> -2.231 [seed 1015239, window 0, conv 0, stage1 -3.195] OK
+   perpet_ual.suggestians._and.pr_ouocatians.it.is.n_ot._in.uain._that.the_.farmer.
+plant numpy RandomState.randint(29) seed 1189921 conv 1 -> -2.192 [seed 1189921, window 0, conv 1, stage1 -3.141] OK
+   about._my.ho_use.wh_ich.h_ad.so.long.droop_ed.suddenl_y.res_umed.their.seueral.c
+Terminated                 PRNG_S0=1325376000 PRNG_S1=1391212800 ./prngdec 22 segs 57
+
+real	30m23.659s
+user	470m12.069s
+sys	0m9.290s

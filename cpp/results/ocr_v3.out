@@ -1,0 +1,183 @@
+scan 66: re-segmented at rune height 56
+scan 68: re-segmented at rune height 56
+width p50/p95/max per rune: f:17/18/18 u:27/27/27 th:17/18/18 o:17/18/18 r:17/18/18 c:26/27/27 g:21/22/22 w:17/18/18 h:22/23/23 n:17/17/17 i:5/5/5 j:22/23/23 eo:20/20/21 p:26/27/27 x:32/33/33 s:18/18/18 t:25/25/25 b:17/18/18 e:27/27/27 m:27/27/27 l:17/17/18 ng:25/25/25 oe:22/23/23 d:27/27/27 a:17/18/18 ae:17/18/18 y:27/27/27 ia:26/27/27 ea:43/43/44
+template glyphs per rune: f:354 u:334 th:348 o:362 r:330 c:238 g:334 w:297 h:327 n:344 i:356 j:354 eo:307 p:332 x:341 s:322 t:331 b:342 e:322 m:340 l:350 ng:341 oe:377 d:326 a:358 ae:339 y:341 ia:366 ea:354
+single-glyph width limit 46 px
+drop-cap runes skipped: 13; deficit lines fixed by splitting: 124; lines still unmatched: 27
+  scan 21 page 19 line 5: 18 glyphs vs 20 runes
+        rune 5 (c) has no glyph
+        rune 4 (ea) has no glyph
+  scan 24 page 22 line 4: 19 glyphs vs 22 runes
+        rune 15 (th) has no glyph
+        rune 14 (c) has no glyph
+        rune 13 (p) has no glyph
+  scan 29 page 27 line 9: 20 glyphs vs 21 runes
+        rune 19 (i) has no glyph
+  scan 31 page 29 line 1: 21 glyphs vs 23 runes
+        rune 10 (c) has no glyph
+        rune 9 (ea) has no glyph
+  scan 31 page 29 line 4: 21 glyphs vs 20 runes
+        extra image glyph at x=174-188 (nearest j, d 7.3)
+  scan 35 page 33 line 0: 20 glyphs vs 22 runes
+        rune 14 (c) has no glyph
+        rune 13 transcribed ea looks like n
+        rune 12 (i) has no glyph
+  scan 41 page 39 line 2: 18 glyphs vs 21 runes
+        rune 16 (a) has no glyph
+        rune 15 (c) has no glyph
+        rune 14 (p) has no glyph
+  scan 54 page 52 line 4: 23 glyphs vs 22 runes
+        extra image glyph at x=304-330 (nearest u, d 9.3)
+  scan 60 page 58 line 5: 23 glyphs vs 25 runes
+        rune 3 (c) has no glyph
+        rune 2 (ea) has no glyph
+glyph observations 12747; distance to own template: median 2.05, 99% 8.13, max 27.11
+  MISMATCH scan 17 page 15 line 7 col 5: transcribed i, image looks like r (d 15.00 vs own 19.23)
+  MISMATCH scan 19 page 17 line 1 col 11: transcribed i, image looks like r (d 14.57 vs own 18.60)
+  MISMATCH scan 19 page 17 line 1 col 13: transcribed i, image looks like n (d 14.58 vs own 19.65)
+  MISMATCH scan 20 page 18 line 8 col 17: transcribed i, image looks like j (d 14.86 vs own 19.67)
+  MISMATCH scan 22 page 20 line 1 col 15: transcribed i, image looks like n (d 14.49 vs own 19.78)
+  MISMATCH scan 22 page 20 line 3 col 2: transcribed i, image looks like n (d 14.80 vs own 19.67)
+  MISMATCH scan 22 page 20 line 7 col 9: transcribed i, image looks like n (d 14.54 vs own 19.87)
+  MISMATCH scan 22 page 20 line 9 col 5: transcribed i, image looks like r (d 16.59 vs own 20.37)
+  MISMATCH scan 25 page 23 line 0 col 0: transcribed i, image looks like h (d 22.12 vs own 26.86)
+  MISMATCH scan 25 page 23 line 9 col 7: transcribed i, image looks like r (d 14.67 vs own 18.54)
+  MISMATCH scan 26 page 24 line 8 col 12: transcribed i, image looks like ia (d 14.81 vs own 19.50)
+  MISMATCH scan 27 page 25 line 7 col 3: transcribed i, image looks like r (d 16.75 vs own 20.36)
+  MISMATCH scan 28 page 26 line 3 col 8: transcribed i, image looks like j (d 14.90 vs own 19.71)
+  MISMATCH scan 29 page 27 line 1 col 15: transcribed i, image looks like r (d 14.63 vs own 18.54)
+  MISMATCH scan 32 page 30 line 3 col 15: transcribed i, image looks like j (d 14.65 vs own 19.85)
+  MISMATCH scan 32 page 30 line 4 col 22: transcribed i, image looks like ia (d 16.32 vs own 21.34)
+  MISMATCH scan 34 page 32 line 1 col 10: transcribed i, image looks like n (d 14.49 vs own 19.78)
+  MISMATCH scan 34 page 32 line 4 col 1: transcribed i, image looks like r (d 14.80 vs own 18.66)
+  MISMATCH scan 34 page 32 line 5 col 3: transcribed i, image looks like n (d 14.60 vs own 19.78)
+  MISMATCH scan 34 page 32 line 10 col 21: transcribed i, image looks like ia (d 10.43 vs own 23.30)
+  MISMATCH scan 34 page 32 line 11 col 2: transcribed i, image looks like n (d 14.57 vs own 19.75)
+  MISMATCH scan 36 page 34 line 1 col 18: transcribed i, image looks like n (d 14.49 vs own 19.84)
+  MISMATCH scan 37 page 35 line 3 col 15: transcribed i, image looks like r (d 16.72 vs own 20.43)
+  MISMATCH scan 37 page 35 line 6 col 1: transcribed i, image looks like n (d 14.82 vs own 19.65)
+  MISMATCH scan 37 page 35 line 7 col 2: transcribed i, image looks like n (d 14.60 vs own 19.78)
+  MISMATCH scan 38 page 36 line 0 col 7: transcribed i, image looks like n (d 14.47 vs own 19.74)
+  MISMATCH scan 38 page 36 line 10 col 5: transcribed i, image looks like n (d 14.58 vs own 19.90)
+  MISMATCH scan 39 page 37 line 0 col 2: transcribed i, image looks like ia (d 14.62 vs own 19.67)
+  MISMATCH scan 40 page 38 line 0 col 7: transcribed i, image looks like h (d 22.44 vs own 27.11)
+  MISMATCH scan 40 page 38 line 0 col 13: transcribed i, image looks like h (d 22.44 vs own 27.11)
+  MISMATCH scan 40 page 38 line 1 col 9: transcribed i, image looks like n (d 14.51 vs own 19.86)
+  MISMATCH scan 43 page 41 line 3 col 10: transcribed i, image looks like r (d 16.74 vs own 20.48)
+  MISMATCH scan 43 page 41 line 4 col 23: transcribed i, image looks like ia (d 10.51 vs own 23.36)
+  MISMATCH scan 44 page 42 line 0 col 11: transcribed i, image looks like h (d 22.12 vs own 26.86)
+  MISMATCH scan 44 page 42 line 1 col 13: transcribed i, image looks like n (d 14.53 vs own 19.81)
+  MISMATCH scan 44 page 42 line 9 col 21: transcribed i, image looks like ia (d 10.38 vs own 23.27)
+  MISMATCH scan 45 page 43 line 0 col 5: transcribed i, image looks like ia (d 14.53 vs own 19.58)
+  MISMATCH scan 45 page 43 line 2 col 5: transcribed i, image looks like j (d 14.67 vs own 19.98)
+  MISMATCH scan 45 page 43 line 3 col 2: transcribed i, image looks like j (d 14.62 vs own 19.95)
+  MISMATCH scan 45 page 43 line 5 col 20: transcribed i, image looks like r (d 14.79 vs own 18.55)
+  MISMATCH scan 46 page 44 line 10 col 13: transcribed i, image looks like n (d 14.64 vs own 19.94)
+  MISMATCH scan 47 page 45 line 10 col 21: transcribed i, image looks like n (d 14.62 vs own 19.75)
+  MISMATCH scan 48 page 46 line 4 col 12: transcribed i, image looks like j (d 14.67 vs own 19.98)
+  MISMATCH scan 50 page 48 line 0 col 4: transcribed i, image looks like h (d 22.12 vs own 26.86)
+  MISMATCH scan 50 page 48 line 5 col 2: transcribed i, image looks like h (d 22.44 vs own 27.11)
+  MISMATCH scan 51 page 49 line 6 col 1: transcribed i, image looks like r (d 16.71 vs own 20.37)
+  MISMATCH scan 53 page 51 line 6 col 12: transcribed i, image looks like j (d 14.82 vs own 19.72)
+  MISMATCH scan 53 page 51 line 9 col 4: transcribed i, image looks like n (d 14.61 vs own 19.77)
+  MISMATCH scan 53 page 51 line 10 col 1: transcribed i, image looks like r (d 14.58 vs own 18.50)
+  MISMATCH scan 54 page 52 line 6 col 21: transcribed i, image looks like r (d 16.70 vs own 20.35)
+  MISMATCH scan 55 page 53 line 0 col 18: transcribed i, image looks like r (d 15.01 vs own 19.04)
+  MISMATCH scan 55 page 53 line 4 col 3: transcribed i, image looks like n (d 14.58 vs own 19.59)
+  MISMATCH scan 55 page 53 line 4 col 5: transcribed i, image looks like n (d 14.63 vs own 19.68)
+  MISMATCH scan 56 page 54 line 6 col 14: transcribed i, image looks like n (d 14.65 vs own 19.86)
+  MISMATCH scan 56 page 54 line 10 col 2: transcribed i, image looks like n (d 14.54 vs own 19.82)
+  MISMATCH scan 58 page 56 line 2 col 2: transcribed i, image looks like ia (d 15.14 vs own 20.36)
+  MISMATCH scan 59 page 57 line 2 col 18: transcribed i, image looks like j (d 14.76 vs own 19.65)
+  MISMATCH scan 59 page 57 line 6 col 21: transcribed i, image looks like j (d 14.67 vs own 19.93)
+  MISMATCH scan 61 page 59 line 1 col 3: transcribed i, image looks like r (d 14.76 vs own 18.63)
+  MISMATCH scan 63 page 61 line 2 col 4: transcribed i, image looks like ia (d 10.48 vs own 23.28)
+  MISMATCH scan 64 page 62 line 0 col 16: transcribed i, image looks like ia (d 14.53 vs own 19.73)
+  MISMATCH scan 64 page 62 line 6 col 19: transcribed i, image looks like n (d 14.64 vs own 19.82)
+  MISMATCH scan 64 page 62 line 11 col 4: transcribed i, image looks like n (d 14.57 vs own 19.77)
+  MISMATCH scan 64 page 62 line 11 col 9: transcribed i, image looks like r (d 16.66 vs own 20.35)
+  MISMATCH scan 65 page 63 line 2 col 18: transcribed i, image looks like n (d 14.74 vs own 19.83)
+  MISMATCH scan 65 page 63 line 8 col 23: transcribed i, image looks like ia (d 14.73 vs own 19.56)
+  MISMATCH scan 70 page 68 line 6 col 18: transcribed i, image looks like h (d 22.44 vs own 27.11)
+  MISMATCH scan 71 page 69 line 0 col 6: transcribed i, image looks like h (d 22.12 vs own 26.86)
+  MISMATCH scan 71 page 69 line 10 col 3: transcribed i, image looks like ia (d 9.17 vs own 22.56)
+  MISMATCH scan 72 page 70 line 3 col 7: transcribed i, image looks like j (d 15.58 vs own 20.43)
+glyph mismatches: 70
+  I-not-thin scan 34 page 32 line 10 col 21 w 9
+  I-not-thin scan 43 page 41 line 4 col 23 w 9
+  I-not-thin scan 44 page 42 line 9 col 21 w 9
+  I-not-thin scan 63 page 61 line 2 col 4 w 9
+  I-not-thin scan 71 page 69 line 10 col 3 w 9
+I-glyph width check: transcribed I and thin 458, transcribed I but wide 5, thin but not I 0
+separator table (transcription marks -> image dot counts; '|' = line end):
+  T''  I'' : 9553
+  T''  I'1' : 3
+  T''  I'10' : 1
+  T''  I'13' : 2
+  T''  I'2' : 4
+  T''  I'3' : 1
+  T'&'  I'' : 1
+  T'-'  I'' : 4
+  T'-'  I'1' : 2463
+  T'-'  I'3' : 3
+  T'--'  I'2' : 1
+  T'-|'  I'1|' : 104
+  T'-|'  I'1|1' : 1
+  T'-|-'  I'1|1' : 5
+  T'-|-'  I'1|3' : 1
+  T'-|.'  I'1|4' : 1
+  T'.'  I'13' : 10
+  T'.'  I'4' : 116
+  T'.|'  I'13|' : 1
+  T'.|'  I'4|' : 5
+  T'|'  I'|' : 331
+  T'|'  I'|1' : 1
+  T'|-'  I'|1' : 101
+  T'|-'  I'|2' : 2
+  T'|-'  I'|3' : 1
+  T'|.'  I'|' : 1
+  T'|.'  I'|10' : 2
+  T'|.'  I'|13' : 15
+  T'|.'  I'|4' : 13
+separator anomalies:
+  scan 17 page 15 line 0 col 12: transcription '.' image dots '13'  
+  scan 17 page 15 line 2 col 18: transcription '|-' image dots '|2'  
+  scan 20 page 18 line 0 col 15: transcription '.' image dots '13'  
+  scan 20 page 18 line 6 col 2: transcription '.' image dots '13'  
+  scan 22 page 20 line 4 col 20: transcription '-|-' image dots '1|3'  
+  scan 22 page 20 line 5 col 0: transcription '' image dots '1'  
+  scan 23 page 21 line 4 col 10: transcription '.' image dots '13'  
+  scan 24 page 22 line 9 col 0: transcription '' image dots '13'  
+  scan 25 page 23 line 4 col 0: transcription '' image dots '2'  
+  scan 27 page 25 line 4 col 0: transcription '' image dots '2'  
+  scan 27 page 25 line 7 col 18: transcription '--' image dots '2'  
+  scan 28 page 26 line 10 col 21: transcription '|-' image dots '|3'  
+  scan 28 page 26 line 11 col 0: transcription '' image dots '1'  
+  scan 29 page 27 line 4 col 0: transcription '' image dots '2'  
+  scan 32 page 30 line 0 col 0: transcription '' image dots '13'  
+  scan 32 page 30 line 1 col 10: transcription '.' image dots '13'  
+  scan 37 page 35 line 6 col 0: transcription '' image dots '3'  
+  scan 40 page 38 line 0 col 15: transcription '.' image dots '13'  
+  scan 41 page 39 line 3 col 0: transcription '' image dots '1'  
+  scan 41 page 39 line 8 col 22: transcription '|-' image dots '|2'  
+  scan 42 page 40 line 3 col 0: transcription '' image dots '2'  
+  scan 42 page 40 line 8 col 20: transcription '|' image dots '|1'  
+  scan 43 page 41 line 3 col 0: transcription '-' image dots '3'  
+  scan 43 page 41 line 8 col 18: transcription '-|' image dots '1|1'  
+  scan 44 page 42 line 0 col 18: transcription '.|' image dots '13|'  
+  scan 47 page 45 line 9 col 18: transcription '-|.' image dots '1|4'  
+  scan 50 page 48 line 0 col 9: transcription '.' image dots '13'  
+  scan 50 page 48 line 5 col 7: transcription '.' image dots '13'  
+  scan 53 page 51 line 4 col 7: transcription '|.' image dots '|10'  
+  scan 53 page 51 line 5 col 0: transcription '-' image dots ''  
+  scan 54 page 52 line 0 col 0: transcription '-' image dots ''  
+  scan 54 page 52 line 3 col 23: transcription '|.' image dots '|'  
+  scan 54 page 52 line 9 col 0: transcription '-' image dots ''  
+  scan 55 page 53 line 1 col 5: transcription '-' image dots '3'  
+  scan 55 page 53 line 3 col 0: transcription '-' image dots ''  
+  scan 55 page 53 line 9 col 0: transcription '' image dots '10'  
+  scan 56 page 54 line 6 col 2: transcription '.' image dots '13'  
+  scan 63 page 61 line 4 col 10: transcription '-' image dots '3'  
+  scan 66 page 64 line 2 col 20: transcription '|.' image dots '|10'  
+  scan 68 page 66 line 0 col 0: transcription '&' image dots ''  
+  scan 71 page 69 line 0 col 8: transcription '.' image dots '13'  

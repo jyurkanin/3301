@@ -1,0 +1,19 @@
+baseline: cipher word numbers with no key: score -7.128, hits 0.847
+reference: real English words: score -3.838, hits 1.000
+
+== cells cycled (30 read orders, every phase) ==
+  word mode: best -11.086 (hits 0.290) | null median -10.770 max -10.592 | p 1.000  [spiral0cw rev ph14, restart/segment, K-S, mod 1033]
+  rune mode: best -6.978 (hits 0.858) | null median -6.944 max -6.910 | p 1.000  [boustrophedon ph2, restart/segment, rune k-c]
+== primes / totients / every c-th prime / multiples (13 cells) ==
+  word mode: best -11.699 (hits 0.208) | null median -11.671 max -11.212 | p 0.829  [every 312-th prime, restart/segment, K-S, mod 1033]
+  rune mode: best -6.982 (hits 0.856) | null median -6.987 max -6.922 | p 0.366  [totients from p(204), continuous, rune c-k]
+== running totals of read orders ==
+  word mode: best -11.531 (hits 0.237) | null median -11.440 max -11.269 | p 0.878  [total spiral1cw rev ph0, restart/segment, S+K, mod 1033]
+  rune mode: best -6.959 (hits 0.860) | null median -6.945 max -6.893 | p 0.878  [total spiral1cw ph0, continuous, rune k-c]
+== decimal digits of read orders ==
+  word mode: best -8.164 (hits 0.712) | null median -8.156 max -8.103 | p 0.854  [digits diagonals ph0, restart/segment, S-K, mod 1033]
+  rune mode: best -6.939 (hits 0.865) | null median -6.915 max -6.862 | p 0.902  [digits rows ph69, continuous, rune k-c]
+
+real	0m9.238s
+user	1m10.005s
+sys	0m0.062s

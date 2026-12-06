@@ -1,0 +1,12 @@
+section starts: 2797 3526 3645 4338 4657 4671 6400 6409 8303 9324 10757 10848 12335 12437 15394 15445
+lag 0      W=20: coincidences 81 / 2383 = 0.0340; random starts mean 0.0344 sd 0.0038 (z -0.11, p 0.530); same-key expectation ~0.066
+with drift W=20: coincidences 251 / 2383 = 0.1053; random starts mean 0.1070 sd 0.0043 (z -0.39, p 0.649); same-key expectation ~0.066 (inflated equally for both)
+top pairs (lag 0): 6400/12437:3 6400/12335:3 3526/6409:3 6400/6409:1 12335/12437:2 9324/15394:2
+section starts: 2797 3526 3645 4338 4657 4671 6400 6409 8303 9324 10757 10848 12335 12437 15394 15445
+lag 0      W=40: coincidences 149 / 4743 = 0.0314; random starts mean 0.0345 sd 0.0027 (z -1.13, p 0.869); same-key expectation ~0.066
+with drift W=40: coincidences 494 / 4743 = 0.1042; random starts mean 0.1070 sd 0.0032 (z -0.92, p 0.825); same-key expectation ~0.066 (inflated equally for both)
+top pairs (lag 0): 6400/6409:1 6400/12335:4 3526/6409:4 6400/15445:3 6400/12437:3 4657/10757:3
+section starts: 2797 3526 3645 4338 4657 4671 6400 6409 8303 9324 10757 10848 12335 12437 15394 15445
+lag 0      W=100: coincidences 379 / 11765 = 0.0322; random starts mean 0.0345 sd 0.0016 (z -1.37, p 0.918); same-key expectation ~0.066
+with drift W=100: coincidences 1230 / 11765 = 0.1045; random starts mean 0.1070 sd 0.0019 (z -1.27, p 0.896); same-key expectation ~0.066 (inflated equally for both)
+top pairs (lag 0): 6400/6409:1 9324/15394:7 8303/12437:7 4338/15445:7 4338/6400:7 10848/12335:6

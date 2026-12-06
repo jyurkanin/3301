@@ -1,0 +1,23 @@
+check: Python random.seed(0) first getrandbits(32) = 3626764237 (CPython gives 3626764237)
+plant mt19937 mod 29               seed 1015239 conv 0 -> -2.232 [seed 1015239, window 0, conv 0, stage1 -3.224] OK
+   perpet_ual.suggestians.and_.prouocat_ians.it.is_.no_t.in._uain.that_.the.far_mer
+plant mt19937 scaled               seed 2611072 conv 2 -> -2.351 [seed 2611072, window 0, conv 2, stage1 -3.225] OK
+   him._speac._or.atten_ded.to_.the_.w_isdom.of.h_is.words._but.how.actually.is.its
+plant Python random.randrange(29)  seed 1372972 conv 5 -> -2.318 [seed 1372972, window 0, conv 5, stage1 -3.188] OK
+   or.else_.duccs.on.the.dry.l_eaues.in.the_.woods.by.a.pond.hole._behind._my.dwell
+plant glibc rand() mod 29          seed 3894460 conv 5 -> -2.444 [seed 3894460, window 0, conv 5, stage1 -3.264] OK
+   to._sng.a.catch.in.their.stygian.lace_.if_.the.walde_n.nymphs.w_ill.pardof_.the.
+
+seeds 0..2^22, 8 segment starts, 6 conventions (English ~ -2.2; plants above; noise ~ -3.3)
+mt19937 mod 29               best -3.417 [seed 640401, window 3, conv 1, stage1 -3.250, seg 11]
+   _are._f.leets.wwjf.eoioepp.aetjngaeh.rbbxs.wmdgme.oeing.oer_.iaaeoextaergs.eoaeweoruea.xia
+mt19937 scaled               best -3.382 [seed 3644336, window 7, conv 1, stage1 -3.239, seg 15]
+   ri_._sngmm.iaiappa.xngeac.geh.wealmea.sbxc.gh.rluxwolsyboej.exea.eoux.dp.jfhf.jeostdoth.lc
+Python random.randrange(29)  best -3.426 [seed 557038, window 3, conv 3, stage1 -3.248, seg 11]
+   ortc.tg.wnngeon.diau_.sneye.adoneo.tst_o.rxeonguae.dnr.ac_.reorstest.ilnrftf.mnoe.eahnlf.n
+glibc rand() mod 29          best -3.372 [seed 1230404, window 3, conv 5, stage1 -3.245, seg 11]
+   ours.t_.arif_.iteai.thr_ou.t_waip.situa.dngraay.t_o.wnth.mjjoslngiaia.raeplyor.wif._weme.i
+
+real	68m59.251s
+user	551m55.445s
+sys	0m3.970s

@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (408 jobs)
+{"stream":"n33_lcg_1033_3301_4294967296","seg":9,"conv":1,"offset":6889,"gain":0.0052,"second":-0.0061,"mean":-0.0673,"sd":0.0114,"z":6.37}
+{"stream":"n33_lcg_3301_1033_65536","seg":14,"conv":2,"offset":3267,"gain":0.0035,"second":-0.0012,"mean":-0.0675,"sd":0.0113,"z":6.27}
+{"stream":"n33_lcg_3301_1033_65536","seg":14,"conv":0,"offset":3267,"gain":0.0035,"second":-0.0012,"mean":-0.0675,"sd":0.0113,"z":6.27}
+{"stream":"n33_lcg_3301_1033_4294967296","seg":9,"conv":0,"offset":11894,"gain":0.0013,"second":-0.0115,"mean":-0.0674,"sd":0.0112,"z":6.13}
+{"stream":"n33_lcg_3301_1033_4294967296","seg":9,"conv":2,"offset":11894,"gain":0.0013,"second":-0.0115,"mean":-0.0674,"sd":0.0112,"z":6.13}
+{"stream":"n33_lcg_3301_1033_4294967296","seg":13,"conv":1,"offset":14718,"gain":0.0018,"second":-0.0050,"mean":-0.0672,"sd":0.0113,"z":6.11}
+{"stream":"n33_lcg_1033_3301_4294967296","seg":13,"conv":2,"offset":17024,"gain":0.0013,"second":-0.0066,"mean":-0.0673,"sd":0.0112,"z":6.10}
+{"stream":"n33_lcg_1033_3301_4294967296","seg":13,"conv":0,"offset":17024,"gain":0.0013,"second":-0.0066,"mean":-0.0673,"sd":0.0112,"z":6.10}

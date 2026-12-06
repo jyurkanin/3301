@@ -1,0 +1,9 @@
+TOP 8 by z of best offset vs all offsets (48 jobs)
+{"stream":"ext_cumgp:../data/ext/pg2383.body","seg":7,"conv":1,"offset":288211,"gain":0.0084,"second":-0.0048,"mean":-0.0693,"sd":0.0111,"z":7.03}
+{"stream":"ext_cum:../data/ext/pg2383.body","seg":12,"conv":1,"offset":679579,"gain":0.0096,"second":0.0010,"mean":-0.0676,"sd":0.0113,"z":6.86}
+{"stream":"ext_cum:../data/ext/pg2383.body","seg":12,"conv":2,"offset":8297,"gain":0.0106,"second":0.0068,"mean":-0.0670,"sd":0.0113,"z":6.85}
+{"stream":"ext_cum:../data/ext/pg2383.body","seg":12,"conv":0,"offset":8297,"gain":0.0106,"second":0.0068,"mean":-0.0670,"sd":0.0113,"z":6.85}
+{"stream":"ext_cumgp:../data/ext/pg2383.body","seg":9,"conv":1,"offset":449481,"gain":0.0081,"second":-0.0002,"mean":-0.0682,"sd":0.0112,"z":6.81}
+{"stream":"ext_cum:../data/ext/pg2383.body","seg":9,"conv":1,"offset":352291,"gain":0.0123,"second":0.0053,"mean":-0.0656,"sd":0.0115,"z":6.77}
+{"stream":"ext_cumgp:../data/ext/pg2383.body","seg":14,"conv":1,"offset":990666,"gain":0.0101,"second":0.0016,"mean":-0.0667,"sd":0.0114,"z":6.76}
+{"stream":"ext_cumgp:../data/ext/pg2383.body","seg":8,"conv":2,"offset":650438,"gain":0.0087,"second":0.0074,"mean":-0.0669,"sd":0.0114,"z":6.61}

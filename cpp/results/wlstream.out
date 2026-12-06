@@ -1,0 +1,81 @@
+stream written: results/wordlen_stream.txt (2928 words)
+first 60: 8 5 4 3 3 11 5 4 3 3 4 3 6 11 2 2 3 3 7 5 8 2 4 2 3 3 5 2 3 4 4 6 4 6 3 4 8 7 3 1 6 6 3 4 5 2 8 4 3 3 7 7 2 7 1 9 3 4 1 5 
+
+=== unsolved (2928 words, mean 4.42) ===
+  A autocorrelation (lags with |z| > 2.5 listed; 40 lags tested)
+    lag 12  r +0.053  z +3.02
+    largest |z| 3.02 at lag 12 (max of 40 lags under noise: ~2.5-3.0)
+    B best periodicity z over P = 2..200           obs    3.2152  shuffled    3.0046 ± 0.6454   z  +0.33  p(two-sided) 0.606
+      (best period 128)
+    C mutual information L(i), L(i+1) [bits]       obs    0.0129  shuffled    0.0122 ± 0.0025   z  +0.29  p(two-sided) 0.731
+    C mutual information L(i), L(i+2) [bits]       obs    0.0117  shuffled    0.0122 ± 0.0025   z  -0.20  p(two-sided) 0.920
+    D repeated 4-grams of lengths                  obs  993.0000  shuffled 1001.3050 ± 16.2477  z  -0.51  p(two-sided) 0.652
+    D repeated 5-grams of lengths                  obs  244.0000  shuffled  244.9775 ± 15.5227  z  -0.06  p(two-sided) 0.977
+    D repeated 6-grams of lengths                  obs   41.0000  shuffled   41.6965 ± 7.6070   z  -0.09  p(two-sided) 0.995
+    D repeated 8-grams of lengths                  obs    0.0000  shuffled    0.9445 ± 1.1377   z  -0.83  p(two-sided) 0.896
+    D repeated 10-grams of lengths                 obs    0.0000  shuffled    0.0320 ± 0.2489   z  -0.13  p(two-sided) 1.000
+    D longest repeated run of lengths              obs    7.0000  shuffled    7.6725 ± 0.7512   z  -0.90  p(two-sided) 0.919
+    E equal neighbouring lengths                   obs  419.0000  shuffled  430.2915 ± 18.2374  z  -0.62  p(two-sided) 0.554
+    E longest run of one length                    obs    6.0000  shuffled    5.5750 ± 0.9052   z  +0.47  p(two-sided) 0.920
+    E runs up/down (turning points)                obs 1787.0000  shuffled 1781.4485 ± 24.5325  z  +0.23  p(two-sided) 0.855
+    H parity bits -> printable ASCII share (best of 8) obs    0.4000  shuffled    0.4084 ± 0.0145   z  -0.58  p(two-sided) 0.666
+
+=== solved (743 words, mean 4.01) ===
+  A autocorrelation (lags with |z| > 2.5 listed; 40 lags tested)
+    lag 11  r -0.090  z -2.67
+    lag 12  r +0.167  z +4.49
+    largest |z| 4.49 at lag 12 (max of 40 lags under noise: ~2.5-3.0)
+    B best periodicity z over P = 2..200           obs    2.1949  shuffled    2.9019 ± 0.7211   z  -0.98  p(two-sided) 0.212
+      (best period 59)
+    C mutual information L(i), L(i+1) [bits]       obs    0.0749  shuffled    0.0503 ± 0.0103   z  +2.39  p(two-sided) 0.030
+    C mutual information L(i), L(i+2) [bits]       obs    0.0581  shuffled    0.0504 ± 0.0101   z  +0.75  p(two-sided) 0.428
+    D repeated 4-grams of lengths                  obs  176.0000  shuffled  144.1125 ± 8.8646   z  +3.60  p(two-sided) 0.001  *
+    D repeated 5-grams of lengths                  obs   69.0000  shuffled   31.2935 ± 6.2418   z  +6.04  p(two-sided) 0.001  *
+    D repeated 6-grams of lengths                  obs   37.0000  shuffled    5.6000 ± 2.8146   z +11.16  p(two-sided) 0.001  *
+    D repeated 8-grams of lengths                  obs   14.0000  shuffled    0.1535 ± 0.4700   z +29.46  p(two-sided) 0.001  *
+    D repeated 10-grams of lengths                 obs    2.0000  shuffled    0.0060 ± 0.0947   z +21.06  p(two-sided) 0.004  *
+    D longest repeated run of lengths              obs   10.0000  shuffled    6.6890 ± 0.7728   z  +4.28  p(two-sided) 0.011
+    E equal neighbouring lengths                   obs  120.0000  shuffled  122.9265 ± 9.5489   z  -0.31  p(two-sided) 0.789
+    E longest run of one length                    obs   10.0000  shuffled    4.8755 ± 0.9110   z  +5.62  p(two-sided) 0.002  *
+    E runs up/down (turning points)                obs  475.0000  shuffled  448.0990 ± 12.2229  z  +2.20  p(two-sided) 0.030
+    H parity bits -> printable ASCII share (best of 8) obs    0.4674  shuffled    0.4580 ± 0.0298   z  +0.32  p(two-sided) 0.822
+
+=== English (2928 words, mean 3.96) ===
+  A autocorrelation (lags with |z| > 2.5 listed; 40 lags tested)
+    lag  1  r -0.134  z -7.73
+    lag  3  r +0.053  z +2.80
+    largest |z| 7.73 at lag 1 (max of 40 lags under noise: ~2.5-3.0)
+    B best periodicity z over P = 2..200           obs    3.0266  shuffled    3.0298 ± 0.7102   z  -0.00  p(two-sided) 0.855
+      (best period 71)
+    C mutual information L(i), L(i+1) [bits]       obs    0.0565  shuffled    0.0122 ± 0.0024   z +18.27  p(two-sided) 0.001  *
+    C mutual information L(i), L(i+2) [bits]       obs    0.0138  shuffled    0.0121 ± 0.0025   z  +0.67  p(two-sided) 0.486
+    D repeated 4-grams of lengths                  obs 1264.0000  shuffled 1196.3070 ± 16.1346  z  +4.20  p(two-sided) 0.001  *
+    D repeated 5-grams of lengths                  obs  414.0000  shuffled  367.9100 ± 18.1577  z  +2.54  p(two-sided) 0.014
+    D repeated 6-grams of lengths                  obs   90.0000  shuffled   74.3660 ± 10.2452  z  +1.53  p(two-sided) 0.152
+    D repeated 8-grams of lengths                  obs    3.0000  shuffled    2.0845 ± 1.6752   z  +0.55  p(two-sided) 0.684
+    D repeated 10-grams of lengths                 obs    0.0000  shuffled    0.0490 ± 0.2542   z  -0.19  p(two-sided) 1.000
+    D longest repeated run of lengths              obs    8.0000  shuffled    8.1270 ± 0.7502   z  -0.17  p(two-sided) 1.000
+    E equal neighbouring lengths                   obs  388.0000  shuffled  477.2490 ± 19.3500  z  -4.61  p(two-sided) 0.001  *
+    E longest run of one length                    obs    4.0000  shuffled    5.8525 ± 0.9326   z  -1.99  p(two-sided) 0.037
+    E runs up/down (turning points)                obs 1893.0000  shuffled 1770.0750 ± 24.3143  z  +5.06  p(two-sided) 0.001  *
+    H parity bits -> printable ASCII share (best of 8) obs    0.4685  shuffled    0.4179 ± 0.0145   z  +3.50  p(two-sided) 0.009  *
+
+=== F lengths as digits (best offset 0..9000; 0 read as 10) ===
+  pi     unsolved  best 353 matches of 2928 at offset 2620; shuffled best 351.2 ± 4.7 (z +0.37)
+  pi     solved    best 109 matches of 743 at offset 1577; shuffled best 107.4 ± 2.6 (z +0.61)
+  pi     English   best 354 matches of 2928 at offset 8400; shuffled best 353.8 ± 4.3 (z +0.04)
+  e      unsolved  best 362 matches of 2928 at offset 7753; shuffled best 351.7 ± 5.6 (z +1.82)
+  e      solved    best 106 matches of 743 at offset 1538; shuffled best 105.8 ± 1.9 (z +0.09)
+  e      English   best 348 matches of 2928 at offset 6236; shuffled best 351.9 ± 4.7 (z -0.82)
+  phi    unsolved  best 350 matches of 2928 at offset 2615; shuffled best 350.5 ± 5.4 (z -0.09)
+  phi    solved    best 112 matches of 743 at offset 3218; shuffled best 106.6 ± 3.0 (z +1.82)
+  phi    English   best 346 matches of 2928 at offset 2755; shuffled best 353.1 ± 5.6 (z -1.25)
+  sqrt2  unsolved  best 346 matches of 2928 at offset 82; shuffled best 350.5 ± 5.2 (z -0.86)
+  sqrt2  solved    best 106 matches of 743 at offset 5783; shuffled best 107.3 ± 3.8 (z -0.33)
+  sqrt2  English   best 348 matches of 2928 at offset 5424; shuffled best 353.2 ± 5.7 (z -0.92)
+
+=== G word starts at prime rune positions (unsolved) ===
+  positions from segment start, 0-based: 458 prime word starts, shuffled 451.9 ± 17.0 (z +0.36)
+  positions from segment start, 1-based: 449 prime word starts, shuffled 451.1 ± 17.0 (z -0.12)
+  positions from text start, 0-based: 350 prime word starts, shuffled 348.2 ± 16.0 (z +0.11)
+  positions from text start, 1-based: 351 prime word starts, shuffled 347.7 ± 14.7 (z +0.22)

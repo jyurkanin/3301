@@ -1,0 +1,5 @@
+English lag-5 diff distribution: P(0)=0.0574, max over d!=0 0.0495, min 0.0199
+all differences  sign +1: unsolved LLR -23.1 (z 2.59, p 0.0065)   planted LLR 61.4 (z 11.44)
+all differences  sign -1: unsolved LLR -28.3 (z 2.05, p 0.0180)   planted LLR 27.5 (z 7.86)
+zero bin removed sign +1: unsolved LLR -75.1 (z 1.10, p 0.1334)   planted LLR -7.9 (z 9.12)
+zero bin removed sign -1: unsolved LLR -80.3 (z 0.44, p 0.3303)   planted LLR -41.9 (z 5.02)

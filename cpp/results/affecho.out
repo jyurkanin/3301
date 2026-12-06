@@ -1,0 +1,15 @@
+claimed map c[i+6] = 24 - 2c[i], within words: 77 hits of 1267 pairs, expected 43.6 (z 5.06)
+same map across word boundaries: 403 of 11632, expected ~401.1
+best of 812 maps x 2 directions x lags 1-10: lag 6, y = 27 x + 24 (later = f(earlier)), 77 hits vs 43.6, z 5.06
+  lag  1 best: y = 26 x +  3 dir 0  410 vs 345.6  z 3.47
+  lag  2 best: y =  2 x +  0 dir 0  298 vs 247.9  z 3.18
+  lag  3 best: y =  3 x + 18 dir 0  202 vs 166.6  z 2.75
+  lag  4 best: y = 24 x + 28 dir 0  150 vs 110.1  z 3.80
+  lag  5 best: y = 23 x + 15 dir 0  104 vs  71.4  z 3.86
+  lag  6 best: y = 27 x + 24 dir 0   77 vs  43.6  z 5.06
+  lag  7 best: y =  8 x + 26 dir 1   39 vs  24.6  z 2.90
+  lag  8 best: y = 24 x +  7 dir 0   23 vs  12.5  z 2.95
+  lag  9 best: y = 24 x + 11 dir 0   16 vs   6.4  z 3.76
+  lag 10 best: y = 10 x + 27 dir 0   12 vs   3.2  z 4.94
+shuffle null (300): family-wise max z median 4.17, 95% 5.08, 99% 5.70 -> p 0.063
+lag 6 only, max over maps: null median 3.25, 95% 4.11 -> p 0.007

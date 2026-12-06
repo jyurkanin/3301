@@ -1,0 +1,18 @@
+cipher ng-p-o-a-y-ng-p-s sign +1: 1 survivors (chance 1.92) or_report(1)
+cipher ng-p-o-a-y-ng-p-s sign -1: 10 survivors (chance 1.92) degraded(8) out_of_our(1) an_urbane(1)
+cipher w-ia-ea-r-ae-w-ia-d-a-th sign +1: 0 survivors (chance 0.00)
+cipher w-ia-ea-r-ae-w-ia-d-a-th sign -1: 0 survivors (chance 0.00)
+cipher ea-y-p-oe-th-s-y-p sign +1: 17 survivors (chance 1.92) to_do_good(5) that_are_at(3) messages(2) turns_our(1) trade_or_a(1) that_one_at(1) sense_then(1) forest_or(1) find_it_in(1) c_as_long_as(1)
+cipher ea-y-p-oe-th-s-y-p sign -1: 12 survivors (chance 1.92) the_senses(8) to_run_for(1) thinc_is_in(1) crew_here(1) cattle_at(1)
+cipher n-a-ea-o-a-n-a-th-g-o sign +1: 0 survivors (chance 0.00)
+cipher n-a-ea-o-a-n-a-th-g-o sign -1: 0 survivors (chance 0.00)
+cipher p-oe-j-a-ng-p-th-p-a-ng sign +1: 0 survivors (chance 0.00)
+cipher p-oe-j-a-ng-p-th-p-a-ng sign -1: 0 survivors (chance 0.00)
+cipher u-p-s-th-i-c-p-s-i-w sign +1: 0 survivors (chance 0.00)
+cipher u-p-s-th-i-c-p-s-i-w sign -1: 0 survivors (chance 0.00)
+cipher s-d-ng-g-l-s-d-ng sign +1: 81 survivors (chance 1.92) for_as_for(14) that_he_that(6) though_thou(4) one_by_one(4) many_a_man(3) day_by_day(3) and_stand(3) stones_to(2) forms_for(2) art_a_part(2)
+cipher s-d-ng-g-l-s-d-ng sign -1: 81 survivors (chance 1.92) for_as_for(14) that_he_that(6) though_thou(4) one_by_one(4) many_a_man(3) day_by_day(3) and_stand(3) stones_to(2) forms_for(2) art_a_part(2)
+cipher e-s-eo-th-th-e-s sign +1: 282 survivors (chance 55.38) recwire(36) as_long_as(19) as_far_as(11) as_it_was(10) is_that_is(9) them_on_the(4) as_he_was(4) and_i_can(4) to_him_to(3) them_in_the(3)
+cipher e-s-eo-th-th-e-s sign -1: 282 survivors (chance 55.38) recwire(36) as_long_as(19) as_far_as(11) as_it_was(10) is_that_is(9) them_on_the(4) as_he_was(4) and_i_can(4) to_him_to(3) them_in_the(3)
+
+lag-5-run words: survivors 766 vs chance 122.3 | control (300 other 7-12-rune words): survivors 14305 vs chance 14047.8

@@ -1,0 +1,25 @@
+baselines: length-aware word-number score, no key -7.128 (English -3.84)
+           dictionary decoding with no key: 4-gram -2.469, 85% of words decodable
+           walls rods fear represented sight mind pit got lays real number an hic end colored fault allotted eyes as near fir thither ideal ages foliage cell english out alas 
+
+== H: the square as a 5x5 Hill matrix on blocks of 5 word numbers ==
+  square: invertible in 4 of 6 (orientation x modulus) cases
+  mod 29 -> runes, 4-gram: square -3.575 | shuffled-cell matrices median -3.571 max -3.559 | p 0.742
+  mod 1033/3301 -> word numbers, length-aware score: square -11.776 | null median -11.741 max -11.679 | p 0.968
+
+== D: constant keys (13 cells, 3301, 1033) ==
+  best 4-gram -2.259 (28% decodable) | null median -2.301 max -2.226 | p 0.226
+  [constant 626, continuous, K-S, mod 0]
+  infinite seems allay many depend pleasure asad made fables behind says gouerned receiue myself safest withered creature lincoln please recwireth groceries belongs 
+== D: cells cycled (read orders, every phase) ==
+  best 4-gram -2.421 (26% decodable) | null median -2.425 max -2.333 | p 0.452
+  [diagonals ph5, continuous, K-S, mod 1033]
+  fed bow battlements reefs readiness those their applause worn whereuer lang house forceth perpetual effort pond pit occurs neuer roofed continues sea thither fircin 
+== D: primes / totients from the c-th prime ==
+  best 4-gram -1000000000000000000.000 (0% decodable) | null median -1000000000000000000.000 max -1000000000000000000.000 | p 1.000
+  []
+  
+== D: decimal digits of read orders ==
+  best 4-gram -2.437 (66% decodable) | null median -2.432 max -2.416 | p 0.968
+  [digits boustrophedon ph8, restart/segment, S-K, mod 0]
+  whateuer anythng come new neuer pile got affect an fut bear receiue cause departed ii eyes ll them torch ir day ideal cell foliage behold hic alas contrary cwietly 

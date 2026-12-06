@@ -1,0 +1,11 @@
+TOP 10 by margin over 2nd-best offset, of 1296
+margin 0.080 {"stream":"gfib_blocks_cells","seg":11,"unit":"word","conv":"add","offset":12776,"score":-3.860,"second":-3.939,"text":"myha|tcost|nyyt|ngngiaseo|fthuiafn|aeawiu|ngixbad|hlng|fthae|eoxaebmaere|sgrianga"}
+margin 0.070 {"stream":"gfib_pstep_mod29","seg":12,"unit":"word","conv":"sub+atbash","offset":5688,"score":-3.877,"second":-3.946,"text":"ymiealm|ddg|ngaeaob|ccubueeg|ngfr|yog|iaeoeaeobbj|eorsnea|uptss|iexdntd|inianthl|"}
+margin 0.060 {"stream":"gfib_p_times_F","seg":14,"unit":"word","conv":"beau+atbash","offset":7742,"score":-3.889,"second":-3.949,"text":"blt|genpi|mguear|oeiagatoew|heohia|ongea|ufths|fhea|earngp|xthsdcraec|sdwwxoiaa|m"}
+margin 0.060 {"stream":"gfib_p_times_F","seg":7,"unit":"line","conv":"add+atbash","offset":3226,"score":-3.519,"second":-3.579,"text":"budrgpjeaiceajyearsphdi|ffiiadaengrincoeifgaeoiaoa|mngoauuxweabfneeobngathc|baeae"}
+margin 0.058 {"stream":"gfib_p_plus_F","seg":15,"unit":"line","conv":"add","offset":748,"score":-3.524,"second":-3.582,"text":"flerjbthhdcceoxgpgcpx|imbngaegmdynnjieaeoeaeth|wagabfdlheonwpfmweaiapeo|hehriatung"}
+margin 0.056 {"stream":"gfib_p_times_F","seg":12,"unit":"clause","conv":"beau","offset":7269,"score":-3.464,"second":-3.520,"text":"ogthwgduthnomyborn|cadoeaucnwnbyeorfyxjlrjdpea|ofsthfgdbyiaejlugrglthmyhngeo|rria"}
+margin 0.055 {"stream":"gfib_pstep_mod29","seg":8,"unit":"word","conv":"sub","offset":11559,"score":-3.889,"second":-3.943,"text":"ththoenfns|gnn|cngld|tbjdmcoe|yhpyaeoj|obpeooeou|bwxia|oeaelyiaeo|deawgaloeeo|dox"}
+margin 0.053 {"stream":"gfib_p_times_F","seg":8,"unit":"word","conv":"sub+atbash","offset":1587,"score":-3.889,"second":-3.942,"text":"awashpiat|lxd|ngtheox|igngxiahx|ffewojth|dgmaeaig|ntei|riaeojmu|oaaethoeoexm|olex"}
+margin 0.051 {"stream":"gfib_pstep_mod29nz","seg":12,"unit":"clause","conv":"beau+atbash","offset":6192,"score":-3.467,"second":-3.519,"text":"ggaoeaejyfsrlpptheos|rboyoroeoebiaoehcahbeoeaangeadow|glujiasbaeeagddyiathilmpgpn"}
+margin 0.051 {"stream":"gfib_pstep_mod29","seg":13,"unit":"word","conv":"sub+atbash","offset":18812,"score":-3.818,"second":-3.869,"text":"hay|woelouengoe|woeex|efbyeaej|ryoe|imp|thang|deooe|ithyhiant|hhaeeangngs|nyma|fi"}
