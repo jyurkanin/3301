@@ -1,0 +1,121 @@
+2926 unsolved words, reference 745 solved-Cicada words, 34294 English words
+
+A. mixture vs solved Cicada: best filler share 0.170, uniform over lengths 3..8, log-LR 46.82
+   bootstrap null log-LR: median 10.85, 95% 24.21, 99% 40.36, max 49.08 -> p = 0.007
+   L    obs%   ref%   implied real%  implied filler count
+    1    3.4    3.9    4.1              0
+    2   15.9   24.0   19.1              0
+    3   24.8   23.5   26.5             83
+    4   17.5   17.8   17.7             83
+    5   10.8    7.7    9.6             83
+    6    8.6    8.7    7.0             83
+    7    7.3    6.3    5.4             83
+    8    5.4    3.4    3.1             83
+    9    2.6    2.1    3.2              0
+   10    1.7    1.3    2.1              0
+   11    1.0    0.6    1.2              0
+   12    0.6    0.3    0.7              0
+   13+   0.2    0.5    0.3              0
+
+A. mixture vs English: best filler share 0.195, uniform over lengths 3..5, log-LR 83.78
+   bootstrap null log-LR: median 1.73, 95% 4.24, 99% 6.83, max 7.38 -> p = 0.003
+   L    obs%   ref%   implied real%  implied filler count
+    1    3.4    1.5    4.2              0
+    2   15.9   29.7   19.7              0
+    3   24.8   18.3   22.7            190
+    4   17.5   13.3   13.7            190
+    5   10.8    8.6    5.4            190
+    6    8.6    9.2   10.7              0
+    7    7.3    6.0    9.1              0
+    8    5.4    5.3    6.8              0
+    9    2.6    4.3    3.3              0
+   10    1.7    2.1    2.2              0
+   11    1.0    0.9    1.2              0
+   12    0.6    0.6    0.8              0
+   13+   0.2    0.4    0.3              0
+
+A2. filler models vs solved-Cicada lengths (log-lik gain over no filler; AIC penalty = params)
+   per-rune inserted runes, rate 0.098 per rune:       gain  57.75 (1 param, AIC gain  56.75)
+   per-word Poisson extra runes, mean 0.385 per word:  gain  74.78 (1 param, AIC gain  73.78)
+   whole filler words, 0.170 uniform over 3..8:     gain  46.82 (3 params, AIC gain  43.82)
+   both: runes at 0.078 + words 0.110 over 3..8:      gain  71.76 (4 params, AIC gain  67.76)
+
+B. 365 predicates, null = 400 rune/length shuffles. Mean log-lik per word under solved-Cicada lengths: all unsolved words -2.1483, reference itself -2.0255
+   (Bonferroni 5% over 365 predicates: |z| > 3.81)
+
+   top 25 by z(gain): removing these words makes the rest look most like Cicada's word lengths
+   predicate                                removed  (null)   kept LL   gain    z(gain)  z(removed)  z(EnglishLL)
+   contains e                                14.3%  ( 13.9%)  -2.0711  +0.0772   +3.27    +2.14       +2.89
+   line word idx%5==4                        17.3%  ( 17.3%)  -2.1277  +0.0206   +3.09    +0.00       +2.82
+   seg word index Fibonacci                   3.3%  (  3.3%)  -2.1393  +0.0090   +2.88    +0.00       +3.27
+   first b                                    3.9%  (  3.4%)  -2.1403  +0.0080   +2.67    +1.61       +2.76
+   line word idx%4==1                        25.7%  ( 25.7%)  -2.1277  +0.0206   +2.32    +0.00       +2.01
+   all runes distinct (L>=4)                 36.4%  ( 32.9%)  -2.0493  +0.0990   +2.31    +5.58       +3.08
+   last ia                                    3.6%  (  3.6%)  -2.1412  +0.0071   +2.28    -0.18       +1.80
+   S%29==5                                    3.6%  (  3.6%)  -2.1422  +0.0061   +2.20    -0.06       +1.82
+   S%11==10                                   7.8%  (  9.1%)  -2.1387  +0.0096   +2.18    -2.58       +2.14
+   S%29==L                                    3.6%  (  3.4%)  -2.1423  +0.0060   +2.09    +0.45       +1.95
+   S%9==5                                    11.7%  ( 11.0%)  -2.1342  +0.0141   +2.03    +1.17       +2.05
+   seg word idx%7==1                         14.4%  ( 14.4%)  -2.1348  +0.0135   +2.03    +0.00       +1.45
+   S%13==7                                    8.0%  (  7.7%)  -2.1393  +0.0090   +1.98    +0.76       +2.21
+   S%13==6                                    6.8%  (  7.8%)  -2.1383  +0.0100   +1.98    -2.06       +1.65
+   seg word idx%5==1                         20.1%  ( 20.1%)  -2.1327  +0.0156   +1.97    +0.00       +1.77
+   I%29==8                                    3.9%  (  3.4%)  -2.1426  +0.0057   +1.94    +1.43       +2.30
+   seg word index prime                      19.6%  ( 19.6%)  -2.1327  +0.0156   +1.92    +0.00       +1.32
+   lacks g (L>=4)                            45.8%  ( 45.7%)  -1.7968  +0.3515   +1.89    +0.38       +1.82
+   contains u                                14.4%  ( 14.2%)  -2.0790  +0.0693   +1.86    +1.43       +1.46
+   S%5==3                                    20.3%  ( 20.0%)  -2.1289  +0.0194   +1.80    +0.34       +1.96
+   contains ia                               14.8%  ( 14.8%)  -2.0768  +0.0715   +1.73    +0.29       +1.42
+   last l                                     3.6%  (  3.6%)  -2.1430  +0.0053   +1.72    +0.20       +1.56
+   S%7==3                                    13.6%  ( 14.4%)  -2.1326  +0.0157   +1.71    -1.24       +1.80
+   S%29==27                                   3.3%  (  3.4%)  -2.1453  +0.0030   +1.70    -0.32       +1.51
+   I%29==11                                   3.5%  (  3.4%)  -2.1431  +0.0052   +1.70    +0.13       +1.22
+
+   top 15 by z(removed): predicates matched more often than chance
+   predicate                                removed  (null)   kept LL   gain    z(gain)  z(removed)  z(EnglishLL)
+   all runes distinct (L>=4)                 36.4%  ( 32.9%)  -2.0493  +0.0990   +2.31    +5.58       +3.08
+   contains t                                14.5%  ( 14.0%)  -2.0954  +0.0529   -0.38    +2.78       +0.03
+   S%12==5                                   10.2%  (  8.9%)  -2.1396  +0.0087   +0.36    +2.69       -0.12
+   S%8==4                                    13.8%  ( 12.4%)  -2.1530  -0.0047   +0.81    +2.56       +0.63
+   last y                                     4.2%  (  3.4%)  -2.1496  -0.0013   -0.55    +2.49       +0.20
+   descending                                13.2%  ( 12.0%)  -2.2541  -0.1058   -2.37    +2.29       -2.46
+   contains b                                14.5%  ( 14.1%)  -2.0919  +0.0564   -0.00    +2.20       -0.24
+   contains e                                14.3%  ( 13.9%)  -2.0711  +0.0772   +3.27    +2.14       +2.89
+   last b                                     4.0%  (  3.4%)  -2.1511  -0.0028   -0.94    +2.13       -0.79
+   contains m                                14.1%  ( 13.8%)  -2.0887  +0.0596   +0.61    +2.11       +0.59
+   I%29==6                                    4.1%  (  3.4%)  -2.1485  -0.0002   -0.08    +2.07       -0.25
+   contains s                                14.1%  ( 13.7%)  -2.0923  +0.0560   +0.21    +2.06       +0.29
+   contains o                                14.8%  ( 14.4%)  -2.0885  +0.0598   +0.41    +2.05       +0.32
+   S%11==4                                   10.3%  (  9.1%)  -2.1573  -0.0090   -1.73    +2.05       -1.36
+   contains r                                13.8%  ( 13.5%)  -2.0895  +0.0588   +0.67    +2.03       +0.60
+
+   bottom 10 by z(removed)
+   predicate                                removed  (null)   kept LL   gain    z(gain)  z(removed)  z(EnglishLL)
+   doublet inside                             2.1%  ( 11.0%)  -2.1379  +0.0104   -6.67   -15.38       -6.43
+   repeated rune                             21.0%  ( 26.0%)  -1.9227  +0.2256   -1.49    -7.15       -1.57
+   alt sum %29==0                             2.5%  (  3.4%)  -2.1482  +0.0001   -0.04    -2.95       +0.39
+   xor GP ==0                                 0.6%  (  1.1%)  -2.1490  -0.0007   +1.39    -2.86       +2.52
+   last e                                     2.6%  (  3.4%)  -2.1439  +0.0044   +1.44    -2.74       +1.07
+   S%11==10                                   7.8%  (  9.1%)  -2.1387  +0.0096   +2.18    -2.58       +2.14
+   S%12==8                                    6.5%  (  7.7%)  -2.1450  +0.0033   +1.18    -2.51       +1.83
+   lacks r (L>=4)                            45.2%  ( 45.9%)  -1.8185  +0.3298   -0.68    -2.42       -0.61
+   lacks e (L>=4)                            45.0%  ( 45.6%)  -1.8535  +0.2948   -3.84    -2.14       -3.84
+   S triangular                               4.7%  (  5.6%)  -2.1602  -0.0119   +0.45    -2.12       +0.69
+
+   |z(gain)|>3: 4 of 365, |z(removed)|>3: 3 of 365 (expected ~1.0 each)
+
+   length profile of removed / kept words for the top 5 by gain (and the reference):
+   L   | contains e             | line word idx%5==4     | seg word index Fibonac | first b                | line word idx%4==1     | ref%
+    1  | rm   0.2% kept   3.9% | rm   3.7% kept   3.3% | rm   8.2% kept   3.2% | rm   3.5% kept   3.4% | rm   3.5% kept   3.4% |   3.9
+    2  | rm   6.9% kept  17.4% | rm  13.4% kept  16.4% | rm  12.2% kept  16.0% | rm  10.6% kept  16.1% | rm  15.2% kept  16.1% |  24.0
+    3  | rm  16.3% kept  26.2% | rm  21.5% kept  25.5% | rm  20.4% kept  25.0% | rm  24.8% kept  24.8% | rm  23.4% kept  25.3% |  23.5
+    4  | rm  14.4% kept  18.1% | rm  17.2% kept  17.6% | rm  11.2% kept  17.8% | rm  15.0% kept  17.6% | rm  18.1% kept  17.3% |  17.8
+    5  | rm  11.0% kept  10.8% | rm  12.0% kept  10.6% | rm  18.4% kept  10.6% | rm   8.0% kept  10.9% | rm   9.6% kept  11.3% |   7.7
+    6  | rm  12.7% kept   7.9% | rm   9.7% kept   8.4% | rm   9.2% kept   8.6% | rm   8.0% kept   8.6% | rm   9.2% kept   8.4% |   8.7
+    7  | rm  12.4% kept   6.5% | rm   8.5% kept   7.1% | rm   7.1% kept   7.3% | rm  10.6% kept   7.2% | rm   6.2% kept   7.7% |   6.3
+    8  | rm   8.9% kept   4.9% | rm   5.9% kept   5.3% | rm   3.1% kept   5.5% | rm  10.6% kept   5.2% | rm   7.7% kept   4.6% |   3.4
+    9  | rm   6.9% kept   1.9% | rm   3.9% kept   2.4% | rm   3.1% kept   2.6% | rm   2.7% kept   2.6% | rm   3.1% kept   2.5% |   2.1
+   10  | rm   4.1% kept   1.4% | rm   3.0% kept   1.5% | rm   2.0% kept   1.7% | rm   2.7% kept   1.7% | rm   1.7% kept   1.7% |   1.3
+   11  | rm   2.2% kept   0.8% | rm   0.6% kept   1.0% | rm   3.1% kept   0.9% | rm   0.9% kept   1.0% | rm   0.9% kept   1.0% |   0.6
+   12  | rm   3.1% kept   0.2% | rm   0.6% kept   0.6% | rm   2.0% kept   0.6% | rm   0.9% kept   0.6% | rm   1.2% kept   0.4% |   0.3
+   13  | rm   1.0% kept   0.1% | rm   0.0% kept   0.3% | rm   0.0% kept   0.2% | rm   1.8% kept   0.2% | rm   0.3% kept   0.2% |   0.5

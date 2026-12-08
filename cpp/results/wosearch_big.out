@@ -1,0 +1,56 @@
+model: 101113 dictionary words; NW 12, abort after 2 words below -3.0
+windows: 8 segment starts, 56 segment+page starts
+  3301^3301 b10                      shift +0  best    -61.6      passed   5/48  seg 15 page 55 conv 1 off 4349  ran.can_d.pa_thy.a_ct._ph._e_go.seo_s._th.sa_do_cluelw.oF_._
+  3301^3301 b10 reversed             shift +0  best    -23.6      passed  14/48  seg 14 page 48 conv 2 off 2189  _the.t_h_e._lucian.ther_ed_.tu_t.ngen.c_ry._t.i_.ungt.m_.nly
+  3301^3301 b29                      shift +0  best    -53.2      passed   7/48  seg 12 page 38 conv 1 off 5504  _a.ar__my.ass.f_or_.bulu__rng.l_i.no_.iuer_gea._ple_.se_lf._
+  3301^3301 b29 reversed             shift +0  best    -25.2      passed  13/48  seg 14 page 48 conv 3 off 5825  th_e.t_hod.usant_.ext_e_r._mei.ter.i_ug._t.e_.s_ea.thy.ai_c
+  1033^1033 b10                      shift +0  best    -71.2      passed   3/48  seg 12 page 38 conv 0 off 1031  _a.ther_ly._in._stra._ia_ngneail.g_eo.uoi.udha_rm.l__eah._de
+  1033^1033 b10 reversed             shift +0  best    -32.9      passed   3/48  seg 14 page 48 conv 5 off 193  tyr.clea_n.ti_med.ngr_a_nc.rey_.r_ia.ui_e.uo.r_.acc._e.fism
+  1033^1033 b29                      shift +0  best    -44.0      passed   4/48  seg  9 page 23 conv 4 off 581  ind_.fele_ned.cur.of.fear.oh_i_osgea.th_as.a_n._rue._a._n.h_
+  1033^1033 b29 reversed             shift +0  best    -61.2      passed   1/48  seg  7 page 15 conv 3 off 110  p_r_uned.f_east.a_ns.Ff_._ne.seaw_ndgyn_e.an__d._fur.cud.w_h
+  3301! b10                          shift +0  best    -56.0      passed   7/48  seg  9 page 23 conv 3 off 8740  we_r.linemi_c._to._p.it_.m__oungccoe._job._dr.heat_.en.s_.__
+  3301! b10 reversed                 shift +0  best    -44.3      passed   8/48  seg  9 page 23 conv 1 off 1956  bate.__effect.i_s._s.sah.roon_a_hr.ha_th.e_t._bai.ea_._o._wy
+  3301! b29                          shift +0  best    -33.5      passed   8/48  seg  9 page 23 conv 5 off 2679  o_ne.bes_isco.aa_._p.d_o.sp_leim_a._epi._hs.an_d.i_.t_.fir_m
+  3301! b29 reversed                 shift +0  best    -47.5      passed   9/48  seg 15 page 55 conv 3 off 3028  be_._bids._dign.la_w._ew.obol_.c_aes._a.dulb__ishgoet.we_.im
+  1033! b10                          shift +0  best    -48.8      passed   2/48  seg 15 page 55 conv 4 off 1266  w_e._find.nescia.luc_._xth._dego.shia_.p_.schoc_r_eatmo._hw.
+  1033! b10 reversed                 shift +0  best    -63.4      passed   3/48  seg 11 page 30 conv 2 off 511  ag_e.i_._tacng.mosh.a_lc_.isl_ee._w_ax.ub_i_o.no_.i_s.pngtow
+  1033! b29                          shift +0  best    -47.8      passed   1/48  seg  9 page 23 conv 2 off 1139  that_.ga_therng_._we._c.c_ng.p__yjaunu._moa._we.ght_._p.o_.m
+  1033! b29 reversed                 shift +0  best    -62.4      passed   2/48  seg  7 page 15 conv 1 off 968  psyc_hic.bu_rth.ashng._mi.c_n.ifabrot_h_o.s_o_c.eags_._or._a
+  primorial(3301) b10                shift +0  best    -67.1      passed   1/48  seg 11 page 30 conv 3 off 267  tha_t.b_.ne_ar._did.co_Ff.l__igi._iaha_.ri_d_ea.s_ng.aet_.hu
+  primorial(3301) b10 reversed       shift +0  best    -35.3      passed   3/48  seg 14 page 48 conv 4 off 288  pra._fate._brinc._acc_ed.oe_rf._la._aern.a_._i.n_d._c.y_es
+  3301^1033 b10                      shift +0  best    -56.7      passed   3/48  seg  9 page 23 conv 4 off 2462  babe.u_sage_s.wal.thng.e_h.tho_tjaa_h.sia_u._oh._xli.o_._p.f
+  3301^1033 b10 reversed             shift +0  best    -63.3      passed   2/48  seg 11 page 30 conv 4 off 2761  euil._c.bysus._oath.i__nn.ceas__e.jhe_s._broun._cu._thng._ed
+  3301^1033 b29                      shift +0  best    -47.9      passed   4/48  seg 15 page 55 conv 1 off 631  For.__this.beha_.but_.t_o._glio.aemmea.a_.sa_yerae_geacs._th
+  3301^1033 b29 reversed             shift +0  best    -61.2      passed   6/48  seg  9 page 23 conv 4 off 1882  hom_._mustrad.o_r._a.d_o.hexu__pet.xo_g.ye_.eg_n.c_._i.c_sac
+  1033^3301 b10                      shift +0  best    -43.4      passed  12/48  seg 15 page 55 conv 2 off 9160  the_.ghout._b_ut.th_e.tag._ba_th.arh_.an.lgdpreuyria__.oF_._
+  1033^3301 b10 reversed             shift +0  best    -16.8      passed  11/48  seg 14 page 48 conv 2 off 9125  ans.t_hat.de_for.eapon_di.tea_s._at.gl_o.n_._a._ms._a.i_dea
+  1033^3301 b29                      shift +0  best    -46.8      passed   8/48  seg  9 page 23 conv 0 off 4758  you_.so_uled_.a_s.a_._ii.py_c_habb.aeu_x.boe_.own_.a_._n._ne
+  1033^3301 b29 reversed             shift +0  best    -27.5      passed   9/48  seg 14 page 48 conv 1 off 1553  d_o._wash.j_aner.copu_s_.jux_.u_s.that_.i_.u_._ct._n.uenge
+  An End hash^40 b10                 shift +0  best    -48.9      passed   9/48  seg 11 page 30 conv 1 off 3070  s_ta.do.maphs.are_.xi_u_.thea__st._th_is._thr_o._if.w_oe.b_e
+  An End hash^40 b10 reversed        shift +0  best    -31.2      passed  12/48  seg 14 page 48 conv 4 off 1923  i_d.anote._proof.jacutil.b_oy.s_ea._ngneo._a._j.ry_.a_.eat_s
+  An End hash^40 b29                 shift +0  best    -54.4      passed   6/48  seg 15 page 55 conv 3 off 281  For.mai_c.hoc_ng._him.c_t.sp_y_._tra._f.j_oeuapilea_m.x_th.u
+  An End hash^40 b29 reversed        shift +0  best    -42.4      passed   3/48  seg 15 page 55 conv 2 off 847  the_.uery_.ngen_s.m_ah._us.app_ng._liu._h.mg_forb_aitu._Ft.d
+  lp_text reversed                   shift +0  best    -26.3      passed  12/48  seg 15 page 55 conv 0 off 5404  Far.nose_.g_ypt.ar_t.i_s._imab.s_yl._a.diartueba_nd_.th_y._u
+  lp_text atbash                     shift +0  best    -46.5      passed  15/48  seg  9 page 23 conv 1 off 928  meet.imagish_.x_i._c._ew.jasu_a_de.grea_.f_oe._nel.h_._d._l_
+  lp_text reversed atbash            shift +0  best    -44.6      passed  11/48  seg 11 page 30 conv 3 off 18199  o_ne.a_._g_od.l_et.bean__.lect_ng._da_m.wa_ndth.who._ao._ope
+  lp_plain reversed                  shift +0  best    -45.0      passed   6/48  seg 15 page 55 conv 1 off 2167  th_e.jo_rd._well.tu_m.wael._apus.aa_c._i.grathap__hithe._gw.
+  lp_plain atbash                    shift +0  best    -63.5      passed   4/48  seg 15 page 55 conv 4 off 11386  _is.c_reat.cars_.mean_._bc._fng_th.got_._o.exl_at_ingte._meo
+  lp_plain reversed atbash           shift +0  best    -49.5      passed   7/48  seg 11 page 30 conv 3 off 13840  e_ns.of.s_ide.xx_x._sca_.breec_.ca_si.uay_u_._de._in.e_xti_o
+  lp_text_gp reversed                shift +0  best    -45.6      passed  17/48  seg  9 page 23 conv 4 off 2506  sa_y.ro__unial.o_r.s_._he.xlo_is_ms.foss._thng.tu_l.l_.p_.ps
+  lp_text_gp atbash                  shift +0  best    -16.5      passed  15/48  seg  9 page 23 conv 0 off 2895  _obj.enow_hen.by_.ne.gef.rec_unly_.nor_._in.ei_t._i.t_.epi_s
+  lp_text_gp reversed atbash         shift +0  best    -45.6      passed  17/48  seg  9 page 23 conv 3 off 2506  sa_y.ro__unial.o_r.s_._he.xlo_is_ms.foss._thng.tu_l.l_.p_.ps
+  lp_plain_gp reversed               shift +0  best    -48.8      passed   4/48  seg  7 page 15 conv 0 off 13951  gat_oney._talc.an_d.F_l.is_.iasfu_glisng_._d_ue.gig_.esh.in_
+  lp_plain_gp atbash                 shift +0  best    -43.6      passed   5/48  seg 15 page 55 conv 0 off 2054  or_.wery_.craft.eas_y.wa_.__alF._guy._j._saynd_ecearn.a_d.n_
+  lp_plain_gp reversed atbash        shift +0  best    -53.3      passed   3/48  seg 11 page 30 conv 1 off 17308  w_eac.g_.he_ar.saith._auey.b_icum._s_um.seec_e.a_m.b_n.ord__
+
+top 10 by score:
+     -16.5  lp_text_gp atbash shift 0 conv 0 off 2895
+     -16.8  1033^3301 b10 reversed shift 0 conv 2 off 9125
+     -23.6  3301^3301 b10 reversed shift 0 conv 2 off 2189
+     -25.2  3301^3301 b29 reversed shift 0 conv 3 off 5825
+     -26.3  lp_text reversed shift 0 conv 0 off 5404
+     -27.5  1033^3301 b29 reversed shift 0 conv 1 off 1553
+     -31.2  An End hash^40 b10 reversed shift 0 conv 4 off 1923
+     -32.9  1033^1033 b10 reversed shift 0 conv 5 off 193
+     -33.5  3301! b29 shift 0 conv 5 off 2679
+     -35.3  primorial(3301) b10 reversed shift 0 conv 4 off 288

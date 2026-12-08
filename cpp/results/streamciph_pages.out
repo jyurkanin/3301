@@ -1,0 +1,15 @@
+5649 passphrases x 6 ciphers x 2 byte maps
+mode pages: 52 windows
+plant (ChaCha20 sha256("SOMEMOREFINALLY"), reject map, conv 0): top = "SOMEMOREFINALLY" ChaCha20 sha256 map 1 conv 0 s1 -3.094 (2nd -3.258) FOUND
+
+null (random passphrases) best stage-1 -3.545; real top 10 by stage 1, re-read by stage 2 (English ~ -2.3, salad ~ -3.4):
+  s1 -3.543 s2 -3.489  RC4 sha256         map 0 conv 4  "THINC"  eajngyhueoo.sthngrea.hmig.leal.moeoe.xah_ngoeyiost.mngghg.hj
+  s1 -3.548 s2 -3.493  AES256-CTR sha256  map 0 conv 2  "duty of euery"  htthliaiax.thseos.eabuea.thje.stng.alfltianofor._xwnl.wroep.
+  s1 -3.549 s2 -3.490  AES256-CTR sha256  map 1 conv 1  "ultimatelyyou"  ejgngsycd._ents.b_eas._wb.hun.ddolfaedhiajf.eat_fa.ithoec.ii
+  s1 -3.549 s2 -3.485  AES256-CTR sha256  map 0 conv 1  "OURDIUINITYSOME"  oas_tththl.maeux.thoeroe.myng.deg.ceateattongreoe.ngofod.ean
+  s1 -3.550 s2 -3.486  AES256-CTR sha256  map 1 conv 0  "the totient function is sacred"  jtcuapjx.wsiaaep.oeeoua.fbng.xeea.ooeuoneangneofae.dbdaj.eot
+  s1 -3.550 s2 -3.490  AES128-CTR md5     map 1 conv 1  "I IS"  thwfryeatl.nwfmy.liht.xeau.ieow.jfod_ytohay.i_jnea.idoeh.wae
+  s1 -3.551 s2 -3.492  RC4 md5            map 0 conv 4  "OARE"  abthrnyyea.iaexpoe.eaow_._the.dic.taaeloeajwfyx.lhrxy.oewcoe
+  s1 -3.552 s2 -3.490  AES128-CTR md5     map 0 conv 5  "a moment of"  iawpsthcu.oiaeoyh.jiua.hean.eooew.uhboeydngiafeoc.rmchj._oud
+  s1 -3.552 s2 -3.490  ChaCha20 sha256    map 0 conv 1  "lucc"  aacngoemmw.gcgngn.loereo.oethth.aetheo.aoe_fhsthmxwh.wueoeoi
+  s1 -3.552 s2 -3.486  AES128-CTR md5     map 1 conv 0  "NOTEDIT"  uppmeaylp.oecngoes.aeeaeoe.bea_.nhae.iaiyiafbdoeua.iapuhc.di

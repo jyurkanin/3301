@@ -1,0 +1,18 @@
+model: Emerson, permuted 1, fillers 0.40 on >=2-rune words, echo share 0.20 (words >= 6), repair q 0.81
+  statistic                      pages     model      sd      z
+  mean word len                 4.4248    4.4808  0.0648   -0.9
+  1-rune share                  0.0338    0.0288  0.0064   +0.8
+  2-rune share                  0.1589    0.1618  0.0078   -0.4
+  7+ share                      0.1893    0.1867  0.0114   +0.2
+  doublet rate                  0.0066    0.0075  0.0006   -1.4
+  in-word dbl/word L>=6         0.0409    0.0507  0.0067   -1.5
+  lag-5 eq in words           102.0000  101.7100 11.2724   +0.0
+  lag-6 law in words           77.0000   72.3600  9.5922   +0.5
+  lag-5 eq at last rune        36.0000   52.9000  6.9462   -2.4
+  lag-6 law at last rune       31.0000   44.5700  6.6034   -2.1
+  len r1                       -0.0082   -0.0001  0.0214   -0.4
+  len r3                       -0.0148   -0.0018  0.0172   -0.8
+  final-word len excess        -0.2033    0.0065  0.1791   -1.2
+  median sentence              13.0000   16.0200  1.5032   -2.0
+  IoC                           0.9998    0.9999  0.0005   -0.1
+  lag-5 eq across 1 break     240.0000  255.7100 18.6951   -0.8

@@ -1,0 +1,5 @@
+unsolved: 167 sentences, 155 in lengths with >= 2 sentences
+  UNSOLVED  z +0.48
+  plant: identity (English order)          mean z +2.88
+  plant: fixed sigma_n per length          mean z +3.15
+  plant: random shuffle per sentence       mean z +0.06

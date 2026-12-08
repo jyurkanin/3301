@@ -1,0 +1,354 @@
+segment sums (unsolved): 36781(prime) 60675 88311 96969 52024 79149 82178 171457 
+
+== UNSOLVED cipher (2926 words, 12947 runes); null = runes re-dealt within each segment, 1000 x
+  prime share                                   0.2112  null    0.2102  z  +0.15
+  emirp share                                   0.0468  null    0.0510  z  -1.08
+  prime share, 2-rune                           0.0129  null    0.0243  z  -1.66
+  prime share, 3-rune                           0.3788  null    0.3748  z  +0.23
+  prime share, 4-rune                           0.0468  null    0.0459  z  +0.09
+  prime share, 5-rune                           0.2555  null    0.2978  z  -1.65
+  prime share, 6-rune                           0.0714  null    0.0597  z  +0.80
+  prime share, 7-rune                           0.3271  null    0.2632  z  +2.08
+  prime share, 8+-rune                          0.1324  null    0.1275  z  +0.26
+  chi2 of sums mod 2                            0.1107  null    0.4868  z  -0.60
+  chi2 of sums mod 3                            0.0868  null    1.9793  z  -1.00
+  chi2 of sums mod 4                            0.4005  null    2.5139  z  -0.99
+  chi2 of sums mod 5                            3.4429  null    4.1311  z  -0.23
+  chi2 of sums mod 6                           39.7307  null   29.5314  z  +1.02
+  chi2 of sums mod 7                            5.6603  null    6.1825  z  -0.15
+  chi2 of sums mod 8                            8.4470  null    6.9290  z  +0.40
+  chi2 of sums mod 9                            4.0752  null    8.1042  z  -1.00
+  chi2 of sums mod 10                          12.6535  null   11.8438  z  +0.15
+  chi2 of sums mod 11                          13.0526  null   10.0197  z  +0.69
+  chi2 of sums mod 12                          57.8250  null   35.7144  z  +2.10
+  chi2 of sums mod 13                           7.1750  null   12.7383  z  -1.04
+  chi2 of sums mod 29                          23.9125  null   29.4864  z  -0.72
+  sentence sums prime                           0.1856  null    0.1295  z  +2.26
+  line sums prime                               0.1417  null    0.1405  z  +0.08
+  page sums prime                               0.0909  null    0.1038  z  -0.30
+  sentence-first word prime                     0.2485  null    0.2082  z  +1.57
+  sentence-last word prime                      0.1879  null    0.2147  z  -0.96
+  sentences: sums distinct mod n                0.0064  null    0.0223  z  -1.47
+  sentences: all sums distinct                  0.6923  null    0.6923  z  +0.00
+  mean tau(position, sum) in sentences         -0.0098  null   -0.0175  z  +0.48
+  mean tau(position, length) in sentences      -0.0157  null   -0.0157  z  -0.00
+  runs of prime/non-prime words               966.0000  null  982.1040  z  -0.57
+
+== SOLVED plaintext (Cicada English, control) (743 words, 2977 runes); null = runes re-dealt within each segment, 1000 x
+  prime share                                   0.1871  null    0.1976  z  -0.89
+  emirp share                                   0.0861  null    0.0529  z  +4.39
+  prime share, 2-rune                           0.0000  null    0.0094  z  -1.33
+  prime share, 3-rune                           0.2955  null    0.4016  z  -2.88
+  prime share, 4-rune                           0.0379  null    0.0217  z  +1.35
+  prime share, 5-rune                           0.4286  null    0.3347  z  +1.46
+  prime share, 6-rune                           0.0462  null    0.0341  z  +0.57
+  prime share, 7-rune                           0.4043  null    0.3032  z  +1.52
+  prime share, 8+-rune                          0.1207  null    0.1277  z  -0.17
+  chi2 of sums mod 2                            4.3728  null    8.1274  z  -1.45
+  chi2 of sums mod 3                            9.7658  null    2.2515  z  +3.35
+  chi2 of sums mod 4                            5.2476  null   10.4477  z  -1.49
+  chi2 of sums mod 5                           12.9690  null    4.1348  z  +3.16
+  chi2 of sums mod 6                          154.8762  null   22.4514  z +18.21
+  chi2 of sums mod 7                           35.5262  null    6.1750  z  +8.39
+  chi2 of sums mod 8                           65.3445  null   14.5035  z +11.12
+  chi2 of sums mod 9                           46.3715  null    8.4370  z  +8.69
+  chi2 of sums mod 10                          22.7739  null   18.5158  z  +0.77
+  chi2 of sums mod 11                         104.5626  null   11.4960  z +18.79
+  chi2 of sums mod 12                         163.5572  null   29.6761  z +15.71
+  chi2 of sums mod 13                         126.3203  null   12.6165  z +22.56
+  chi2 of sums mod 29                         262.3984  null   32.8354  z +26.56
+  sentence sums prime                           0.4632  null    0.1530  z  +8.32
+  line sums prime                               0.1465  null    0.1421  z  +0.16
+  page sums prime                               0.1765  null    0.1369  z  +0.63
+  sentence-first word prime                     0.2135  null    0.2016  z  +0.36
+  sentence-last word prime                      0.1348  null    0.1799  z  -1.27
+  sentences: sums distinct mod n                0.0000  null    0.0316  z  -1.72
+  sentences: all sums distinct                  0.5844  null    0.8518  z  -7.36
+  mean tau(position, sum) in sentences          0.0429  null    0.0679  z  -0.92
+  mean tau(position, length) in sentences       0.0716  null    0.0716  z  -0.00
+  runs of prime/non-prime words               254.0000  null  235.2500  z  +1.46
+
+== SOLVED cipher (control) (743 words, 2977 runes); null = runes re-dealt within each segment, 1000 x
+  prime share                                   0.1696  null    0.1907  z  -1.83
+  emirp share                                   0.0390  null    0.0456  z  -0.94
+  prime share, 2-rune                           0.0111  null    0.0160  z  -0.54
+  prime share, 3-rune                           0.2500  null    0.3627  z  -3.21
+  prime share, 4-rune                           0.0227  null    0.0339  z  -0.74
+  prime share, 5-rune                           0.4286  null    0.3168  z  +1.77
+  prime share, 6-rune                           0.0769  null    0.0477  z  +1.09
+  prime share, 7-rune                           0.2340  null    0.2792  z  -0.68
+  prime share, 8+-rune                          0.1379  null    0.1305  z  +0.18
+  chi2 of sums mod 2                            1.6487  null    7.8563  z  -2.00
+  chi2 of sums mod 3                            7.5693  null    2.4359  z  +2.15
+  chi2 of sums mod 4                           10.4374  null    9.9953  z  +0.12
+  chi2 of sums mod 5                            8.8237  null    3.9286  z  +1.83
+  chi2 of sums mod 6                           68.5343  null   22.2310  z  +5.96
+  chi2 of sums mod 7                            5.7550  null    6.1396  z  -0.11
+  chi2 of sums mod 8                           20.8762  null   14.9882  z  +1.14
+  chi2 of sums mod 9                           17.4455  null    8.6494  z  +2.01
+  chi2 of sums mod 10                          29.3957  null   16.6969  z  +2.45
+  chi2 of sums mod 11                          19.7012  null   10.2722  z  +2.06
+  chi2 of sums mod 12                         102.4428  null   28.3428  z  +8.90
+  chi2 of sums mod 13                          51.0148  null   12.4491  z  +7.71
+  chi2 of sums mod 29                          81.3728  null   29.2851  z  +6.73
+  sentence sums prime                           0.3053  null    0.1507  z  +4.13
+  line sums prime                               0.1592  null    0.1422  z  +0.65
+  page sums prime                               0.1765  null    0.1420  z  +0.51
+  sentence-first word prime                     0.2022  null    0.1918  z  +0.34
+  sentence-last word prime                      0.1236  null    0.1790  z  -1.61
+  sentences: sums distinct mod n                0.0519  null    0.0323  z  +1.06
+  sentences: all sums distinct                  0.5974  null    0.8627  z  -8.10
+  mean tau(position, sum) in sentences          0.0598  null    0.0698  z  -0.36
+  mean tau(position, length) in sentences       0.0716  null    0.0716  z  -0.00
+  runs of prime/non-prime words               212.0000  null  230.0470  z  -1.35
+
+== Part B (UNSOLVED): sum-driven reorders; z vs 200 random reorders in the same units (+ = more English-like; nc: English is negative, so -z is good)
+ unit sentence current order:                     nc -0.008 (z -0.70) last z -0.82  echo5 z -0.50  echo6 z +0.61
+   sort by S                          forward  nc +0.480 (z +26.78) last z +22.20  echo5 z +1.49  echo6 z +0.26
+   sort by S                          inverse  nc +0.019 (z +0.86) last z +0.67  echo5 z -0.75  echo6 z +0.05
+   sort by S descending               forward  nc +0.480 (z +26.76) last z -13.43  echo5 z +3.47  echo6 z +1.52
+   sort by S descending               inverse  nc +0.008 (z +0.23) last z -1.99  echo5 z -0.50  echo6 z +0.61
+   sort by S mod 29                   forward  nc +0.007 (z +0.19) last z +1.80  echo5 z +0.08  echo6 z +1.73
+   sort by S mod 29                   inverse  nc -0.005 (z -0.49) last z -0.46  echo5 z -0.62  echo6 z -1.21
+   sort by S mod n                    forward  nc -0.008 (z -0.68) last z +1.00  echo5 z +1.87  echo6 z +0.47
+   sort by S mod n                    inverse  nc +0.030 (z +1.46) last z -0.28  echo5 z -1.58  echo6 z +0.68
+   slot S mod n                       forward  nc +0.010 (z +0.33) last z +0.05  echo5 z +0.91  echo6 z +0.40
+   slot S mod n                       inverse  nc +0.004 (z +0.01) last z -0.09  echo5 z -0.69  echo6 z -1.49
+   slot (i + S) mod n                 forward  nc -0.009 (z -0.72) last z -0.82  echo5 z -1.33  echo6 z -1.07
+   slot (i + S) mod n                 inverse  nc -0.004 (z -0.46) last z +1.18  echo5 z -0.18  echo6 z -0.65
+   slot (i - S) mod n                 forward  nc +0.046 (z +2.37) last z -0.60  echo5 z +1.30  echo6 z -0.09
+   slot (i - S) mod n                 inverse  nc -0.019 (z -1.29) last z +1.11  echo5 z +0.59  echo6 z +0.68
+   Josephus, step = S of last taken   forward  nc -0.004 (z -0.48) last z +0.02  echo5 z +0.78  echo6 z -0.09
+   Josephus, step = S of last taken   inverse  nc -0.030 (z -1.89) last z +0.31  echo5 z +0.21  echo6 z -0.16
+   primes first, then others          forward  nc +0.004 (z +0.03) last z -0.02  echo5 z -1.84  echo6 z +0.40
+   primes first, then others          inverse  nc +0.022 (z +1.04) last z -0.93  echo5 z -0.50  echo6 z -0.37
+ unit page     current order:                     nc -0.008 (z -0.34) last z +0.00  echo5 z -0.29  echo6 z +0.51
+   sort by S                          forward  nc +0.609 (z +35.95) last z +0.00  echo5 z +0.33  echo6 z +1.04
+   sort by S                          inverse  nc +0.010 (z +0.74) last z +0.00  echo5 z -1.40  echo6 z +0.21
+   sort by S descending               forward  nc +0.613 (z +36.19) last z +0.00  echo5 z +1.17  echo6 z +0.74
+   sort by S descending               inverse  nc -0.016 (z -0.76) last z +0.00  echo5 z -0.15  echo6 z +0.36
+   sort by S mod 29                   forward  nc +0.002 (z +0.26) last z +0.00  echo5 z -0.43  echo6 z +0.28
+   sort by S mod 29                   inverse  nc -0.014 (z -0.68) last z +0.00  echo5 z +0.68  echo6 z -0.02
+   sort by S mod n                    forward  nc -0.001 (z +0.12) last z +0.00  echo5 z +0.75  echo6 z +0.74
+   sort by S mod n                    inverse  nc -0.013 (z -0.58) last z +0.00  echo5 z -0.29  echo6 z -0.25
+   slot S mod n                       forward  nc +0.004 (z +0.41) last z +0.00  echo5 z -0.50  echo6 z +0.66
+   slot S mod n                       inverse  nc -0.003 (z -0.03) last z +0.00  echo5 z -1.26  echo6 z +2.10
+   slot (i + S) mod n                 forward  nc -0.006 (z -0.17) last z +0.00  echo5 z +0.27  echo6 z +1.19
+   slot (i + S) mod n                 inverse  nc +0.010 (z +0.73) last z +0.00  echo5 z -0.84  echo6 z -0.93
+   slot (i - S) mod n                 forward  nc -0.006 (z -0.18) last z +0.00  echo5 z -0.84  echo6 z -0.32
+   slot (i - S) mod n                 inverse  nc -0.015 (z -0.73) last z +0.00  echo5 z -1.19  echo6 z -1.38
+   Josephus, step = S of last taken   forward  nc +0.013 (z +0.90) last z +0.00  echo5 z +0.06  echo6 z -0.02
+   Josephus, step = S of last taken   inverse  nc -0.015 (z -0.74) last z +0.00  echo5 z -1.74  echo6 z +1.49
+   primes first, then others          forward  nc +0.000 (z +0.18) last z +0.00  echo5 z -1.60  echo6 z +0.06
+   primes first, then others          inverse  nc -0.017 (z -0.82) last z +0.00  echo5 z -2.36  echo6 z +0.89
+ unit segment  current order:                     nc -0.008 (z -0.18) last z +0.00  echo5 z -0.78  echo6 z +0.32
+   sort by S                          forward  nc +0.706 (z +39.80) last z +0.00  echo5 z -0.06  echo6 z +1.28
+   sort by S                          inverse  nc +0.010 (z +0.84) last z +0.00  echo5 z +0.07  echo6 z -0.65
+   sort by S descending               forward  nc +0.706 (z +39.82) last z +0.00  echo5 z +2.87  echo6 z +1.66
+   sort by S descending               inverse  nc -0.012 (z -0.39) last z +0.00  echo5 z -0.39  echo6 z +1.09
+   sort by S mod 29                   forward  nc -0.017 (z -0.67) last z +0.00  echo5 z +0.13  echo6 z +1.15
+   sort by S mod 29                   inverse  nc +0.025 (z +1.71) last z +0.00  echo5 z -0.65  echo6 z -1.67
+   sort by S mod n                    forward  nc +0.275 (z +15.69) last z +0.00  echo5 z +0.65  echo6 z +0.45
+   sort by S mod n                    inverse  nc +0.034 (z +2.19) last z +0.00  echo5 z +0.13  echo6 z +1.54
+   slot S mod n                       forward  nc +0.088 (z +5.24) last z +0.00  echo5 z +0.00  echo6 z -0.13
+   slot S mod n                       inverse  nc +0.006 (z +0.65) last z +0.00  echo5 z -0.91  echo6 z -0.26
+   slot (i + S) mod n                 forward  nc +0.040 (z +2.52) last z +0.00  echo5 z +1.37  echo6 z +0.12
+   slot (i + S) mod n                 inverse  nc -0.003 (z +0.14) last z +0.00  echo5 z +0.20  echo6 z +0.89
+   slot (i - S) mod n                 forward  nc +0.023 (z +1.58) last z +0.00  echo5 z -0.45  echo6 z +1.99
+   slot (i - S) mod n                 inverse  nc -0.010 (z -0.28) last z +0.00  echo5 z -0.71  echo6 z -1.35
+   Josephus, step = S of last taken   forward  nc +0.014 (z +1.09) last z +0.00  echo5 z -1.95  echo6 z +1.09
+   Josephus, step = S of last taken   inverse  nc -0.032 (z -1.48) last z +0.00  echo5 z -0.97  echo6 z -0.33
+   primes first, then others          forward  nc +0.001 (z +0.36) last z +0.00  echo5 z -2.41  echo6 z +0.32
+   primes first, then others          inverse  nc +0.004 (z +0.51) last z +0.00  echo5 z +0.33  echo6 z +1.99
+
+doublets across word joins, current order: 23 of 2918 joins (random order: 100.6 expected)
+
+== Part B (CALIBRATION: Emerson words (+0.4 fillers) in true English order): sum-driven reorders; z vs 200 random reorders in the same units (+ = more English-like; nc: English is negative, so -z is good)
+ unit sentence current order:                     nc -0.167 (z -9.61) last z +0.22  echo5 z +1.45  echo6 z +0.64
+   sort by S                          forward  nc +0.514 (z +30.90) last z +20.80  echo5 z +1.69  echo6 z +1.59
+   sort by S                          inverse  nc +0.008 (z +0.79) last z +1.18  echo5 z -0.35  echo6 z +0.03
+   sort by S descending               forward  nc +0.516 (z +30.99) last z -12.83  echo5 z +0.76  echo6 z +1.52
+   sort by S descending               inverse  nc -0.004 (z +0.09) last z +0.80  echo5 z +0.52  echo6 z -2.55
+   sort by S mod 29                   forward  nc +0.019 (z +1.44) last z -0.42  echo5 z +0.83  echo6 z -0.45
+   sort by S mod 29                   inverse  nc -0.004 (z +0.12) last z -0.90  echo5 z +1.26  echo6 z +1.25
+   sort by S mod n                    forward  nc +0.007 (z +0.77) last z -3.05  echo5 z -0.41  echo6 z -1.06
+   sort by S mod n                    inverse  nc +0.023 (z +1.68) last z -0.66  echo5 z +1.63  echo6 z -1.33
+   slot S mod n                       forward  nc +0.006 (z +0.69) last z -1.72  echo5 z +0.76  echo6 z -0.38
+   slot S mod n                       inverse  nc -0.025 (z -1.12) last z -0.39  echo5 z +1.01  echo6 z -0.58
+   slot (i + S) mod n                 forward  nc -0.033 (z -1.61) last z -0.66  echo5 z +0.39  echo6 z +1.32
+   slot (i + S) mod n                 inverse  nc -0.024 (z -1.07) last z -0.39  echo5 z -0.91  echo6 z -0.11
+   slot (i - S) mod n                 forward  nc +0.018 (z +1.42) last z -2.37  echo5 z +0.83  echo6 z +1.18
+   slot (i - S) mod n                 inverse  nc -0.003 (z +0.18) last z -1.99  echo5 z -0.54  echo6 z +1.52
+   Josephus, step = S of last taken   forward  nc -0.027 (z -1.25) last z -0.66  echo5 z -0.85  echo6 z +0.16
+   Josephus, step = S of last taken   inverse  nc +0.007 (z +0.77) last z -0.15  echo5 z +0.27  echo6 z -0.17
+   primes first, then others          forward  nc -0.097 (z -5.43) last z +0.09  echo5 z +0.45  echo6 z +1.32
+   primes first, then others          inverse  nc -0.108 (z -6.10) last z +1.01  echo5 z -0.04  echo6 z +0.84
+ unit page     current order:                     nc -0.167 (z -8.23) last z +0.00  echo5 z +1.97  echo6 z +0.57
+   sort by S                          forward  nc +0.610 (z +31.58) last z +0.00  echo5 z +1.59  echo6 z +2.64
+   sort by S                          inverse  nc -0.017 (z -0.53) last z +0.00  echo5 z +0.25  echo6 z -1.77
+   sort by S descending               forward  nc +0.616 (z +31.88) last z +0.00  echo5 z -0.07  echo6 z +1.44
+   sort by S descending               inverse  nc -0.032 (z -1.29) last z +0.00  echo5 z +1.14  echo6 z -0.30
+   sort by S mod 29                   forward  nc +0.033 (z +2.03) last z +0.00  echo5 z +0.82  echo6 z -0.30
+   sort by S mod 29                   inverse  nc +0.013 (z +0.99) last z +0.00  echo5 z +0.19  echo6 z +0.50
+   sort by S mod n                    forward  nc -0.014 (z -0.39) last z +0.00  echo5 z -0.70  echo6 z -0.03
+   sort by S mod n                    inverse  nc -0.014 (z -0.40) last z +0.00  echo5 z +1.21  echo6 z -0.83
+   slot S mod n                       forward  nc +0.005 (z +0.60) last z +0.00  echo5 z +0.63  echo6 z -0.43
+   slot S mod n                       inverse  nc -0.010 (z -0.15) last z +0.00  echo5 z -0.19  echo6 z -0.17
+   slot (i + S) mod n                 forward  nc -0.008 (z -0.05) last z +0.00  echo5 z +1.08  echo6 z -0.30
+   slot (i + S) mod n                 inverse  nc -0.032 (z -1.32) last z +0.00  echo5 z +0.44  echo6 z +2.51
+   slot (i - S) mod n                 forward  nc -0.032 (z -1.32) last z +0.00  echo5 z +0.12  echo6 z +0.64
+   slot (i - S) mod n                 inverse  nc -0.016 (z -0.47) last z +0.00  echo5 z -0.32  echo6 z +0.77
+   Josephus, step = S of last taken   forward  nc -0.019 (z -0.65) last z +0.00  echo5 z -0.83  echo6 z +0.70
+   Josephus, step = S of last taken   inverse  nc +0.025 (z +1.63) last z +0.00  echo5 z -1.79  echo6 z +0.10
+   primes first, then others          forward  nc -0.083 (z -3.91) last z +0.00  echo5 z +1.33  echo6 z +0.70
+   primes first, then others          inverse  nc -0.116 (z -5.61) last z +0.00  echo5 z +1.46  echo6 z +1.04
+ unit segment  current order:                     nc -0.167 (z -8.02) last z +0.00  echo5 z +1.50  echo6 z +0.33
+   sort by S                          forward  nc +0.708 (z +34.18) last z +0.00  echo5 z +2.24  echo6 z +1.46
+   sort by S                          inverse  nc -0.003 (z -0.13) last z +0.00  echo5 z +0.77  echo6 z -0.28
+   sort by S descending               forward  nc +0.705 (z +34.01) last z +0.00  echo5 z +0.40  echo6 z +2.22
+   sort by S descending               inverse  nc +0.001 (z +0.08) last z +0.00  echo5 z -0.28  echo6 z -1.26
+   sort by S mod 29                   forward  nc +0.025 (z +1.23) last z +0.00  echo5 z +0.58  echo6 z +0.48
+   sort by S mod 29                   inverse  nc -0.028 (z -1.31) last z +0.00  echo5 z +0.03  echo6 z -0.20
+   sort by S mod n                    forward  nc +0.261 (z +12.63) last z +0.00  echo5 z +0.64  echo6 z +1.99
+   sort by S mod n                    inverse  nc +0.030 (z +1.49) last z +0.00  echo5 z +0.21  echo6 z +1.08
+   slot S mod n                       forward  nc +0.086 (z +4.21) last z +0.00  echo5 z +1.14  echo6 z +0.55
+   slot S mod n                       inverse  nc -0.030 (z -1.42) last z +0.00  echo5 z +1.07  echo6 z +1.46
+   slot (i + S) mod n                 forward  nc +0.049 (z +2.42) last z +0.00  echo5 z -1.20  echo6 z -1.72
+   slot (i + S) mod n                 inverse  nc +0.026 (z +1.30) last z +0.00  echo5 z +0.03  echo6 z +0.55
+   slot (i - S) mod n                 forward  nc +0.020 (z +1.01) last z +0.00  echo5 z -0.90  echo6 z +0.78
+   slot (i - S) mod n                 inverse  nc -0.023 (z -1.05) last z +0.00  echo5 z -0.16  echo6 z -0.81
+   Josephus, step = S of last taken   forward  nc +0.025 (z +1.23) last z +0.00  echo5 z +1.69  echo6 z -0.81
+   Josephus, step = S of last taken   inverse  nc -0.017 (z -0.76) last z +0.00  echo5 z -0.59  echo6 z -1.72
+   primes first, then others          forward  nc -0.085 (z -4.07) last z +0.00  echo5 z +0.46  echo6 z +0.93
+   primes first, then others          inverse  nc -0.099 (z -4.74) last z +0.00  echo5 z +1.26  echo6 z -0.51
+
+== Solved plaintext sentences (GP sum; * = prime)
+  seg  0    332    2 w  a warnng 
+  seg  0    757*   5 w  belieue nothng from this booc 
+  seg  0   1009*   7 w  except what you cnow to be true 
+  seg  0    691*   3 w  test the cnowledge 
+  seg  0    353*   3 w  find your truth 
+  seg  0    769*   3 w  experience your death 
+  seg  0    911*   7 w  do not edit or change this booc 
+  seg  0   1051*   5 w  or the message contained within 
+  seg  0    859*   6 w  either the words or their numbers 
+  seg  0    677*   4 w  for all is sacred 
+  seg  1    317*   1 w  welcome 
+  seg  1   2113*  12 w  welcome pilgrim to the great journey toward the end of all thngs 
+  seg  1   2647*  19 w  it is not an easy trip but for those who find their way here it is a necessary one 
+  seg  1   4632   22 w  along the way you will find an end to all struggle and sufferng your innocence your illusi
+  seg  1   1791    8 w  ultimately you will discouer an end to self 
+  seg  1   2324   12 w  it is through this pilgrimage that we shape ourselues and our realities 
+  seg  1   1691    8 w  journey deep within and you will arriue outside 
+  seg  1   2024   13 w  lice the instar it is only through gong within that we may emerge 
+  seg  1    270    1 w  widsom 
+  seg  1   1009*   6 w  you are a beng unto yourself 
+  seg  1    991*   6 w  you are a law unto yourself 
+  seg  1    991*   4 w  each intelligence is holy 
+  seg  1    941*   6 w  for all that liues is holy 
+  seg  1   1271    6 w  an instructian command your own self 
+  seg  2    468    2 w  some wisdom 
+  seg  2    853*   4 w  the primes are sacred 
+  seg  2   1039*   5 w  the totient functian is sacred 
+  seg  2   1237*   5 w  all thngs should be encrypted 
+  seg  2    157*   2 w  cnow this 
+  seg  2   3274   13 w  shadows aethereal buffers uoid carnal obscura form mobius analog uoid mournful aethereal c
+  seg  3    243    2 w  a coan 
+  seg  3   1861*  10 w  a man decided to go and study with a master 
+  seg  3    955    8 w  he went to the door of the master 
+  seg  3   1922   11 w  who are you who wishes to study here asced the master 
+  seg  3   1460    7 w  the student told the master his name 
+  seg  3   2032   13 w  that is not who you are that is only what you are called 
+  seg  3   1853   12 w  who are you who wishes to study here he asce d again 
+  seg  3   1950   12 w  the man thought for a moment and replied i am a professor 
+  seg  3   1895   12 w  that is what you do not who you are replied the master 
+  seg  3   1173    8 w  who are you who wishes to study here 
+  seg  3   1000    6 w  confused the man thought some more 
+  seg  3   1656    8 w  finally he answered i am a human beng 
+  seg  3   1340    9 w  that is only your species not who you are 
+  seg  3   2193   13 w  wh o are you who wishes to study here asced the master again 
+  seg  3   3520   16 w  after a moment of thought the professor replied i am a consciausness inhabitng an arbitrar
+  seg  3   1555   10 w  that is merely what you are not who you are 
+  seg  3   1173    8 w  who are you who wishes to study here 
+  seg  3   1174    5 w  the man was gettng irritated 
+  seg  3   2784   18 w  i am he started but he could not thinc of anythng else to say so he trailed off 
+  seg  3   2803*  14 w  after a long pause the master replied then you are welcome to come study 
+  seg  3    520    2 w  an instructian 
+  seg  3   1229*   6 w  do four unreasonable thngs each day 
+  seg  4    643*   4 w  the loss of diuinity 
+  seg  4   2414   11 w  the circumference practices three behauiars which cause the loss of diuinity 
+  seg  4    414    1 w  consumptian 
+  seg  4   2566   14 w  we consume too much because we beleiue the followng two errors within the deceptian 
+  seg  4   1106   10 w  we do not haue enough or there is not enough 
+  seg  4   3339   21 w  we haue what we haue now by lucc and we will not be strong enough later to obtain what we 
+  seg  4    894    6 w  most thngs are not worth consumng 
+  seg  4    547*   1 w  preseruatian 
+  seg  4   1763    9 w  we preserue thngs because we belieue we are weac 
+  seg  4   1976   14 w  if we lose them we will not be strong enough to gain them again 
+  seg  4    719*   4 w  this is the deceptian 
+  seg  4    973    6 w  most thngs are not worth preserung 
+  seg  4    463*   1 w  adherence 
+  seg  4   3315   22 w  we follow dogma so that we can belong and be right or we follow reason so we can belong an
+  seg  4   1556   11 w  there is nothng to be right about to belong is death 
+  seg  4   4136   20 w  it is the behauiars of consumptian preseruatian and adheren ce that haue us lose our prima
+  seg  4    468    2 w  some wisdom 
+  seg  4    773*   3 w  amass great wealth 
+  seg  4   1399*   7 w  neuer become attached to what you own 
+  seg  4   1583*   8 w  be prepared to destroy all that you own 
+  seg  4    520    2 w  an instructian 
+  seg  4    601*   3 w  program your mind 
+  seg  4    643*   2 w  program reality 
+  seg  5    243    2 w  a coan 
+  seg  5   1637*   8 w  durng a lesson the master explained the i 
+  seg  5   1219   10 w  the i is the uoice of the circumference he said 
+  seg  5   3894   20 w  when asced by a student to explain what that meant the master said it is a uoice inside yo
+  seg  5   3389*  20 w  i dont haue a uoice in my head thought the student and he raised his hand to tell the mast
+  seg  5   3535   23 w  the master stop ped the student and said the uoice that just said you haue no uoice in you
+  seg  5   1414    5 w  and the students were enlightened 
+  seg  6    520    2 w  an instructian 
+  seg  6    727*   3 w  cwestian all thngs 
+  seg  6    971*   4 w  discouer truth inside yourself 
+  seg  6    383*   3 w  follow your truth 
+  seg  6    571*   4 w  impose nothng on others 
+  seg  6    157*   2 w  cnow this 
+  seg 16    311*   2 w  an end 
+  seg 16   1924   11 w  within the deep web there exists a page that hashes to 
+  seg 16   1685   12 w  it is the duty of euery pilgrim to seec out this page 
+  seg 17    449*   1 w  parable 
+  seg 17   1259*   7 w  lice the instar tunnelng to the surface 
+  seg 17   1031*   6 w  we must shed our own circumferences 
+  seg 17   1229*   6 w  find the diuinity within and emerge 
+
+== ENGLISH control: Emerson Essays, first 12,000 words (12000 words, 49712 runes); null = runes re-dealt within each segment, 300 x
+  prime share                                   0.1601  null    0.1869  z  -9.11
+  emirp share                                   0.0604  null    0.0486  z  +6.31
+  prime share, 2-rune                           0.0000  null    0.0179  z  -8.31
+  prime share, 3-rune                           0.2504  null    0.3915  z -14.59
+  prime share, 4-rune                           0.0290  null    0.0374  z  -1.75
+  prime share, 5-rune                           0.4015  null    0.3131  z  +6.63
+  prime share, 6-rune                           0.0394  null    0.0511  z  -1.70
+  prime share, 7-rune                           0.2947  null    0.2774  z  +1.05
+  prime share, 8+-rune                          0.1308  null    0.1457  z  -1.45
+  chi2 of sums mod 2                            7.5000  null  166.8084  z -10.53
+  chi2 of sums mod 3                          938.1755  null   20.1872  z +107.47
+  chi2 of sums mod 4                          161.8533  null  170.4793  z  -0.56
+  chi2 of sums mod 5                          275.5417  null    8.2526  z +56.43
+  chi2 of sums mod 6                         2693.7220  null  352.6404  z +72.75
+  chi2 of sums mod 7                          825.1457  null   12.0444  z +129.87
+  chi2 of sums mod 8                          769.6347  null  176.4664  z +36.90
+  chi2 of sums mod 9                         2414.0850  null   31.9081  z +245.54
+  chi2 of sums mod 10                         539.1150  null  209.5860  z +17.88
+  chi2 of sums mod 11                        1854.6320  null   49.1963  z +152.28
+  chi2 of sums mod 12                        3202.1760  null  366.5830  z +86.89
+  chi2 of sums mod 13                        2501.9723  null   21.8597  z +303.53
+  chi2 of sums mod 29                        3177.9765  null  136.9382  z +132.66
+  sentence sums prime                           0.1360  null    0.1222  z  +1.00
+  line sums prime                               0.1266  null    0.1311  z  -0.46
+  page sums prime                               0.0746  null    0.1055  z  -1.27
+  sentence-first word prime                     0.2428  null    0.2456  z  -0.22
+  sentence-last word prime                      0.2194  null    0.1863  z  +2.29
+  sentences: sums distinct mod n                0.0037  null    0.0039  z  -0.10
+  sentences: all sums distinct                  0.2179  null    0.5470  z -20.34
+  mean tau(position, sum) in sentences          0.0405  null    0.0459  z  -0.94
+  mean tau(position, length) in sentences       0.0522  null    0.0522  z  +0.00
+  runs of prime/non-prime words              3283.0000  null 3680.9000  z  -6.79

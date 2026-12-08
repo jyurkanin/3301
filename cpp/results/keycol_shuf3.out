@@ -1,0 +1,31 @@
+mode shuf 3: 38690 distinct column orders (width 2-24) from keywords; x 4 units x 2 directions = 309520 candidates
+
+PER periodicity max z (p 2-200): identity (cipher order) 1.891; top 8:
+     5.923  imprisoned/rune w10 segment forward  [p=34]
+     5.873  trafficketh/latin w11 whole inverse  [p=72]
+     5.692  subjectioun/rune w10 paragraph inverse  [p=76]
+     5.566  fighten/rune w7 page inverse  [p=173]
+     5.524  exogenous/latin w9 page forward  [p=94]
+     5.521  esteemed/latin w8 whole inverse  [p=74]
+     5.491  deutsche/rune w8 whole forward  [p=37]
+     5.440  maliciously/latin w11 page forward  [p=105]
+
+NUM best IoCx29 after a number stream: identity (cipher order) 1.001; top 8:
+     1.004  scholarships/rune w12 paragraph forward  [fibonacci sub]
+     1.004  ammiral/latin w7 paragraph inverse  [primes add]
+     1.004  catalogued/rune w10 segment forward  [primes sub]
+     1.004  jezaniah/rune w7 segment forward  [fibonacci sub]
+     1.004  abridgment/latin w10 page forward  [primes sub]
+     1.004  fulfilment/latin w10 page inverse  [fibonacci add]
+     1.004  leadership/rune w9 segment inverse  [naturals sub]
+     1.004  chattering/rune w8 page forward  [fibonacci sub]
+
+LEN English word-order score: identity (cipher order) -0.793; top 8:
+     5.097  parqueted/rune w9 page inverse  [final +0.56 initial -0.37 r1 -0.071]
+     5.032  marquises/rune w9 page inverse  [final +0.61 initial -0.52 r1 -0.048]
+     4.792  sacchetti/rune w9 page inverse  [final +0.67 initial -0.30 r1 -0.056]
+     4.592  enforcest/rune w9 page inverse  [final +0.74 initial -0.32 r1 -0.040]
+     4.455  machinist/rune w9 page inverse  [final +0.35 initial -0.42 r1 -0.066]
+     4.436  imprinted/latin w9 page inverse  [final +0.65 initial -0.37 r1 -0.040]
+     4.382  entreateth/latin w10 segment inverse  [final +0.83 initial -0.30 r1 -0.026]
+     4.332  swaddling/latin w9 page inverse  [final +0.56 initial -0.49 r1 -0.033]

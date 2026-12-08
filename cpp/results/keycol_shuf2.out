@@ -1,0 +1,31 @@
+mode shuf 2: 38690 distinct column orders (width 2-24) from keywords; x 4 units x 2 directions = 309520 candidates
+
+PER periodicity max z (p 2-200): identity (cipher order) 1.932; top 8:
+     5.774  cornemuse/rune w9 segment inverse  [p=12]
+     5.693  revengeful/latin w10 whole forward  [p=96]
+     5.649  preparedst/latin w10 page inverse  [p=47]
+     5.616  befalling/latin w9 segment forward  [p=161]
+     5.542  eleloheisrael/rune w12 page inverse  [p=44]
+     5.506  containing/latin w10 whole forward  [p=192]
+     5.467  reflection/rune w9 segment forward  [p=21]
+     5.464  placebo/rune w7 paragraph inverse  [p=65]
+
+NUM best IoCx29 after a number stream: identity (cipher order) 1.001; top 8:
+     1.004  unrestricted/rune w12 segment forward  [naturals add]
+     1.004  dissolved/latin w9 page inverse  [fibonacci sub]
+     1.004  congregations/rune w11 page forward  [naturals sub]
+     1.004  vigilance/latin w9 page forward  [fibonacci sub]
+     1.004  collusion/latin w9 segment forward  [fibonacci sub]
+     1.004  slandering/rune w8 paragraph forward  [fibonacci sub]
+     1.004  bravadoes/latin w9 page inverse  [fibonacci sub]
+     1.004  fanciful/rune w8 page inverse  [naturals add]
+
+LEN English word-order score: identity (cipher order) 1.359; top 8:
+     4.710  groundless/latin w10 page inverse  [final +0.39 initial -0.24 r1 -0.087]
+     4.470  resurrections/rune w12 whole forward  [final +0.65 initial -0.45 r1 -0.032]
+     4.460  bartram/latin w7 paragraph inverse  [final +0.40 initial -0.55 r1 -0.047]
+     4.385  ungodliest/latin w10 page inverse  [final +0.63 initial -0.32 r1 -0.044]
+     4.281  preparedst/latin w10 page inverse  [final +0.61 initial -0.25 r1 -0.050]
+     4.029  crimson/rune w7 paragraph inverse  [final +0.41 initial -0.39 r1 -0.048]
+     3.996  hammothdor/latin w10 page inverse  [final +0.45 initial -0.40 r1 -0.043]
+     3.962  florentines/rune w11 segment inverse  [final +0.18 initial -0.76 r1 -0.034]

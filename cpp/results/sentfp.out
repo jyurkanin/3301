@@ -1,0 +1,30 @@
+unsolved: 167 sentences; window 20, exact (and +-1) matches; null = sequences shuffled within segments (8x)
+plant (Walden run): 20/20 exact at offset 3000
+  walden.txt         .!?   sentences   4186 | best  5 exact ( 8 within 1) | shuffled null mean 5.1 max 6
+  meditations.txt    .!?   sentences   3492 | best  5 exact ( 7 within 1) | shuffled null mean 5.0 max 5
+  pg1004.body        .!?   sentences   4085 | best  6 exact ( 8 within 1) | shuffled null mean 5.5 max 8
+  pg10.body          .!?   sentences  29809 | best  6 exact ( 7 within 1) | shuffled null mean 6.1 max 7
+  pg131.body         .!?   sentences   3194 | best  5 exact (10 within 1) | shuffled null mean 4.6 max 5
+  pg1322.body        .!?   sentences   3860 | best  6 exact ( 8 within 1) | shuffled null mean 6.0 max 7
+  pg1934.body        .!?   sentences    295 | best  6 exact ( 6 within 1) | shuffled null mean 4.4 max 5
+  pg1998.body        .!?   sentences   7468 | best  6 exact ( 9 within 1) | shuffled null mean 5.8 max 6
+  pg216.body         .!?   sentences    517 | best  4 exact ( 5 within 1) | shuffled null mean 4.8 max 6
+  pg2383.body        .!?   sentences   9642 | best  6 exact ( 6 within 1) | shuffled null mean 5.2 max 6
+  pg26.body          .!?   sentences   1891 | best  4 exact ( 7 within 1) | shuffled null mean 4.1 max 5
+  pg2944.body        .!?   sentences   3614 | best  5 exact ( 8 within 1) | shuffled null mean 5.8 max 7
+  pg45315.body       .!?   sentences    260 | best  4 exact ( 5 within 1) | shuffled null mean 3.9 max 4
+  pg58585.body       .!?   sentences    659 | best  5 exact ( 6 within 1) | shuffled null mean 4.6 max 5
+  walden.txt         .!?;: sentences   5306 | best  6 exact (10 within 1) | shuffled null mean 5.4 max 6
+  meditations.txt    .!?;: sentences   4861 | best  5 exact ( 8 within 1) | shuffled null mean 5.5 max 6
+  pg1004.body        .!?;: sentences   6485 | best  5 exact ( 8 within 1) | shuffled null mean 5.6 max 6
+  pg10.body          .!?;: sentences  54303 | best  7 exact ( 8 within 1) | shuffled null mean 6.9 max 7
+  pg131.body         .!?;: sentences   4542 | best  5 exact (10 within 1) | shuffled null mean 5.4 max 6
+  pg1322.body        .!?;: sentences   4317 | best  6 exact ( 8 within 1) | shuffled null mean 5.9 max 7
+  pg1934.body        .!?;: sentences    431 | best  6 exact ( 9 within 1) | shuffled null mean 4.8 max 6
+  pg1998.body        .!?;: sentences  10142 | best  6 exact ( 7 within 1) | shuffled null mean 6.2 max 7
+  pg216.body         .!?;: sentences    788 | best  6 exact ( 7 within 1) | shuffled null mean 5.0 max 5
+  pg2383.body        .!?;: sentences  16685 | best  6 exact ( 8 within 1) | shuffled null mean 6.0 max 7
+  pg26.body          .!?;: sentences   4991 | best  5 exact ( 8 within 1) | shuffled null mean 5.5 max 6
+  pg2944.body        .!?;: sentences   4439 | best  6 exact ( 6 within 1) | shuffled null mean 5.6 max 6
+  pg45315.body       .!?;: sentences    348 | best  5 exact ( 5 within 1) | shuffled null mean 4.8 max 6
+  pg58585.body       .!?;: sentences    776 | best  5 exact ( 5 within 1) | shuffled null mean 5.0 max 6

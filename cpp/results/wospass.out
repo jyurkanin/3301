@@ -1,0 +1,19 @@
+303437 passphrases x 8 keystreams x 2 byte maps x 6 conventions x offsets 0-3 x 8 segments
+candidates passing the early checks per window (window 0 = plant): 190 809 257 2242 19250 9296 2 561 7438
+plant: FOUND
+top 15 real (window > 0):
+     -4.7      seg 14  SHA512 chain       map 0 conv 3 off 0  "shiploads"  ded.path_.and_ra.parngl_y.aerae_.d_o.o_ut._a._i.mead.d_.th_at
+     -5.2      seg 14  RC4 md5            map 1 conv 5 off 0  "APART"  o_f.innet._tur_n.b_ewars.t_eh._or.l_et.at.t_.at_.if.ch_ia
+     -5.5      seg 14  SHA512 chain       map 0 conv 2 off 2  "20010516"  _to.lai_n._theor_y.gastery.r_eu._or._fei.d_.a_.o_r._i.uo_w
+     -5.5      seg 14  SHA512 chain       map 0 conv 2 off 1  "20010516"  _to.lai_n._theor_y.gastery.r_eu._or._fei.d_.a_.o_r._i.uo_w
+     -8.1      seg 14  ChaCha20 sha256    map 0 conv 1 off 2  "113010"  th_e.goetian.h_oles.b_od_im._sty.dean._mael.as._e.uo_.m_.shed
+     -8.5      seg 14  AES256-CTR sha256  map 0 conv 4 off 1  "Concourse"  _ll.u_sed.bodige.s_paday.i_mm.mr_.b_as.the._m.Fun.in.yod_
+     -8.5      seg 14  AES256-CTR sha256  map 0 conv 4 off 0  "Concourse"  _ll.u_sed.bodige.s_paday.i_mm.mr_.b_as.the._m.Fun.in.yod_
+     -8.5      seg 14  RC4 raw            map 0 conv 4 off 1  "151031"  at_.either.do_se_.tynchap.uo_y.us_.wi_n._a.w_.w_e._a.ma_p
+     -9.0      seg 14  RC4 raw            map 1 conv 0 off 0  "CONTINUATION"  _pp.lo_rd._orice._aretian.ri_s.n_ae.m_os._i._i.ech.p_.fo_r
+     -9.0      seg 14  RC4 raw            map 1 conv 0 off 1  "CONTINUATION"  _pp.lo_rd._orice._aretian.ri_s.n_ae.m_os._i._i.ech.p_.fo_r
+     -9.5      seg 14  SHA512 chain       map 1 conv 0 off 0  "20101031"  add.your_.ab_bie._apo_se.lo_ng._doe.sh_e.on._h.ors.o_._meat
+    -10.3      seg 14  RC4 raw            map 1 conv 4 off 0  "4131978"  th_e.li_sh.thumole._wh_ole.hag_.ea_m._dead._a.u_.der.s_.phed
+    -10.4      seg 14  SHA512 chain       map 0 conv 5 off 1  "Dedicated"  dead.si_cc._weite.weepeth_.mica.rs_.ei_n.up._i.Fang._a._ham
+    -11.6      seg 14  SHA512 chain       map 0 conv 0 off 3  "Seculere"  _the.uit_e._fact_.clase_s.gen_.m_c._gay._a.o_.as_.i_.am_b
+    -11.6      seg 14  RC4 sha256         map 1 conv 0 off 3  "Harrying"  m_y.dir_e.cho_rd.stil_e_.ent_._mia._hay._a.b_._as.p_.th_ey

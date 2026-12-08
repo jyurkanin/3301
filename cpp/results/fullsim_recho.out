@@ -1,0 +1,18 @@
+== repair makes echoes: mode 1 (1 stream, 2 word-internal), no echo fillers
+  doublet rate                  0.0066    0.0067  0.0007   -0.1
+  in-word dbl/word L>=6         0.0409    0.0456  0.0070   -0.7
+  lag-5 eq in words           102.0000   99.1500 11.9778   +0.2
+  lag-6 law in words           77.0000   64.0300  9.0183   +1.4
+  lag-5 eq at last rune        36.0000   35.9700  5.6647   +0.0
+  lag-6 law at last rune       31.0000   24.7900  5.3522   +1.2
+  lag-5 eq across 1 break     240.0000  340.1900 17.8917   -5.6  <<
+  doublets on echo runes        2.0000    0.9000  0.9110   +1.2
+== repair makes echoes: mode 2 (1 stream, 2 word-internal), no echo fillers
+  doublet rate                  0.0066    0.0075  0.0007   -1.1
+  in-word dbl/word L>=6         0.0409    0.0480  0.0081   -0.9
+  lag-5 eq in words           102.0000   99.9900 11.7554   +0.2
+  lag-6 law in words           77.0000   62.6900  7.6690   +1.9
+  lag-5 eq at last rune        36.0000   36.2600  5.7803   -0.0
+  lag-6 law at last rune       31.0000   24.6900  4.9024   +1.3
+  lag-5 eq across 1 break     240.0000  252.7700 16.2763   -0.8
+  doublets on echo runes        2.0000    0.7900  1.0227   +1.2

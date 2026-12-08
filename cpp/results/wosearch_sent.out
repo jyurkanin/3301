@@ -1,0 +1,300 @@
+model: 101113 dictionary words; NW 12, abort after 2 words below -3.0
+windows: 8 segment starts, 56 segment+page starts
+sentence-start windows: 167, offsets 0..400
+  primes [sent]                      shift +0  best     +5.3      passed  70/1002  seg  8 page 22 conv 2 off 202  and.s_.n_o
+  primes [sent]                      shift +1  best     +4.6      passed  69/1002  seg 11 page 37 conv 5 off 160  gr_eat._oF.cho.fog
+  primes [sent]                      shift -1  best     +6.0      passed  67/1002  seg  8 page 22 conv 2 off 277  and._th._of
+  naturals [sent]                    shift +0  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 262  or_._a.u_p
+  naturals [sent]                    shift +1  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 261  or_._a.u_p
+  naturals [sent]                    shift -1  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 263  or_._a.u_p
+  naturals0 [sent]                   shift +0  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 263  or_._a.u_p
+  naturals0 [sent]                   shift +1  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 1  or_._a.u_p
+  naturals0 [sent]                   shift -1  best     -0.8      passed  10/1002  seg  8 page 22 conv 0 off 3  or_._a.u_p
+  phi(n) [sent]                      shift +0  best     +6.3      passed  59/1002  seg  8 page 22 conv 0 off 18  t_o.the.plea
+  phi(n) [sent]                      shift +1  best     +7.2      passed  56/1002  seg  8 page 22 conv 5 off 240  a_s.a_.for
+  phi(n) [sent]                      shift -1  best     +6.3      passed  57/1002  seg  8 page 22 conv 5 off 18  t_o.the.plea
+  sigma(n) [sent]                    shift +0  best     +7.0      passed  58/1002  seg  8 page 22 conv 4 off 172  acc.in._it
+  sigma(n) [sent]                    shift +1  best     +7.0      passed  59/1002  seg  8 page 22 conv 1 off 172  acc.in._it
+  sigma(n) [sent]                    shift -1  best     +4.0      passed  51/1002  seg  8 page 22 conv 4 off 370  lex.a_.had
+  tau(n) [sent]                      shift +0  best     +4.9      passed  46/1002  seg 11 page 37 conv 2 off 246  third_.m_e.t_o.he_
+  tau(n) [sent]                      shift +1  best     +8.0      passed  38/1002  seg  8 page 22 conv 5 off 51  you.he.foes
+  tau(n) [sent]                      shift -1  best     +8.2      passed  47/1002  seg 11 page 37 conv 2 off 266  uo_te.acc._of.o_f
+  mu(n) [sent]                       shift +0  best     -0.1      passed  19/1002  seg  8 page 22 conv 5 off 320  own.p_.rye
+  mu(n) [sent]                       shift +1  best     +0.8      passed  21/1002  seg  8 page 22 conv 4 off 261  y_e.to.do_
+  mu(n) [sent]                       shift -1  best     -0.6      passed  23/1002  seg  8 page 22 conv 2 off 164  own.p_._ye
+  Omega(n) [sent]                    shift +0  best    +11.2 HIT  passed  51/1002  seg 11 page 37 conv 2 off 360  from_._oF.bath.th_e
+  Omega(n) [sent]                    shift +1  best     +8.2      passed  50/1002  seg 11 page 37 conv 4 off 182  cooed.to_._in.th_e
+  Omega(n) [sent]                    shift -1  best     +4.9      passed  40/1002  seg  8 page 22 conv 1 off 184  ade.to.a_s
+  omega(n) [sent]                    shift +0  best     +2.6      passed  17/1002  seg  8 page 22 conv 5 off 279  uon.j_.that
+  omega(n) [sent]                    shift +1  best     +9.8      passed  27/1002  seg  8 page 22 conv 2 off 303  his.to.no_
+  omega(n) [sent]                    shift -1  best     +0.8      passed  20/1002  seg  8 page 22 conv 4 off 276  a_m.to.do_
+  sopfr(n) [sent]                    shift +0  best     +3.3      passed  61/1002  seg  8 page 22 conv 2 off 41  b_y._a.air
+  sopfr(n) [sent]                    shift +1  best     +6.0      passed  60/1002  seg 11 page 37 conv 5 off 58  aband.o_F._ui.ess
+  sopfr(n) [sent]                    shift -1  best     +5.5      passed  54/1002  seg 11 page 37 conv 0 off 34  t__he.th_e._is.Far
+  lpf(n) [sent]                      shift +0  best     +5.4      passed  55/1002  seg 11 page 37 conv 1 off 125  h_is_._iF.them.hath
+  lpf(n) [sent]                      shift +1  best     +6.0      passed  61/1002  seg  8 page 22 conv 3 off 319  b_y.i_.his
+  lpf(n) [sent]                      shift -1  best     +8.3      passed  60/1002  seg  8 page 22 conv 0 off 296  are.is.us_
+  spf(n) [sent]                      shift +0  best     +4.5      passed  34/1002  seg  8 page 22 conv 4 off 12  hang.be._of
+  spf(n) [sent]                      shift +1  best    +11.6 HIT  passed  40/1002  seg 11 page 37 conv 4 off 188  g_ood.our.lor._be
+  spf(n) [sent]                      shift -1  best     +7.7      passed  43/1002  seg 11 page 37 conv 2 off 152  for__._oF._of.this
+  liouville(n) [sent]                shift +0  best     +3.5      passed   9/1002  seg 11 page 37 conv 0 off 397  youth._oF.pl_.uis
+  liouville(n) [sent]                shift +1  best     -1.4      passed   6/1002  seg  8 page 22 conv 4 off 393  y_e.so.do_
+  liouville(n) [sent]                shift -1  best     +3.5      passed   7/1002  seg 11 page 37 conv 5 off 397  youth._oF.pl_.uis
+  squares [sent]                     shift +0  best     -2.0      passed   9/1002  seg  8 page 22 conv 4 off 399  the_.a_.auj
+  squares [sent]                     shift +1  best     +0.3      passed   8/1002  seg  8 page 22 conv 2 off 395  _the._w.o_f
+  squares [sent]                     shift -1  best     -2.4      passed  12/1002  seg  8 page 22 conv 4 off 2  o_r.i_._go
+  cubes [sent]                       shift +0  best     -0.2      passed   6/1002  seg  8 page 22 conv 0 off 387  h_e._i.a_t
+  cubes [sent]                       shift +1  best     +6.9      passed   7/1002  seg  8 page 22 conv 4 off 142  b_e.to.of_
+  cubes [sent]                       shift -1  best     -0.2      passed   7/1002  seg  8 page 22 conv 5 off 387  h_e._i.a_t
+  triangular [sent]                  shift +0  best     +2.5      passed   9/1002  seg  8 page 22 conv 1 off 395  i_t.g_.his
+  triangular [sent]                  shift +1  best     +3.8      passed   8/1002  seg 11 page 37 conv 3 off 394  onl_y.as_.no_.ye_
+  triangular [sent]                  shift -1  best     +2.5      passed   8/1002  seg  8 page 22 conv 4 off 395  i_t.g_.his
+  phi(p)=p-1 x p [sent]              shift +0  best     +2.9      passed  63/1002  seg  8 page 22 conv 2 off 152  ten._s.near
+  phi(p)=p-1 x p [sent]              shift +1  best     +4.6      passed  59/1002  seg  8 page 22 conv 5 off 123  are.up._am
+  phi(p)=p-1 x p [sent]              shift -1  best     +5.5      passed  48/1002  seg 11 page 37 conv 1 off 131  th_e_._oF.new.i_s
+  p^2 [sent]                         shift +0  best     +4.1      passed  54/1002  seg  8 page 22 conv 1 off 276  easy._a._to
+  p^2 [sent]                         shift +1  best     +4.8      passed  57/1002  seg  8 page 22 conv 4 off 87  to_._a.th_e
+  p^2 [sent]                         shift -1  best     +4.1      passed  64/1002  seg  8 page 22 conv 4 off 276  easy._a._to
+  n*p_n [sent]                       shift +0  best     +5.4      passed  53/1002  seg  8 page 22 conv 1 off 36  on_.the.a_s
+  n*p_n [sent]                       shift +1  best     +4.6      passed  56/1002  seg  8 page 22 conv 1 off 144  a_t.i_.had
+  n*p_n [sent]                       shift -1  best     +6.0      passed  60/1002  seg  8 page 22 conv 1 off 269  b_y._i.was
+  p_n*p_n+1 [sent]                   shift +0  best     +6.4      passed  63/1002  seg 11 page 37 conv 5 off 152  him__.him.i_n.res
+  p_n*p_n+1 [sent]                   shift +1  best     +6.4      passed  59/1002  seg 11 page 37 conv 0 off 152  him__.him.i_n.res
+  p_n*p_n+1 [sent]                   shift -1  best     +9.0      passed  67/1002  seg  8 page 22 conv 0 off 64  do_.the.had
+  p_n+p_n+1 [sent]                   shift +0  best     +6.4      passed  56/1002  seg  8 page 22 conv 1 off 62  own.a_.i_n
+  p_n+p_n+1 [sent]                   shift +1  best     +5.8      passed  65/1002  seg  8 page 22 conv 1 off 88  law.a_.scy
+  p_n+p_n+1 [sent]                   shift -1  best     +7.4      passed  59/1002  seg 11 page 37 conv 1 off 269  drest.o_F.a_s.we_
+  prime gaps [sent]                  shift +0  best     +6.7      passed  45/1002  seg  8 page 22 conv 2 off 144  sngs.to.long
+  prime gaps [sent]                  shift +1  best     +7.7      passed  49/1002  seg 11 page 37 conv 4 off 330  muc_h.son.as_.cre
+  prime gaps [sent]                  shift -1  best     +3.7      passed  53/1002  seg  8 page 22 conv 5 off 274  _on.the.d_o
+  prime digit sum [sent]             shift +0  best     +7.0      passed  48/1002  seg 11 page 37 conv 1 off 63  gr_ay.a_s._at.For
+  prime digit sum [sent]             shift +1  best     +4.6      passed  54/1002  seg 11 page 37 conv 4 off 12  hin_g.leon._me.For
+  prime digit sum [sent]             shift -1  best     +7.0      passed  59/1002  seg 11 page 37 conv 4 off 63  gr_ay.a_s._at.For
+  prime reversed [sent]              shift +0  best     +4.1      passed  57/1002  seg  8 page 22 conv 1 off 198  i_t.up.ent
+  prime reversed [sent]              shift +1  best     +4.3      passed  49/1002  seg  8 page 22 conv 3 off 276  in_._a.of_
+  prime reversed [sent]              shift -1  best     +4.1      passed  53/1002  seg  8 page 22 conv 4 off 198  i_t.up.ent
+  prime index of p (p_p_n) [sent]    shift +0  best     +5.7      passed  59/1002  seg  8 page 22 conv 3 off 76  head.a_._of
+  prime index of p (p_p_n) [sent]    shift +1  best     +4.3      passed  61/1002  seg  8 page 22 conv 5 off 301  ye_.to.near
+  prime index of p (p_p_n) [sent]    shift -1  best     +3.5      passed  67/1002  seg 11 page 37 conv 5 off 77  chief.o_F.ms_.Fur
+  phi(p_n+1) [sent]                  shift +0  best     +7.4      passed  54/1002  seg  8 page 22 conv 1 off 15  _he._a.for
+  phi(p_n+1) [sent]                  shift +1  best     +4.5      passed  62/1002  seg 11 page 37 conv 1 off 318  _wont.o_F.jun.acc
+  phi(p_n+1) [sent]                  shift -1  best     +8.4      passed  65/1002  seg  8 page 22 conv 3 off 148  was.a_.to_
+  phi(2n+1) [sent]                   shift +0  best     +4.3      passed  59/1002  seg 11 page 37 conv 0 off 392  afFix.we_.us_._of
+  phi(2n+1) [sent]                   shift +1  best     +5.0      passed  57/1002  seg  8 page 22 conv 4 off 98  lip.the._he
+  phi(2n+1) [sent]                   shift -1  best     +4.3      passed  55/1002  seg 11 page 37 conv 5 off 392  afFix.we_.us_._of
+  pi(n) [sent]                       shift +0  best     +7.3      passed  18/1002  seg  8 page 22 conv 2 off 250  uow._a.that
+  pi(n) [sent]                       shift +1  best     +7.3      passed  20/1002  seg  8 page 22 conv 2 off 243  uow._a.that
+  pi(n) [sent]                       shift -1  best     +7.3      passed  14/1002  seg  8 page 22 conv 2 off 256  uow._a.that
+  phi(phi(n)) [sent]                 shift +0  best     +5.8      passed  53/1002  seg 11 page 37 conv 2 off 144  b_air.the_.was.o_r
+  phi(phi(n)) [sent]                 shift +1  best     +4.0      passed  57/1002  seg  8 page 22 conv 3 off 283  _up.it.th_e
+  phi(phi(n)) [sent]                 shift -1  best     +3.6      passed  44/1002  seg  8 page 22 conv 4 off 141  ear._a.bad
+  phi(n)*n [sent]                    shift +0  best     +8.9      passed  64/1002  seg 11 page 37 conv 3 off 36  only_.o_F.n_o._of
+  phi(n)*n [sent]                    shift +1  best     +6.6      passed  65/1002  seg  8 page 22 conv 2 off 290  age.of.u_s
+  phi(n)*n [sent]                    shift -1  best     +5.0      passed  58/1002  seg  8 page 22 conv 2 off 162  les.a_.of_
+  sigma(n)-n [sent]                  shift +0  best     +5.3      passed  64/1002  seg  8 page 22 conv 1 off 230  th_e._a.o_f
+  sigma(n)-n [sent]                  shift +1  best     +5.0      passed  66/1002  seg  8 page 22 conv 5 off 141  two.do._at
+  sigma(n)-n [sent]                  shift -1  best     +5.3      passed  57/1002  seg  8 page 22 conv 4 off 230  th_e._a.o_f
+  n-phi(n) [sent]                    shift +0  best     +5.2      passed  63/1002  seg  8 page 22 conv 4 off 167  i_.looc._as.a_._thy
+  n-phi(n) [sent]                    shift +1  best     +5.3      passed  72/1002  seg  8 page 22 conv 5 off 112  th_e._a.bad
+  n-phi(n) [sent]                    shift -1  best     +3.6      passed  61/1002  seg  8 page 22 conv 5 off 233  b_e._a._the
+  collatz steps [sent]               shift +0  best     +6.0      passed  49/1002  seg  8 page 22 conv 0 off 199  he_.be._the
+  collatz steps [sent]               shift +1  best     +8.2      passed  44/1002  seg  8 page 22 conv 4 off 359  sin.on.th_e
+  collatz steps [sent]               shift -1  best     +6.0      passed  45/1002  seg  8 page 22 conv 5 off 199  he_.be._the
+  fibonacci [sent]                   shift +0  best     -0.2      passed   7/1002  seg  8 page 22 conv 4 off 391  a_m.to.y_e
+  fibonacci [sent]                   shift +1  best     -0.2      passed  10/1002  seg  8 page 22 conv 1 off 391  a_m.to.y_e
+  fibonacci [sent]                   shift -1  best     -3.4      passed   8/1002  seg  8 page 22 conv 2 off 384  bias.if.r_e
+  lucas [sent]                       shift +0  best     +1.1      passed   8/1002  seg  8 page 22 conv 0 off 386  ter._o.of_
+  lucas [sent]                       shift +1  best     +2.6      passed   6/1002  seg  8 page 22 conv 3 off 391  des.i_.b_y
+  lucas [sent]                       shift -1  best     +1.6      passed   7/1002  seg  8 page 22 conv 0 off 387  but._y.h_e
+  tribonacci [sent]                  shift +0  best     +6.2      passed  30/1002  seg  8 page 22 conv 5 off 157  he_._i.but
+  tribonacci [sent]                  shift +1  best     +6.2      passed  34/1002  seg  8 page 22 conv 0 off 157  he_._i.but
+  tribonacci [sent]                  shift -1  best     +2.9      passed  28/1002  seg  8 page 22 conv 1 off 382  he_.a_.to_
+  pell [sent]                        shift +0  best     +2.0      passed   9/1002  seg  8 page 22 conv 4 off 389  a_t.i_.des
+  pell [sent]                        shift +1  best     +2.0      passed  10/1002  seg  8 page 22 conv 1 off 389  a_t.i_.des
+  pell [sent]                        shift -1  best     +2.0      passed  10/1002  seg  8 page 22 conv 3 off 399  a_t.i_.des
+  prime cumsum [sent]                shift +0  best     +5.1      passed  68/1002  seg  8 page 22 conv 5 off 159  t_o.if.t_o
+  prime cumsum [sent]                shift +1  best     +7.4      passed  67/1002  seg  8 page 22 conv 3 off 231  a_.rhet._is._a.th_e
+  prime cumsum [sent]                shift -1  best     +5.3      passed  66/1002  seg  8 page 22 conv 3 off 359  god._a.deaf
+  phi cumsum [sent]                  shift +0  best     +8.1      passed  68/1002  seg  8 page 22 conv 3 off 158  at_._a.and
+  phi cumsum [sent]                  shift +1  best     +5.2      passed  55/1002  seg 11 page 37 conv 1 off 217  ready_._at.phy.mas
+  phi cumsum [sent]                  shift -1  best     +8.3      passed  77/1002  seg  8 page 22 conv 3 off 191  by_.it.man
+  mertens [sent]                     shift +0  best     +7.3      passed  40/1002  seg  8 page 22 conv 2 off 76  or_._a.that
+  mertens [sent]                     shift +1  best     +7.3      passed  37/1002  seg  8 page 22 conv 0 off 337  or_._a.that
+  mertens [sent]                     shift -1  best     +7.9      passed  43/1002  seg 11 page 37 conv 3 off 202  wor_d.s_o._no.thngs
+  partitions [sent]                  shift +0  best     +5.8      passed  65/1002  seg  8 page 22 conv 1 off 31  the.led_._am.as.i_t
+  partitions [sent]                  shift +1  best    +10.2 HIT  passed  68/1002  seg 11 page 37 conv 5 off 196  th_at._oF.or_._of
+  partitions [sent]                  shift -1  best     +5.9      passed  60/1002  seg  8 page 22 conv 2 off 210  _the._i.thus
+  2^n [sent]                         shift +0  best     +0.2      passed  13/1002  seg  8 page 22 conv 5 off 396  bor._s.i_n
+  2^n [sent]                         shift +1  best     +0.2      passed  10/1002  seg  8 page 22 conv 0 off 396  bor._s.i_n
+  2^n [sent]                         shift -1  best     +0.2      passed  13/1002  seg  8 page 22 conv 2 off 18  bor._s.i_n
+  3301^n [sent]                      shift +0  best     +0.5      passed   4/1002  seg  8 page 22 conv 1 off 390  use._a.e_t
+  3301^n [sent]                      shift +1  best     -2.1      passed   4/1002  seg  8 page 22 conv 5 off 386  h_e._m.i_t
+  3301^n [sent]                      shift -1  best     +0.5      passed   3/1002  seg  8 page 22 conv 4 off 390  use._a.e_t
+  GP cycle [sent]                    shift +0  best     +5.3      passed  11/1002  seg  8 page 22 conv 1 off 395  own.i_.aid
+  GP cycle [sent]                    shift +1  best     -0.4      passed  11/1002  seg  8 page 22 conv 1 off 389  www.i_.arm
+  GP cycle [sent]                    shift -1  best     +5.3      passed   9/1002  seg  8 page 22 conv 4 off 395  own.i_.aid
+  emirps [sent]                      shift +0  best     +8.4      passed  55/1002  seg 11 page 37 conv 0 off 211  per_u.o_F.of_.For
+  emirps [sent]                      shift +1  best     +7.1      passed  50/1002  seg  8 page 22 conv 2 off 35  _the.the.a_t
+  emirps [sent]                      shift -1  best     +8.4      passed  57/1002  seg 11 page 37 conv 5 off 211  per_u.o_F.of_.For
+  twin primes (lower) [sent]         shift +0  best     +6.5      passed  53/1002  seg  8 page 22 conv 2 off 255  to_.a_.beng
+  twin primes (lower) [sent]         shift +1  best     +6.4      passed  67/1002  seg 11 page 37 conv 4 off 292  _sing._oF.i_n.b_e
+  twin primes (lower) [sent]         shift -1  best     +5.4      passed  61/1002  seg  8 page 22 conv 3 off 3  w_e.of.it_
+  sophie germain [sent]              shift +0  best     +4.6      passed  56/1002  seg  8 page 22 conv 0 off 34  has._a.m_e
+  sophie germain [sent]              shift +1  best     +4.1      passed  52/1002  seg  8 page 22 conv 3 off 17  of_.i_._of
+  sophie germain [sent]              shift -1  best     +4.6      passed  58/1002  seg  8 page 22 conv 5 off 34  has._a.m_e
+  safe primes [sent]                 shift +0  best     +3.4      passed  57/1002  seg  8 page 22 conv 3 off 231  to_.a_.der
+  safe primes [sent]                 shift +1  best     +2.1      passed  58/1002  seg  8 page 22 conv 3 off 27  seth._a.o_f
+  safe primes [sent]                 shift -1  best     +6.9      passed  56/1002  seg 11 page 37 conv 0 off 179  crowng.hir.is_._the
+  primes 3 mod 4 [sent]              shift +0  best     +5.1      passed  60/1002  seg 11 page 37 conv 1 off 34  pae_an._oF.for.web
+  primes 3 mod 4 [sent]              shift +1  best     +7.5      passed  60/1002  seg  8 page 22 conv 4 off 212  i_._are.he_._c.that
+  primes 3 mod 4 [sent]              shift -1  best     +5.1      passed  64/1002  seg 11 page 37 conv 4 off 34  pae_an._oF.for.web
+  primes 1 mod 4 [sent]              shift +0  best     +8.4      passed  61/1002  seg 11 page 37 conv 5 off 232  b_ody._oF._in._be
+  primes 1 mod 4 [sent]              shift +1  best     +8.4      passed  68/1002  seg 11 page 37 conv 0 off 232  b_ody._oF._in._be
+  primes 1 mod 4 [sent]              shift -1  best     +4.6      passed  64/1002  seg 11 page 37 conv 2 off 329  eculc._iF.ther.b_y
+  palindromic primes [sent]          shift +0  best     +5.8      passed  65/1002  seg  8 page 22 conv 2 off 332  u_s.of.o_f
+  palindromic primes [sent]          shift +1  best     +8.4      passed  65/1002  seg  8 page 22 conv 3 off 326  th_e.the.i_s
+  palindromic primes [sent]          shift -1  best     +6.0      passed  75/1002  seg  8 page 22 conv 2 off 40  are._a.s_o
+  composites [sent]                  shift +0  best     +1.8      passed  41/1002  seg  8 page 22 conv 3 off 366  of_.mr.a_n
+  composites [sent]                  shift +1  best     +1.8      passed  44/1002  seg  8 page 22 conv 3 off 54  of_.mr.a_n
+  composites [sent]                  shift -1  best     +1.8      passed  36/1002  seg  8 page 22 conv 3 off 391  of_.mr.a_n
+  semiprimes [sent]                  shift +0  best     +5.8      passed  73/1002  seg  8 page 22 conv 5 off 386  les._a.few
+  semiprimes [sent]                  shift +1  best     +6.8      passed  67/1002  seg  8 page 22 conv 4 off 103  o_f.the.san
+  semiprimes [sent]                  shift -1  best     +4.0      passed  62/1002  seg  8 page 22 conv 0 off 90  d_.ends.day._c.w_e
+  squarefree [sent]                  shift +0  best     +7.8      passed  57/1002  seg  8 page 22 conv 0 off 267  l_.ends.day._i.thy
+  squarefree [sent]                  shift +1  best     +7.8      passed  54/1002  seg  8 page 22 conv 0 off 354  l_.ends.day._i.thy
+  squarefree [sent]                  shift -1  best     +9.1      passed  55/1002  seg  8 page 22 conv 0 off 178  du.ends.day._i.thy
+  pi digits b10 [sent]               shift +0  best     +8.0      passed  58/1002  seg  8 page 22 conv 4 off 184  ual.a_.this
+  pi digits b10 [sent]               shift +1  best     +8.0      passed  71/1002  seg  8 page 22 conv 1 off 184  ual.a_.this
+  pi digits b10 [sent]               shift -1  best     +5.7      passed  46/1002  seg  8 page 22 conv 1 off 5  th_e.mr.art
+  pi digits b29 [sent]               shift +0  best     +5.5      passed  71/1002  seg  8 page 22 conv 5 off 376  the_.a_.air
+  pi digits b29 [sent]               shift +1  best     +6.2      passed  59/1002  seg 11 page 37 conv 5 off 159  lad_y._iF._my.For
+  pi digits b29 [sent]               shift -1  best     +9.3      passed  65/1002  seg  8 page 22 conv 2 off 232  rom.a_.not
+  e digits b10 [sent]                shift +0  best     +3.2      passed  46/1002  seg  8 page 22 conv 2 off 276  i_s.to._thy
+  e digits b10 [sent]                shift +1  best     +3.5      passed  59/1002  seg  8 page 22 conv 5 off 115  off._a.o_n
+  e digits b10 [sent]                shift -1  best     +4.2      passed  47/1002  seg 11 page 37 conv 1 off 152  nurse._oF.ex_.ult
+  e digits b29 [sent]                shift +0  best     +5.7      passed  62/1002  seg  8 page 22 conv 3 off 2  i_._was.gay.us.i_s
+  e digits b29 [sent]                shift +1  best     +7.5      passed  63/1002  seg  8 page 22 conv 3 off 279  both.the.tar
+  e digits b29 [sent]                shift -1  best     +4.9      passed  64/1002  seg  8 page 22 conv 1 off 176  _de.i_.and
+  phi digits b10 [sent]              shift +0  best     +6.1      passed  52/1002  seg  8 page 22 conv 4 off 362  th_e.a_.age
+  phi digits b10 [sent]              shift +1  best     +7.2      passed  48/1002  seg  8 page 22 conv 5 off 224  o_n._a.that
+  phi digits b10 [sent]              shift -1  best     +4.0      passed  45/1002  seg  8 page 22 conv 5 off 284  for.i_.rap
+  phi digits b29 [sent]              shift +0  best     +6.1      passed  59/1002  seg  8 page 22 conv 3 off 331  it_._a.her
+  phi digits b29 [sent]              shift +1  best     +5.4      passed  58/1002  seg  8 page 22 conv 2 off 129  yes._i.old
+  phi digits b29 [sent]              shift -1  best     +7.2      passed  60/1002  seg  8 page 22 conv 1 off 290  thee.to.a_n
+  sqrt2 digits b10 [sent]            shift +0  best     +5.6      passed  47/1002  seg  8 page 22 conv 0 off 383  for._a.feat
+  sqrt2 digits b10 [sent]            shift +1  best     +4.5      passed  41/1002  seg  8 page 22 conv 2 off 145  is_.an.to_
+  sqrt2 digits b10 [sent]            shift -1  best     +6.5      passed  66/1002  seg 11 page 37 conv 2 off 211  our_s.to_.s_o.th_e
+  sqrt2 digits b29 [sent]            shift +0  best     +3.6      passed  73/1002  seg  8 page 22 conv 4 off 295  it_.thy.th_e
+  sqrt2 digits b29 [sent]            shift +1  best     +4.2      passed  67/1002  seg  8 page 22 conv 5 off 293  did._i.he_
+  sqrt2 digits b29 [sent]            shift -1  best     +4.2      passed  64/1002  seg  8 page 22 conv 3 off 108  i_t.be.b_e
+  sqrt3 digits b10 [sent]            shift +0  best     +8.9      passed  57/1002  seg  8 page 22 conv 5 off 206  for.we._as
+  sqrt3 digits b10 [sent]            shift +1  best     +8.9      passed  62/1002  seg  8 page 22 conv 0 off 206  for.we._as
+  sqrt3 digits b10 [sent]            shift -1  best     +5.9      passed  47/1002  seg 11 page 37 conv 4 off 224  heaued._oF.at_.u_s
+  sqrt3 digits b29 [sent]            shift +0  best     +5.9      passed  51/1002  seg  8 page 22 conv 1 off 76  fit.s_.not
+  sqrt3 digits b29 [sent]            shift +1  best     +8.1      passed  56/1002  seg  8 page 22 conv 3 off 152  as_.we.you
+  sqrt3 digits b29 [sent]            shift -1  best     +6.3      passed  58/1002  seg  8 page 22 conv 0 off 394  of_.le.not
+  sqrt5 digits b10 [sent]            shift +0  best     +6.0      passed  63/1002  seg 11 page 37 conv 2 off 163  _note._in.p_r.his
+  sqrt5 digits b10 [sent]            shift +1  best     +5.8      passed  64/1002  seg  8 page 22 conv 1 off 235  if.n_ow._the.a_.u_s
+  sqrt5 digits b10 [sent]            shift -1  best     +5.5      passed  60/1002  seg  8 page 22 conv 0 off 114  our._a.w_e
+  sqrt5 digits b29 [sent]            shift +0  best     +5.7      passed  67/1002  seg 11 page 37 conv 2 off 338  ho__w._oF._the.one
+  sqrt5 digits b29 [sent]            shift +1  best     +4.4      passed  67/1002  seg 11 page 37 conv 5 off 192  _weec.as_._he.is_
+  sqrt5 digits b29 [sent]            shift -1  best     +4.9      passed  55/1002  seg  8 page 22 conv 1 off 296  b_e.he._in
+  lp_text [sent]                     shift +0  best     +8.3      passed  66/1002  seg 11 page 37 conv 3 off 329  fas_h._iF.the._the
+  lp_text [sent]                     shift +1  best     +6.1      passed  59/1002  seg 11 page 37 conv 0 off 298  leF_t.o_F.i_s._on
+  lp_text [sent]                     shift -1  best     +8.1      passed  67/1002  seg  8 page 22 conv 0 off 288  to_.or.law
+  lp_plain [sent]                    shift +0  best     +6.2      passed  54/1002  seg  8 page 22 conv 3 off 361  yet.i_.th_e
+  lp_plain [sent]                    shift +1  best     +4.3      passed  46/1002  seg  8 page 22 conv 2 off 130  a_s.at.thin
+  lp_plain [sent]                    shift -1  best     +4.9      passed  65/1002  seg  8 page 22 conv 3 off 164  c_.made.am_._i.o_f
+  lp_text_gp [sent]                  shift +0  best     +4.1      passed  60/1002  seg 11 page 37 conv 4 off 36  pic_c.ofF.u_s._of
+  lp_text_gp [sent]                  shift +1  best     +4.3      passed  55/1002  seg  8 page 22 conv 3 off 381  _no.in.is_
+  lp_text_gp [sent]                  shift -1  best     +6.5      passed  55/1002  seg  8 page 22 conv 0 off 303  o_f.the._if
+  lp_plain_gp [sent]                 shift +0  best     +4.8      passed  54/1002  seg  8 page 22 conv 1 off 5  say._s._the
+  lp_plain_gp [sent]                 shift +1  best     +6.0      passed  52/1002  seg  8 page 22 conv 5 off 137  o_f.i_.thngs
+  lp_plain_gp [sent]                 shift -1  best     +4.8      passed  47/1002  seg  8 page 22 conv 4 off 5  say._s._the
+  lp_text_gpsum [sent]               shift +0  best     +3.6      passed  71/1002  seg  8 page 22 conv 2 off 161  th_e._i._in
+  lp_text_gpsum [sent]               shift +1  best     +5.5      passed  66/1002  seg  8 page 22 conv 2 off 35  _to._i.how
+  lp_text_gpsum [sent]               shift -1  best     +3.7      passed  65/1002  seg 11 page 37 conv 1 off 58  spea_r.by_.the_.Fol
+  lp_plain_gpsum [sent]              shift +0  best     +3.5      passed  62/1002  seg  8 page 22 conv 3 off 326  so_.as.won
+  lp_plain_gpsum [sent]              shift +1  best     +5.7      passed  63/1002  seg  8 page 22 conv 2 off 86  uol.or.ext
+  lp_plain_gpsum [sent]              shift -1  best     +3.6      passed  69/1002  seg  8 page 22 conv 3 off 170  end.i_.oath
+  lp_hash_b29 [sent]                 shift +0  best     +3.8      passed  22/1002  seg 11 page 37 conv 2 off 353  giFt_.o_F.it_.n_o
+  lp_hash_b29 [sent]                 shift +1  best     +1.8      passed  19/1002  seg  8 page 22 conv 2 off 327  _we.i_.o_f
+  lp_hash_b29 [sent]                 shift -1  best     +4.5      passed  23/1002  seg 11 page 37 conv 0 off 388  l_ace.o_F._si.For
+  lp_hash_b29r [sent]                shift +0  best     +2.3      passed  22/1002  seg  8 page 22 conv 3 off 302  age.ll.i_n
+  lp_hash_b29r [sent]                shift +1  best     +2.9      passed  24/1002  seg  8 page 22 conv 4 off 387  i_n.i_.t_o
+  lp_hash_b29r [sent]                shift -1  best     +6.1      passed  23/1002  seg 11 page 37 conv 3 off 323  ir_is.they._at.of_
+  lp_hash_bytes [sent]               shift +0  best     +3.3      passed   9/1002  seg 11 page 37 conv 0 off 302  liung_._oF.leon.so_
+  lp_hash_bytes [sent]               shift +1  best     +4.0      passed  15/1002  seg  8 page 22 conv 3 off 63  tal.it.a_n
+  lp_hash_bytes [sent]               shift -1  best     +3.3      passed  11/1002  seg 11 page 37 conv 5 off 46  liung_._oF.leon.so_
+  inv3301 [sent]                     shift +0  best     +1.9      passed  47/1002  seg  8 page 22 conv 2 off 310  the.mo._st
+  inv3301 [sent]                     shift +1  best     +3.9      passed  45/1002  seg 11 page 37 conv 5 off 205  shood.ble.tang.n_o
+  inv3301 [sent]                     shift -1  best     +5.7      passed  51/1002  seg  8 page 22 conv 0 off 266  the.am_e.them.tu.s_o
+  inv1033 [sent]                     shift +0  best     +4.8      passed  47/1002  seg  8 page 22 conv 0 off 301  ble.a_._of
+  inv1033 [sent]                     shift +1  best     +3.9      passed  56/1002  seg  8 page 22 conv 3 off 353  aid.a_.t_o
+  inv1033 [sent]                     shift -1  best     +4.8      passed  56/1002  seg  8 page 22 conv 5 off 301  ble.a_._of
+  pi29 [sent]                        shift +0  best     +5.5      passed  71/1002  seg  8 page 22 conv 5 off 375  the_.a_.air
+  pi29 [sent]                        shift +1  best     +6.2      passed  59/1002  seg 11 page 37 conv 5 off 158  lad_y._iF._my.For
+  pi29 [sent]                        shift -1  best     +9.3      passed  65/1002  seg  8 page 22 conv 2 off 231  rom.a_.not
+  e29 [sent]                         shift +0  best     +5.7      passed  62/1002  seg  8 page 22 conv 3 off 1  i_._was.gay.us.i_s
+  e29 [sent]                         shift +1  best     +7.5      passed  63/1002  seg  8 page 22 conv 3 off 278  both.the.tar
+  e29 [sent]                         shift -1  best     +4.9      passed  64/1002  seg  8 page 22 conv 1 off 175  _de.i_.and
+  gfib_pstep_cyc [sent]              shift +0  best     +3.2      passed  70/1002  seg  8 page 22 conv 3 off 176  t_o._a.i_t
+  gfib_pstep_cyc [sent]              shift +1  best     +4.6      passed  67/1002  seg  8 page 22 conv 3 off 87  our.a_._us
+  gfib_pstep_cyc [sent]              shift -1  best     +7.2      passed  73/1002  seg  8 page 22 conv 1 off 234  the_.a_.thngs
+  gfib_pstep_mod29 [sent]            shift +0  best     +7.7      passed  55/1002  seg  8 page 22 conv 1 off 136  i_s.a_.but
+  gfib_pstep_mod29 [sent]            shift +1  best     +6.1      passed  64/1002  seg  8 page 22 conv 0 off 156  let._a.bed
+  gfib_pstep_mod29 [sent]            shift -1  best     +7.7      passed  49/1002  seg  8 page 22 conv 4 off 136  i_s.a_.but
+  gfib_blocks [sent]                 shift +0  best     +6.2      passed  61/1002  seg  8 page 22 conv 1 off 255  law.tr.this
+  gfib_blocks [sent]                 shift +1  best     +4.7      passed  54/1002  seg  8 page 22 conv 2 off 45  s_.yo_u.t_o.we.a_t
+  gfib_blocks [sent]                 shift -1  best     +6.7      passed  52/1002  seg 11 page 37 conv 2 off 192  feley.b_e.rom.the_
+  gfib_blocks_cells [sent]           shift +0  best     +4.7      passed  71/1002  seg  8 page 22 conv 4 off 68  the_._a.ago
+  gfib_blocks_cells [sent]           shift +1  best     +4.7      passed  67/1002  seg  8 page 22 conv 1 off 68  the_._a.ago
+  gfib_blocks_cells [sent]           shift -1  best     +7.9      passed  61/1002  seg  8 page 22 conv 0 off 54  ful.to.lead
+  lp_sha_hash_chain [sent]           shift +0  best     +5.0      passed  64/1002  seg  8 page 22 conv 5 off 6  o_r.s_.the
+  lp_sha_hash_chain [sent]           shift +1  best     +7.6      passed  54/1002  seg 11 page 37 conv 3 off 16  y_our.o_F.uii.d_o
+  lp_sha_hash_chain [sent]           shift -1  best     +6.3      passed  73/1002  seg  8 page 22 conv 2 off 107  _be._a.them
+  lp_sha_hash_chain_rej [sent]       shift +0  best     +5.0      passed  67/1002  seg  8 page 22 conv 5 off 3  o_r.s_.the
+  lp_sha_hash_chain_rej [sent]       shift +1  best     +7.3      passed  66/1002  seg 11 page 37 conv 3 off 362  _idea.man.a_t.sum
+  lp_sha_hash_chain_rej [sent]       shift -1  best     +6.9      passed  70/1002  seg  8 page 22 conv 2 off 376  of_.a_.how
+  lp_sha_hash_ctr [sent]             shift +0  best     +5.6      passed  54/1002  seg  8 page 22 conv 5 off 159  in_._a.son
+  lp_sha_hash_ctr [sent]             shift +1  best     +5.6      passed  63/1002  seg  8 page 22 conv 0 off 159  in_._a.son
+  lp_sha_hash_ctr [sent]             shift -1  best     +4.5      passed  58/1002  seg 11 page 37 conv 2 off 381  l_aws._iF.stng._of
+  lp_sha_hash_ctr_rej [sent]         shift +0  best     +5.6      passed  60/1002  seg  8 page 22 conv 5 off 144  in_._a.son
+  lp_sha_hash_ctr_rej [sent]         shift +1  best     +5.6      passed  72/1002  seg  8 page 22 conv 0 off 144  in_._a.son
+  lp_sha_hash_ctr_rej [sent]         shift -1  best     +4.5      passed  56/1002  seg 11 page 37 conv 4 off 189  li_fe._ry.in_.does
+  lp_sha_hex_chain [sent]            shift +0  best     +4.2      passed  62/1002  seg  8 page 22 conv 2 off 79  of_._r.his
+  lp_sha_hex_chain [sent]            shift +1  best     +6.8      passed  60/1002  seg  8 page 22 conv 3 off 42  and.my.bha
+  lp_sha_hex_chain [sent]            shift -1  best     +3.4      passed  66/1002  seg  8 page 22 conv 3 off 398  it_.no.it_
+  lp_sha_hex_chain_rej [sent]        shift +0  best     +4.9      passed  63/1002  seg  8 page 22 conv 0 off 126  box.of._on
+  lp_sha_hex_chain_rej [sent]        shift +1  best     +8.0      passed  60/1002  seg  8 page 22 conv 3 off 108  i_.thu_s.far.of.d_o
+  lp_sha_hex_chain_rej [sent]        shift -1  best     +4.9      passed  70/1002  seg  8 page 22 conv 5 off 126  box.of._on
+  lp_sha_hex_ctr [sent]              shift +0  best     +5.1      passed  59/1002  seg 11 page 37 conv 4 off 39  b_oam.it_.all.n_o
+  lp_sha_hex_ctr [sent]              shift +1  best     +5.1      passed  58/1002  seg 11 page 37 conv 1 off 39  b_oam.it_.all.n_o
+  lp_sha_hex_ctr [sent]              shift -1  best     +8.4      passed  56/1002  seg 11 page 37 conv 2 off 188  on_ly._oF.b_y.h_e
+  lp_sha_hex_ctr_rej [sent]          shift +0  best     +5.2      passed  62/1002  seg  8 page 22 conv 3 off 303  the_.it.so_
+  lp_sha_hex_ctr_rej [sent]          shift +1  best     +5.1      passed  62/1002  seg 11 page 37 conv 1 off 36  b_oam.it_.all.n_o
+  lp_sha_hex_ctr_rej [sent]          shift -1  best     +8.4      passed  58/1002  seg 11 page 37 conv 2 off 174  on_ly._oF.b_y.h_e
+  lp_sha_b60_chain [sent]            shift +0  best     +5.9      passed  67/1002  seg  8 page 22 conv 2 off 138  c_ng._a.and
+  lp_sha_b60_chain [sent]            shift +1  best     +3.6      passed  67/1002  seg  8 page 22 conv 2 off 127  _to._a._in
+  lp_sha_b60_chain [sent]            shift -1  best     +5.2      passed  63/1002  seg  8 page 22 conv 5 off 173  a_.wa_r.at_.it.t_o
+  lp_sha_b60_chain_rej [sent]        shift +0  best     +5.9      passed  68/1002  seg  8 page 22 conv 2 off 121  c_ng._a.and
+  lp_sha_b60_chain_rej [sent]        shift +1  best     +3.6      passed  62/1002  seg  8 page 22 conv 2 off 110  _to._a._in
+  lp_sha_b60_chain_rej [sent]        shift -1  best     +5.9      passed  63/1002  seg  8 page 22 conv 2 off 26  a_.deal.by_.i_._to
+  lp_sha_b60_ctr [sent]              shift +0  best     +3.2      passed  63/1002  seg  8 page 22 conv 5 off 59  rub.i_.any
+  lp_sha_b60_ctr [sent]              shift +1  best     +5.5      passed  73/1002  seg  8 page 22 conv 2 off 0  _the._a.red
+  lp_sha_b60_ctr [sent]              shift -1  best     +4.0      passed  61/1002  seg 11 page 37 conv 0 off 289  suFf_._of.in_.b_y
+  lp_sha_b60_ctr_rej [sent]          shift +0  best     +3.2      passed  65/1002  seg  8 page 22 conv 5 off 53  rub.i_.any
+  lp_sha_b60_ctr_rej [sent]          shift +1  best     +4.4      passed  67/1002  seg 11 page 37 conv 5 off 206  _heart._iF.if_.t_o
+  lp_sha_b60_ctr_rej [sent]          shift -1  best     +2.0      passed  62/1002  seg  8 page 22 conv 4 off 173  in_._a._on
+
+top 10 by score:
+     +11.6  spf(n) [sent] shift 1 conv 4 off 188
+     +11.2  Omega(n) [sent] shift 0 conv 2 off 360
+     +10.2  partitions [sent] shift 1 conv 5 off 196
+      +9.8  omega(n) [sent] shift 1 conv 2 off 303
+      +9.3  pi29 [sent] shift 28 conv 2 off 231
+      +9.3  pi digits b29 [sent] shift 28 conv 2 off 232
+      +9.1  squarefree [sent] shift 28 conv 0 off 178
+      +9.0  p_n*p_n+1 [sent] shift 28 conv 0 off 64
+      +8.9  phi(n)*n [sent] shift 0 conv 3 off 36
+      +8.9  sqrt3 digits b10 [sent] shift 1 conv 0 off 206

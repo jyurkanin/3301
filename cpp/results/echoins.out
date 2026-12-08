@@ -1,0 +1,2 @@
+c[j+1] - c[j-1] around echo hits   hits 107: d = 0 in 2 (3.8 expected from non-hits); commonest d 17 (9); chi2 26.4, p 0.546
+c[j] - c[j-1] into echo hits       hits 107: d = 0 in 1 (0.7 expected from non-hits); commonest d 21 (8); chi2 31.9, p 0.273

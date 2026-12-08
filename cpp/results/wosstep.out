@@ -1,0 +1,93 @@
+plant (P2, primes, start 777, conv 1): +61.4  a_ll.in.as_.a_rt.for.temple.s_o.for.the.swng.masculin_e.to
+13 streams x 7 rules x 6 conventions x starts 0..20000 x 8 windows
+  GP cycle             P1 +1+p          best  -999.0     passed      0  seg 14 conv 2 start 452  at_.pa_uy.thge_cr._caxlau.xe_l.uii.ya_m._a._a.l_d.u_._tear
+  GP cycle             P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 4 start 653  r_ai.a_._rtco.sth_a._jyle.auoth_a.aeso_i._eesan.ea_g._sng.ip
+  GP cycle             P3 +1+GP(p)%29   best  -999.0     passed      0  seg 12 conv 5 start 971  j_._eddle.math._soas.eoda_omin._so._dp.jadajj_.s_nin.ahea_l.
+  GP cycle             P4 +2 on repeat  best  -999.0     passed      0  seg 15 conv 2 start 710  er_._wycng.ici_i.y_mn.nar._biasb.nec_._w.atwadi_lithooe.iath
+  GP cycle             C1 +1+c          best  -999.0     passed      0  seg 11 conv 5 start 909  ban_.b_.ntis_._xpe._word.sib_eb.thi_gh.ecit_c.sd_.ts_.da_ngi
+  GP cycle             C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 1 start 592  leis.ms.j_apth.h_eg.a_mhe.jt_uni.ildngs.m_rews.re_._aia.daoi
+  GP cycle             C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 5 start 776  d_ed.p_.xors_.nginia.ni_rd.lmng_to._pool.mi_aeft._it.go_.rom
+  RANDOM control       P1 +1+p          best  -999.0     passed      0  seg 11 conv 2 start 1204  teats.l_.di_ed.de_s._nimae.gyma_ng.aethaf_.sniges.ex_.ng_o._
+  RANDOM control       P2 +GP(p)        best  -999.0     passed      0  seg 15 conv 4 start 10157  _do.th_em.noomb.eaum_._xl.lou_ng.g_lo.ae_._lseynaxelgd.b_e._
+  RANDOM control       P3 +1+GP(p)%29   best  -999.0     passed      0  seg 11 conv 5 start 12893  done._i.l_ats.a_sa.a_faep._bdoom._iuuea.roen_sae.ep_.toe_.at
+  RANDOM control       P4 +2 on repeat  best  -999.0     passed      0  seg 12 conv 5 start 1704  a_.at_orn.d_r.e_nce.e_liaeathyia.m_eo.mlx.nnahtbe.wyyu_._ban
+  RANDOM control       C1 +1+c          best  -999.0     passed      0  seg 11 conv 3 start 2656  lopng._s.cou_l.prob.eoaepea.c_aeuje.wod_i.sc_atha.o_s._ai.xr
+  RANDOM control       C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 1 start 6421  _iii._i._ranc._wed.dia_ci.i_otngs.jyny_.eoutheac_.te_._mr.il
+  RANDOM control       C3 +1+(c%2)      best  -999.0     passed      0  seg 12 conv 0 start 7918  _s.pisaac.i_s._foor.p_poedaxo.ut_.ess.et_oucae.bste_.seaeap_
+  e29                  P1 +1+p          best  -999.0     passed      0  seg 11 conv 5 start 1018  i_ts.a_.withsc.anea_._bbbng._ianunia.nghes_.hear_the.u_n._ib
+  e29                  P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 3 start 5040  o_ff._b.tro_ng.mal_.doel_d.jhayau.ogwwn._gesty.ta_.fa_.nolco
+  e29                  P3 +1+GP(p)%29   best  -999.0     passed      0  seg 15 conv 1 start 19637  an_._alms.hum_e.c_ow._ol._exum.th_en._l.thymue_tthuadi.d_u._
+  e29                  P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 1 start 1406  o_cc._a.sc_hn.thatc.aw_dng.pwg_le._jngoo._riuns.pnng.tho_.ef
+  e29                  C1 +1+c          best  -999.0     passed      0  seg 11 conv 4 start 4149  h_om.i_.ti_tu.th_at._fnggy.d_riamu.cowh_.radoe_s._be.n_ea._f
+  e29                  C2 +GP(c)        best  -999.0     passed      0  seg 12 conv 5 start 15558  rng.br_iue.as_.pa_yl.ih_ebeth.paea._ut.eisol_g.n_dea.d_mam.p
+  e29                  C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 4 start 2558  axial.ie.hu_gs.woly.rehtng.nsbae_.m_lthy.upo_cng.fae_.ut_.ho
+  fibonacci            P1 +1+p          best  -999.0     passed      0  seg 14 conv 0 start 324  my_._honi.dla_yf.yh_eocew.pa_th.s_h._gyd._c._b.ts_.p_.rps_
+  fibonacci            P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 0 start 519  mea_n._f._wata.cnc_.udia_.iacswpp.aed_ian._goeigea.wdng.fo_.
+  fibonacci            P3 +1+GP(p)%29   best  -999.0     passed      0  seg 14 conv 4 start 903  ff_.m_ant.gsrotr.taea_apa.eca_.l_d.aloe._a._i.th_a._p.i_nn
+  fibonacci            P4 +2 on repeat  best  -999.0     passed      0  seg 14 conv 0 start 705  p_ea.eah_i.aty_aef.agy_ige.wy_c.st_.ci_d._c._t.ary._o._ill
+  fibonacci            C1 +1+c          best  -999.0     passed      0  seg 11 conv 2 start 331  boyi._g.mief_.j_ng.ar_ou.o_mlem.crea_s.oema_cr.bae_.th_i.sli
+  fibonacci            C2 +GP(c)        best  -999.0     passed      0  seg 14 conv 1 start 837  gis._uace._honog._adaenxs.bryng.mh_._eian._a.a_._pd.s_._sow
+  fibonacci            C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 3 start 708  o_il.d_.it_ld.pum_.cot_f.mun_es.u_hop.rjaep_h.xth_._de._nedl
+  inv3301              P1 +1+p          best  -999.0     passed      0  seg 11 conv 3 start 563  _ord.of.gi_dr.t_he.gea_ud._eoceas.a_gbe.mba_tth.plea._eat.au
+  inv3301              P2 +GP(p)        best  -999.0     passed      0  seg  9 conv 0 start 6599  h_en._infirse._de.i_.ija.n_aptetthia._ceop._to.cng_s._d.s_.t
+  inv3301              P3 +1+GP(p)%29   best  -999.0     passed      0  seg 11 conv 1 start 2925  doid._a.ear_thy.but_.x_nam.xtoaep_.nd_id.oehlet_._gu._da.ta_
+  inv3301              P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 4 start 8027  stoo._j._inds.hir_.porngia.hljeon_.u_hith.xini_n.ao_.r_ia.rf
+  inv3301              C1 +1+c          best  -999.0     passed      0  seg 15 conv 1 start 721  _the.betsy.mor_s.eams_.j_u.thum_b._cxi._f.fleltp_hbosh.uf_.a
+  inv3301              C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 4 start 8336  out_.ca.conss._epng._amud.r_aldh.f_ius.w_icye.i_t.oh_.rhu_lg
+  inv3301              C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 5 start 492  wily.os.perir.n_or.m_ngls.wo_leab.yameo_._wayws.d_h.tr_.moee
+  lp_plain_gp          P1 +1+p          best  -999.0     passed      0  seg 11 conv 4 start 15466  _did.a_.glosi.eary_.yeae_r._aetaia.ri_se.in_cti.lx_.dif.ecfo
+  lp_plain_gp          P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 5 start 1945  naph._a.w_her.he_t._fues.fiit_y.taet_.tr_ucy._we._ou.e_ueall
+  lp_plain_gp          P3 +1+GP(p)%29   best  -999.0     passed      0  seg 15 conv 5 start 10998  pas.tap_s.uire_.feng_.h_ae.naeg_n.anoe_.o_.rm_abysxmwsy.ea_t
+  lp_plain_gp          P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 5 start 8244  i_nc.at.nagem.h_eat._uuiab.ijo_jy.e_ttp.ereom_e.d_d.low.csea
+  lp_plain_gp          C1 +1+c          best  -999.0     passed      0  seg 15 conv 5 start 12027  sun.liosng.dire_.net_._ft.t_eolm.deor_._th.pomaeysxa_se.beah
+  lp_plain_gp          C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 3 start 12688  pay_._o.to_mb.te_p.yub_eo._pcgho.el_oem._csajl.ne_.e_x.ph_ad
+  lp_plain_gp          C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 5 start 17243  en_d.ye.ourse.w_ae.r_easp.xryu_f.ebmng_._islnge.pt_._co._ria
+  lp_sha_hash_chain    P1 +1+p          best  -999.0     passed      0  seg 12 conv 3 start 3208  _h.utton_._of.ob_er.iarwae_fou.ru_.hu_._baumaj.hit_o._otgn.n
+  lp_sha_hash_chain    P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 2 start 17731  use_.ye._pasc.saca.nge_wd._aegtong.bah_y._encam._am.t_m.r_oe
+  lp_sha_hash_chain    P3 +1+GP(p)%29   best  -999.0     passed      0  seg 12 conv 2 start 4921  _i.lig_ad.rngng.s_tah.fr_eisec.r_o._fe._fccdij.cy_theo.wc_ur
+  lp_sha_hash_chain    P4 +2 on repeat  best  -999.0     passed      0  seg 12 conv 2 start 4177  a_.s_perc.a_s.tr_in._caeieacbia.ea_g.oh_.jtoep_f.e_thhoe.taa
+  lp_sha_hash_chain    C1 +1+c          best  -999.0     passed      0  seg 11 conv 1 start 9420  _its.a_.wi_rl.i_thr.jreg_.amm_eot.sopheo.welea_d._of.d_h.wiy
+  lp_sha_hash_chain    C2 +GP(c)        best   -60.3     passed      1  seg 15 conv 0 start 9435  it_.pl_ar.coa_l.boam._cf.rigga._gap.t_.xidrnf_idheat._nt.he_
+  lp_sha_hash_chain    C3 +1+(c%2)      best  -999.0     passed      0  seg 15 conv 0 start 9596  _the._como._hole.isrd.th_y._isro.rxof._j.yoein_gtrothmd._yf.
+  lp_text              P1 +1+p          best  -999.0     passed      0  seg 12 conv 1 start 6588  s_.pil_ar.p_s._third.e_paomye._yoe.o_p.angoeha_r.py_deo._ear
+  lp_text              P2 +GP(p)        best  -999.0     passed      0  seg 12 conv 1 start 13795  me.uerton.pyn._beaf.opac_heod.a_g.c_c.ryae_no.i_tian._syls.t
+  lp_text              P3 +1+GP(p)%29   best  -999.0     passed      0  seg 15 conv 2 start 17763  t_h.fa_re.ples_.m_en.aef_.yeooca._alia.nh.elinliju_then.lo_.
+  lp_text              P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 3 start 9138  n_ow._a._nept.ti_s.pyloe_.eteoti_.eoyms_.oxpe_h._eap.t_a.gwa
+  lp_text              C1 +1+c          best  -999.0     passed      0  seg 12 conv 2 start 11470  _r.relie_.we_.euarm.lgmphsi_.ea_s.u_u.bdloelia_._ssiat.f_eoh
+  lp_text              C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 1 start 16065  ra_th.a_.eff_e.ahf_.ta_bg.edc_eas.s_uou.gngfan_.a_n._dia.mid
+  lp_text              C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 0 start 14758  woul.p_.b_eam.mea_l.eaoi_a.thoc_es.l_uda._rteorm.ms_.ut_.pe_
+  naturals             P1 +1+p          best  -999.0     passed      0  seg 11 conv 5 start 522  e_ft.a_._ogeol.b_eam.l_bba._nwyff._ploe.w_rocm._an.arth.ormn
+  naturals             P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 2 start 140  t_es.g_.g_oethea._upe.mgn_d.unbe_f.xcit_.sthli_n.meh._op.the
+  naturals             P3 +1+GP(p)%29   best  -999.0     passed      0  seg 11 conv 4 start 586  th_a.ib._pngup._mas.mum_m._deurs._yoesng.go_dlt.h_w.thoh.ea_
+  naturals             P4 +2 on repeat  best  -999.0     passed      0  seg 15 conv 2 start 529  he_._tchng.neaux_.uedi.ns_.swxu_.mae_l._h.lneapwegeap_us.b_n
+  naturals             C1 +1+c          best  -999.0     passed      0  seg 11 conv 5 start 409  s_am._u.ses_o._myg.ae_lyng.fortrl.bngp_s.h_maian.man.ea_c.ea
+  naturals             C2 +GP(c)        best  -999.0     passed      0  seg 15 conv 5 start 579  ea_t.i_lle.jm_ep.dian_.sm_.yu_lp.u_oo._i.hathmaeo_luscs.pg_.
+  naturals             C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 4 start 216  _pan.s_._phaec.e_mf.ihah_.h_yffu.me_dc.iawa_ty.bra.uia_.nge_
+  phi(n)               P1 +1+p          best  -999.0     passed      0  seg 12 conv 2 start 10413  a_._macih.cng_.wither.whuae_neo.ap_._sae.fynu_ngs.dp_ath.sls
+  phi(n)               P2 +GP(p)        best  -999.0     passed      0  seg 12 conv 2 start 11712  _o.ido_ls.b_e.meauiar.thyngiaul_f.cx_._an.jan_iato.flic_.u_n
+  phi(n)               P3 +1+GP(p)%29   best  -999.0     passed      0  seg 12 conv 4 start 17883  th_.joses_._the.m_edj.ixthicia_._bc.pr_.s_otethp.isp_ng.bm_i
+  phi(n)               P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 2 start 4928  ha_n.p_.mil_l.us_e.xl_eor.xp_iln.hmiao_.ru_thcy.buy.fl_.ymia
+  phi(n)               C1 +1+c          best  -999.0     passed      0  seg 12 conv 5 start 18329  _s.feri_c.o_r.op_en.theomeanmia_.s_oe.m_c.guru_ed.oe_bm.dsyc
+  phi(n)               C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 4 start 8457  ou_e.the.eri_e.nipd.e_saey._ealaem.snj_e.reau_ngt.nug.i_m._t
+  phi(n)               C3 +1+(c%2)      best  -999.0     passed      0  seg 12 conv 5 start 2623  _m.adoni_.t_o.crr_i.aes_nyroth.e_y._ub.cleai_rr._eodeaf._ecu
+  pi29                 P1 +1+p          best  -999.0     passed      0  seg 11 conv 3 start 14824  _per.id.mou_ng.in_e.paefia_.theob_id.bi_jt.goerr_s.is_._og.w
+  pi29                 P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 4 start 5722  lhas.e_.feats_.ent_.dae_thng.c_uethg.eloe_g.gy_men.cd_.yoe_.
+  pi29                 P3 +1+GP(p)%29   best  -999.0     passed      0  seg 11 conv 1 start 10000  b_ut.a_.iauux_.nson._horc.ej_abr.lre_w.lux_om.b_s._gc.ba_hts
+  pi29                 P4 +2 on repeat  best  -999.0     passed      0  seg 12 conv 5 start 13558  i_.waite_._ry.tur_n.ct_isjtng.c_w.o_n.jyu_rdh.ia_map.tero_.e
+  pi29                 C1 +1+c          best  -999.0     passed      0  seg 14 conv 5 start 14399  _tu.worn_.sal_ms.cuositu.wy_l.fun._lgia.e_.h_._it.e_.l_oth
+  pi29                 C2 +GP(c)        best  -999.0     passed      0  seg 15 conv 0 start 512  no_.baid_.seatian._that.mbh.ngoc_s._jeaf.f_.eode_bpodianym._
+  pi29                 C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 4 start 17193  dard.c_.l_yra.nisi.illiy.l_cngthia.arset.crtheat_.wal.r_r._f
+  primes               P1 +1+p          best  -999.0     passed      0  seg 11 conv 5 start 4613  o_ut._i.da_ta.l_ap.n_ofn.njcols.ieir_.aeudar_.dia.d_o.fai_am
+  primes               P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 1 start 12574  those.w_._wiue.li_s._baety.p_uota.xodog.dsaeady._my._ye.aeng
+  primes               P3 +1+GP(p)%29   best  -999.0     passed      0  seg  9 conv 5 start 9594  laoc.bea_utych.the_.l_.eath_.sna_plngcs.agr_.fung.dh_y.s_._m
+  primes               P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 4 start 6971  gere.c_.dhji_._shi.adl_eo.f_anuth.frunng.misbss.go_.ngo_.is_
+  primes               C1 +1+c          best  -999.0     passed      0  seg 11 conv 2 start 7080  _aid.a_.ner_i.s_he._iacee.c_cber.r_omi.iadits_._xx.ll_.ts_uf
+  primes               C2 +GP(c)        best  -999.0     passed      0  seg 15 conv 2 start 11042  at_.dos_e.pha_r.bees.ox_._fort.uxt_.iang.los_ahbliatry._mu.u
+  primes               C3 +1+(c%2)      best   -56.9     passed      1  seg 15 conv 3 start 8249  lyng._eary.pe_te.pain.cuo.un_ce.tath_.i_.w_eacgpfleaeps._fia
+  primes-1             P1 +1+p          best  -999.0     passed      0  seg 15 conv 2 start 13089  i_f.ph_et._hole.m_in.c_l._ific.o_eng.we.mng_ylfedrect._dy.o_
+  primes-1             P2 +GP(p)        best  -999.0     passed      0  seg 11 conv 4 start 12574  those.w_._wiue.li_s._baety.p_uota.xodog.dsaeady._my._ye.aeng
+  primes-1             P3 +1+GP(p)%29   best  -999.0     passed      0  seg 11 conv 0 start 2309  doe_s._i._rail._ret._towb.sl_ngly.oeeane_.m_oich.b_d.le_.ili
+  primes-1             P4 +2 on repeat  best  -999.0     passed      0  seg 11 conv 0 start 7668  _les.a_.chn_i._pta._boexg.omnup_.ler_o.cg_eiah.to_._thy._aer
+  primes-1             C1 +1+c          best  -999.0     passed      0  seg 12 conv 3 start 11652  _b.heart_._ps._spot.h_oegaeeaneo.not._fr.ear_ueys.ianehm._pr
+  primes-1             C2 +GP(c)        best  -999.0     passed      0  seg 11 conv 1 start 6232  h_ad._u._mcra.oerp_.njauf.ancwo_.ijo_ia.eitia_.rd_.hia_.ebru
+  primes-1             C3 +1+(c%2)      best  -999.0     passed      0  seg 11 conv 1 start 10115  _sen.he.sibi_.g_ith.oeh_ey._jnaeut.eoluth_.e_xlts.ry_.u_p.se

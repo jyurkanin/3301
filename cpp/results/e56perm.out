@@ -1,0 +1,2 @@
+words in order: stage 1 true -3.152, z +6.6, wrong offsets scoring above the truth 0.0 of 2,000 | stage 2 true -2.256 vs wrong -3.493, z +59.3 | stage 2R (reset at word starts) true -2.395 vs wrong -3.677, z +29.8
+words PERMUTED: stage 1 true -3.141, z +7.0, wrong offsets scoring above the truth 0.0 of 2,000 | stage 2 true -2.402 vs wrong -3.504, z +44.8 | stage 2R (reset at word starts) true -2.359 vs wrong -3.690, z +29.5

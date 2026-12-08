@@ -1,0 +1,78 @@
+plant X1 V(c-1)          true o 783: best  +77.4 at o 783  the.these.reached.corpuscle.but.light.as.sight.the.in.that.asc
+plant X3 cum V(c)        true o 784: best  +76.0 at o 784  so.haue.etc.staunch.whence.in.sound.a.all.which.etc.desire
+plant X5 V(p-1)          true o 777: best  +79.7 at o 777  if.correspond.thinc.process.uain.since.may.each.the.a.mace.of
+plant X7 cum V(p)        true o 777: best +136.0 at o 777  explanatians.nature.to.mental.name.uariaus.real.of.science.earth.those.difference
+9 streams x 8 drivers x 20 value functions x 2 signs x offsets 0..2999 x 6 conventions x 8 windows
+  primes          X1 V(c-1)          best   -44.1      GP prod mod 3301 minus seg 15 conv 4 o 353
+  primes          X2 V(c-1)+V(c-2)   best   -42.9      index sum minus seg 15 conv 2 o 337
+  primes          X3 cum V(c)        best   -38.0      index sum plus seg 9 conv 3 o 1863
+  primes          X4 V(c own)        best   -36.4      digit reversal plus seg 9 conv 3 o 395
+  primes          X5 V(p-1)          best   -13.2      index sum plus seg 14 conv 2 o 2848
+  primes          X6 V(p-1)+V(p-2)   best   -10.0      digit sum plus seg 14 conv 2 o 1608
+  primes          X7 cum V(p)        best   -11.1      GP prod mod 1033 minus seg 14 conv 1 o 1924
+  primes          X8 word index      best   -56.5      - plus seg 15 conv 4 o 2096
+  totient         X1 V(c-1)          best   -32.2      GP prod mod 1033 plus seg 14 conv 3 o 2086
+  totient         X2 V(c-1)+V(c-2)   best   -51.2      digit sum plus seg 15 conv 5 o 936
+  totient         X3 cum V(c)        best   -58.6      pos-weighted minus seg 9 conv 3 o 952
+  totient         X4 V(c own)        best   -23.2      |alt sum| minus seg 14 conv 1 o 2527
+  totient         X5 V(p-1)          best   -13.2      GP sum minus seg 14 conv 2 o 1173
+  totient         X6 V(p-1)+V(p-2)   best   -14.9      len x GP sum plus seg 14 conv 4 o 916
+  totient         X7 cum V(p)        best   -11.1      GP prod mod 1033 minus seg 14 conv 1 o 1924
+  totient         X8 word index      best   -93.2      - minus seg 12 conv 1 o 538
+  phi_n           X1 V(c-1)          best   -16.4      prime(GP sum) minus seg 14 conv 3 o 1565
+  phi_n           X2 V(c-1)+V(c-2)   best   -54.7      sigma(GP sum) plus seg 12 conv 2 o 2181
+  phi_n           X3 cum V(c)        best   -40.9      GP prod mod 3301 plus seg 15 conv 5 o 1143
+  phi_n           X4 V(c own)        best   -18.5      digit sum minus seg 14 conv 3 o 2970
+  phi_n           X5 V(p-1)          best    -7.8      A1Z26 letters plus seg 14 conv 5 o 495
+  phi_n           X6 V(p-1)+V(p-2)   best   -11.5      |alt sum| plus seg 14 conv 3 o 1649
+  phi_n           X7 cum V(p)        best    -1.6      (index+1) sum plus seg 14 conv 0 o 2300
+  phi_n           X8 word index      best   -96.6      - plus seg 12 conv 3 o 1015
+  sigma_n         X1 V(c-1)          best   -37.0      pos-weighted plus seg 14 conv 5 o 471
+  sigma_n         X2 V(c-1)+V(c-2)   best   -43.7      index sum minus seg 9 conv 0 o 2198
+  sigma_n         X3 cum V(c)        best   -51.6      Atbash GP sum plus seg 15 conv 0 o 2930
+  sigma_n         X4 V(c own)        best   -58.2      base-29 number plus seg 9 conv 3 o 288
+  sigma_n         X5 V(p-1)          best   -10.3      pi(GP sum) minus seg 14 conv 1 o 783
+  sigma_n         X6 V(p-1)+V(p-2)   best    -6.3      |alt sum| plus seg 14 conv 5 o 1906
+  sigma_n         X7 cum V(p)        best   -10.2      len x GP sum plus seg 14 conv 2 o 2434
+  sigma_n         X8 word index      best   -55.8      - plus seg 9 conv 3 o 287
+  emirp           X1 V(c-1)          best   -45.6      GP x rev-index minus seg 15 conv 5 o 253
+  emirp           X2 V(c-1)+V(c-2)   best   -58.8      index sum minus seg 9 conv 4 o 1007
+  emirp           X3 cum V(c)        best   -40.2      (index+1) sum plus seg 14 conv 0 o 2185
+  emirp           X4 V(c own)        best   -54.4      A1Z26 letters minus seg 15 conv 1 o 2885
+  emirp           X5 V(p-1)          best    -6.4      XOR GP plus seg 14 conv 5 o 1821
+  emirp           X6 V(p-1)+V(p-2)   best    -8.5      |alt sum| minus seg 14 conv 1 o 2837
+  emirp           X7 cum V(p)        best    -0.5      pos-weighted minus seg 14 conv 2 o 1176
+  emirp           X8 word index      best   -75.9      - plus seg 12 conv 4 o 1500
+  prime_cumsum    X1 V(c-1)          best   -47.2      (index+1) sum minus seg 9 conv 0 o 2969
+  prime_cumsum    X2 V(c-1)+V(c-2)   best   -19.0      |alt sum| plus seg 14 conv 5 o 2477
+  prime_cumsum    X3 cum V(c)        best   -50.0      XOR GP plus seg 15 conv 4 o 670
+  prime_cumsum    X4 V(c own)        best   -58.6      pos-weighted plus seg 9 conv 4 o 826
+  prime_cumsum    X5 V(p-1)          best   -13.6      GP prod mod 3301 plus seg 14 conv 1 o 2001
+  prime_cumsum    X6 V(p-1)+V(p-2)   best    -4.4      pos-weighted minus seg 14 conv 0 o 1099
+  prime_cumsum    X7 cum V(p)        best   -12.1      GP prod mod 3301 minus seg 14 conv 3 o 2693
+  prime_cumsum    X8 word index      best  -109.2      - plus seg 11 conv 3 o 2043
+  pi29            X1 V(c-1)          best   -46.8      |alt sum| minus seg 15 conv 3 o 312
+  pi29            X2 V(c-1)+V(c-2)   best   -35.8      digit sum minus seg 14 conv 1 o 379
+  pi29            X3 cum V(c)        best   -50.7      sigma(GP sum) minus seg 11 conv 4 o 2002
+  pi29            X4 V(c own)        best   -23.6      XOR GP plus seg 14 conv 0 o 300
+  pi29            X5 V(p-1)          best   -10.1      phi(GP sum) plus seg 14 conv 3 o 13
+  pi29            X6 V(p-1)+V(p-2)   best    -5.1      GP sum minus seg 14 conv 5 o 919
+  pi29            X7 cum V(p)        best   -10.0      GP sum plus seg 14 conv 2 o 2568
+  pi29            X8 word index      best   -84.8      - minus seg 15 conv 5 o 1499
+  e29             X1 V(c-1)          best   -29.8      sigma(GP sum) minus seg 13 conv 5 o 214
+  e29             X2 V(c-1)+V(c-2)   best   -48.5      prime(GP sum) minus seg 9 conv 1 o 2256
+  e29             X3 cum V(c)        best   -41.9      pi(GP sum) minus seg 15 conv 2 o 2510
+  e29             X4 V(c own)        best   -47.0      base-29 number plus seg 9 conv 4 o 1568
+  e29             X5 V(p-1)          best    -9.4      GP x rev-index minus seg 14 conv 0 o 2227
+  e29             X6 V(p-1)+V(p-2)   best    -4.1      A1Z26 letters minus seg 14 conv 2 o 512
+  e29             X7 cum V(p)        best    -1.9      pos-weighted minus seg 14 conv 0 o 1778
+  e29             X8 word index      best  -123.9      - plus seg 12 conv 2 o 2371
+  RANDOM control  X1 V(c-1)          best   -30.1      |alt sum| plus seg 9 conv 3 o 2689
+  RANDOM control  X2 V(c-1)+V(c-2)   best   -59.2      sum GP^2 minus seg 15 conv 0 o 632
+  RANDOM control  X3 cum V(c)        best   -35.5      prime(GP sum) minus seg 9 conv 4 o 2466
+  RANDOM control  X4 V(c own)        best   -30.6      sum GP^2 minus seg 14 conv 3 o 1829
+  RANDOM control  X5 V(p-1)          best   -12.9      digit reversal minus seg 13 conv 5 o 894
+  RANDOM control  X6 V(p-1)+V(p-2)   best    -2.6      pos-weighted plus seg 14 conv 3 o 1780
+  RANDOM control  X7 cum V(p)        best    -7.9      GP x rev-index minus seg 14 conv 0 o 2684
+  RANDOM control  X8 word index      best   -87.5      - plus seg 12 conv 4 o 1545
+done

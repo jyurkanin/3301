@@ -1,0 +1,20 @@
+identical word pairs within paragraph  | L=1  18 (null  17.98, z  +0.0) | L=2  16 (null  15.23, z  +0.2) | L=3   2 (null   1.27, z  +0.7) | L=4   0 (null   0.02, z  -0.1) | L=5   0 (null   0.00, z  +0.0) | L=6+   0 (null   0.00, z  +0.0)
+identical word pairs within segment    | L=1  21 (null  23.11, z  -0.5) | L=2  23 (null  19.62, z  +0.8) | L=3   3 (null   1.72, z  +1.0) | L=4   0 (null   0.03, z  -0.2) | L=5   0 (null   0.00, z  +0.0) | L=6+   0 (null   0.00, z  +0.0)
+identical word pairs anywhere          | L=1 151 (null 166.96, z  -1.3) | L=2 112 (null 131.00, z  -1.7) | L=3  17 (null  11.18, z  +1.8) | L=4   0 (null   0.20, z  -0.4) | L=5   0 (null   0.00, z  -0.0) | L=6+   0 (null   0.00, z  +0.0)
+
+repeated words of >= 3 runes (latin; occurrences as seg/para/word#/page/line):
+  u-g-ea                       x2:  s13/p34/w1570/pg43/l519  s13/p34/w1670/pg45/l538   gaps(words): 100
+  u-ng-o                       x2:  s11/p30/w922/pg32/l378  s14/p37/w2036/pg52/l620   gaps(words): 1114
+  o-oe-o                       x2:  s15/p40/w2214/pg55/l662  s15/p40/w2392/pg58/l701   gaps(words): 178
+  g-i-th                       x2:  s7/p20/w118/pg16/l191  s14/p37/w2099/pg53/l635   gaps(words): 1981
+  i-ae-oe                      x2:  s11/p30/w1154/pg35/l424  s14/p37/w2058/pg52/l624   gaps(words): 904
+  eo-d-eo                      x2:  s8/p23/w183/pg18/l209  s12/p32/w1408/pg40/l482   gaps(words): 1225
+  s-e-o                        x2:  s11/p30/w921/pg32/l378  s15/p40/w2395/pg58/l701   gaps(words): 1474
+  b-e-i                        x2:  s13/p34/w1476/pg42/l498  s15/p43/w2925/pg70/l851   gaps(words): 1449
+  b-m-ng                       x2:  s9/p26/w493/pg24/l280  s15/p40/w2464/pg59/l716   gaps(words): 1971
+  l-t-i                        x2:  s9/p26/w609/pg26/l305  s15/p40/w2616/pg62/l749   gaps(words): 2007
+  d-j-u                        x2:  s13/p34/w1475/pg42/l498  s15/p43/w2924/pg70/l851   gaps(words): 1449
+  y-l-o                        x2:  s15/p40/w2522/pg60/l729  s15/p42/w2798/pg67/l820   gaps(words): 276
+  ia-c-x                       x2:  s9/p26/w787/pg29/l343  s11/p30/w1196/pg36/l435   gaps(words): 409
+  ia-e-o                       x2:  s11/p30/w1231/pg37/l443  s12/p32/w1273/pg38/l454   gaps(words): 42
+  ea-r-eo                      x3:  s9/p26/w433/pg23/l266  s12/p32/w1429/pg41/l487  s13/p34/w1683/pg45/l541   gaps(words): 996 254

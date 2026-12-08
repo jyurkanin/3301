@@ -1,0 +1,88 @@
+
+SENT1b: dropped-marks model (solved sentences merged when a mark is omitted, mark kept with prob q)
+  source: solved sentences all: q 0.45  model median 13.0 q90 38 CV 0.88 | observed median 13.0 q90 34 CV 0.94 | KS D 0.047 p 0.705; CV p(>=) 0.160 p(<=) 0.841
+  source: solved sentences >= 4 words: q 0.56  model median 13.0 q90 35 CV 0.77 | observed median 13.0 q90 34 CV 0.94 | KS D 0.129 p 0.003; CV p(>=) 0.003 p(<=) 0.997
+
+SENT2: English books, sentence ends . ! ? (whole book after the first 2,000 words)
+  text                              n   mean median   q90    CV  >27w%  >40w% | KS vs unsolved  KS vs solved    scale-free vs U
+  UNSOLVED LP                     167   17.5   13.0    34  0.94   19.8    6.0 |
+  solved LP                        95    7.8    6.0    16  0.72    0.0    0.0 |
+  Walden (Thoreau)               4099   28.1   22.0    56  0.82   39.3   20.9 | D 0.26 p 0.000   D 0.60 p 0.000   D 0.12 p 0.022
+  Meditations (Aurelius)         3398   20.6   16.0    46  0.98   27.8   13.4 | D 0.16 p 0.001   D 0.43 p 0.000   D 0.19 p 0.000
+  Essays (Emerson)               3503   20.8   17.0    40  0.73   24.3    9.5 | D 0.21 p 0.000   D 0.49 p 0.000   D 0.15 p 0.002
+  Zarathustra (Nietzsche)        7251   15.4   13.0    29  0.80   12.3    3.4 | D 0.10 p 0.077   D 0.34 p 0.000   D 0.10 p 0.077
+  The Prophet (Gibran)            549   19.2   17.0    32  0.53   17.1    4.0 | D 0.27 p 0.000   D 0.57 p 0.000   D 0.22 p 0.000
+  Tao Te Ching                    424   19.9   18.0    33  0.53   18.6    4.2 | D 0.29 p 0.000   D 0.58 p 0.000   D 0.20 p 0.000
+  Pilgrim's Progress             3047   18.2   13.0    44  1.07   25.3   12.3 | D 0.25 p 0.000   D 0.36 p 0.000   D 0.25 p 0.000
+  Bible KJV (OT)                29749   26.6   22.0    47  0.72   36.1   15.0 | D 0.32 p 0.000   D 0.66 p 0.000   D 0.18 p 0.000
+  Marriage of Heaven & Hell       128   20.6   16.0    39  0.75   22.7    9.4 | D 0.22 p 0.002   D 0.50 p 0.000   D 0.16 p 0.048
+  Divine Comedy (verse)          3655   30.7   25.0    50  0.58   33.6   26.9 | D 0.48 p 0.000   D 0.80 p 0.000   D 0.29 p 0.000
+  Paradise Lost (verse)          1842   43.0   33.0    91  0.90   57.5   39.3 | D 0.40 p 0.000   D 0.67 p 0.000   D 0.08 p 0.314
+  Leaves of Grass (verse)        3798   32.7   18.0    75  1.56   37.0   24.1 | D 0.20 p 0.000   D 0.45 p 0.000   D 0.11 p 0.034
+  Canterbury Tales (verse)       9561   29.2   23.0    60  0.83   42.2   24.7 | D 0.24 p 0.000   D 0.60 p 0.000   D 0.09 p 0.118
+  Songs of Innocence (verse)      200   18.4   16.0    33  0.63   19.5    4.5 | D 0.16 p 0.017   D 0.47 p 0.000   D 0.14 p 0.045
+
+SENT2: English books, sentence ends . ! ? ; : (whole book after the first 2,000 words)
+  text                              n   mean median   q90    CV  >27w%  >40w% | KS vs unsolved  KS vs solved    scale-free vs U
+  UNSOLVED LP                     167   17.5   13.0    34  0.94   19.8    6.0 |
+  solved LP                        95    7.8    6.0    16  0.72    0.0    0.0 |
+  Walden (Thoreau)               5188   22.2   18.0    43  0.71   27.7   12.0 | D 0.22 p 0.000   D 0.52 p 0.000   D 0.15 p 0.002
+  Meditations (Aurelius)         4746   14.8   13.0    30  0.80   13.7    3.6 | D 0.12 p 0.022   D 0.33 p 0.000   D 0.12 p 0.022
+  Essays (Emerson)               4307   16.9   14.0    31  0.69   15.5    4.5 | D 0.13 p 0.006   D 0.41 p 0.000   D 0.13 p 0.006
+  Zarathustra (Nietzsche)        9902   11.3   10.0    21  0.73    4.3    1.1 | D 0.24 p 0.000   D 0.23 p 0.000   D 0.16 p 0.000
+  The Prophet (Gibran)            643   16.4   15.0    28  0.57   10.7    2.2 | D 0.19 p 0.000   D 0.48 p 0.000   D 0.19 p 0.000
+  Tao Te Ching                    646   13.1   12.0    21  0.53    3.7    0.5 | D 0.24 p 0.000   D 0.39 p 0.000   D 0.22 p 0.000
+  Pilgrim's Progress             4329   12.8   11.0    27  0.85    9.4    2.6 | D 0.20 p 0.000   D 0.27 p 0.000   D 0.20 p 0.000
+  Bible KJV (OT)                54186   14.6   13.0    26  0.59    8.6    1.4 | D 0.16 p 0.000   D 0.39 p 0.000   D 0.16 p 0.000
+  Marriage of Heaven & Hell       189   14.0   12.0    27  0.70    9.0    2.1 | D 0.16 p 0.020   D 0.32 p 0.000   D 0.13 p 0.083
+  Divine Comedy (verse)          6012   18.7   18.0    31  0.65   12.5    7.1 | D 0.15 p 0.001   D 0.50 p 0.000   D 0.24 p 0.000
+  Paradise Lost (verse)          4910   16.1   14.0    30  0.68   13.0    3.8 | D 0.12 p 0.013   D 0.39 p 0.000   D 0.15 p 0.002
+  Leaves of Grass (verse)        4253   29.2   17.0    66  1.26   35.0   21.9 | D 0.18 p 0.000   D 0.45 p 0.000   D 0.11 p 0.037
+  Canterbury Tales (verse)      16580   16.8   15.0    34  0.77   16.9    5.4 | D 0.09 p 0.162   D 0.40 p 0.000   D 0.13 p 0.005
+  Songs of Innocence (verse)      286   12.8   12.0    25  0.63    4.5    0.3 | D 0.19 p 0.001   D 0.27 p 0.000   D 0.17 p 0.003
+sentence = run of words ending at '.', paragraph, segment or chapter mark
+
+-- length in WORDS, all sentences
+  unsolved                           n  167  mean  17.52  sd  16.51  CV 0.94  min   1  q10   3  q25   6  median  13.0  q75  26  q90  34  max  130  sd(log) 0.95
+  solved                             n   95  mean   7.82  sd   5.60  CV 0.72  min   1  q10   2  q25   3  median   6.0  q75  11  q90  16  max   23  sd(log) 0.82
+  permutation tests (two-sided, 20,000x):  mean diff +9.70 p 0.0000;  median diff +7.00 p 0.0000;  KS D +0.36 p 0.0000;  sd(log) diff (shape) +0.13 p 0.0941;
+  after dividing each sample by its own median (same shape, different scale?): KS D 0.122 p 0.2266
+
+-- length in WORDS, sentences of >= 4 words only (drops titles)
+  unsolved                           n  146  mean  19.70  sd  16.56  CV 0.84  min   4  q10   5  q25   8  median  15.5  q75  27  q90  34  max  130  sd(log) 0.76
+  solved                             n   70  mean   9.89  sd   5.11  CV 0.52  min   4  q10   5  q25   6  median   8.0  q75  12  q90  20  max   23  sd(log) 0.50
+  permutation tests (two-sided, 20,000x):  mean diff +9.81 p 0.0000;  median diff +7.50 p 0.0001;  KS D +0.38 p 0.0000;  sd(log) diff (shape) +0.26 p 0.0000;
+  after dividing each sample by its own median (same shape, different scale?): KS D 0.229 p 0.0079
+
+-- length in RUNES, all sentences
+  unsolved                           n  167  mean  77.53  sd  73.52  CV 0.95  min   3  q10  11  q25  24  median  57.0  q75 113  q90 143  max  559  sd(log) 1.02
+  solved                             n   95  mean  31.34  sd  21.03  CV 0.67  min   5  q10   9  q25  15  median  27.0  q75  41  q90  65  max   99  sd(log) 0.72
+  permutation tests (two-sided, 20,000x):  mean diff +46.19 p 0.0000;  median diff +30.00 p 0.0000;  KS D +0.39 p 0.0000;  sd(log) diff (shape) +0.29 p 0.0001;
+  after dividing each sample by its own median (same shape, different scale?): KS D 0.153 p 0.0916
+
+histogram (words)           1-1      2-2      3-3      4-5      6-8      9-12    13-18    19-27    28-40    41-60    61-999 
+  unsolved %                  1.2      5.4      6.0     10.8     12.0     12.6     13.8     18.6     13.8      3.0      3.0
+  solved %                    6.3     12.6      7.4     13.7     25.3     16.8      9.5      8.4      0.0      0.0      0.0
+
+per segment (words): seg n mean median
+  unsolved seg  7  n   9  mean  17.8  median 15.0
+  unsolved seg  8  n  17  mean  15.2  median  8.0
+  unsolved seg  9  n  26  mean  14.8  median 11.5
+  unsolved seg 11  n  19  mean  23.1  median 15.0
+  unsolved seg 12  n   9  mean  25.2  median 26.0
+  unsolved seg 13  n  25  mean  14.1  median  9.0
+  unsolved seg 14  n  19  mean  18.8  median 19.0
+  unsolved seg 15  n  43  mean  17.4  median 14.0
+  solved   seg  0  n  10  mean   4.5  median  4.5
+  solved   seg  1  n  14  mean   8.9  median  7.0
+  solved   seg  2  n   6  mean   5.2  median  4.5
+  solved   seg  3  n  22  mean   9.5  median  9.5
+  solved   seg  4  n  23  mean   7.9  median  6.0
+  solved   seg  5  n   7  mean  12.6  median 10.0
+  solved   seg  6  n   6  mean   3.0  median  3.0
+  solved   seg 16  n   3  mean   8.3  median 11.0
+  solved   seg 17  n   4  mean   5.0  median  6.0
+
+solved sentence lengths in order (words): 2 5 7 3 3 3 7 5 6 4 1 12 19 22 8 12 8 13 1 6 6 4 6 6 2 4 5 5 2 13 2 10 8 11 7 13 12 12 12 8 6 8 9 13 16 10 8 5 18 14 2 6 4 11 1 14 10 21 6 1 9 14 4 6 1 22 11 20 2 3 7 8 2 3 2 2 8 10 20 20 23 5 2 3 4 3 4 2 2 11 12 1 7 6 6
+
+marks per 100 words: unsolved 5.71 (167 marks / 2926 words), solved 12.79 (95 / 743); the unsolved text would need 207 more marks for the solved rate

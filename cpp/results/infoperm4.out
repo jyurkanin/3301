@@ -1,0 +1,101 @@
+
+==== PERM4: key structure after each candidate un-permutation
+
+-- PLANT key BEFORE permutation: English, period-37 key, then words scrambled by columnar w7 in segment (162 rules; z > 0 = more structure than the null)
+  identity:
+    identity                                                   periodic max z  16.3 at p=  2 (vs null +35.4) | code 4.9819 b/r (+13.1) | MI(1..20) 1.0028 ( +5.0)
+  top by periodicity:
+    columnar w7 in segment [inv]                               periodic max z 161.1 at p= 37 (vs null +304.8) | code 4.9802 b/r (+10.0) | MI(1..20) 1.1095 (+16.2)
+    columnar w7 in para [inv]                                  periodic max z  31.1 at p= 37 (vs null +66.9) | code 4.9955 b/r (+12.1) | MI(1..20) 1.0044 ( +6.6)
+    marks shifted -4 words (rotate in segment)                 periodic max z  15.8 at p=  2 (vs null +49.6) | code 4.9823 b/r (+12.3) | MI(1..20) 1.0074 ( +5.3)
+  top by compression:
+    columnar w10 in para [inv]                                 periodic max z  15.8 at p=  2 (vs null +26.5) | code 4.9901 b/r (+14.6) | MI(1..20) 0.9665 ( +2.4)
+    rotate 1 in clause [inv]                                   periodic max z  15.0 at p=  2 (vs null +25.4) | code 4.9822 b/r (+14.5) | MI(1..20) 0.9924 ( +3.9)
+    columnar w9 in segment [inv]                               periodic max z  17.1 at p=  2 (vs null +32.1) | code 4.9831 b/r (+14.1) | MI(1..20) 0.9785 ( +4.3)
+  top by short-lag MI:
+    columnar w7 in segment [inv]                               periodic max z 161.1 at p= 37 (vs null +304.8) | code 4.9802 b/r (+10.0) | MI(1..20) 1.1095 (+16.2)
+    columnar w11 in para                                       periodic max z  15.9 at p=  2 (vs null +23.0) | code 4.9826 b/r ( +9.1) | MI(1..20) 1.0003 ( +9.2)
+    columnar w6 in segment [inv]                               periodic max z  15.9 at p=  2 (vs null +33.6) | code 4.9905 b/r ( +7.2) | MI(1..20) 1.0080 ( +7.2)
+
+-- PLANT key AFTER permutation: English, words scrambled by columnar w7, then period-37 key (162 rules; z > 0 = more structure than the null)
+  identity:
+    identity                                                   periodic max z 159.6 at p= 37 (vs null +414.7) | code 4.9739 b/r (+12.7) | MI(1..20) 1.0964 (+13.0)
+  top by periodicity:
+    identity                                                   periodic max z 159.6 at p= 37 (vs null +414.7) | code 4.9739 b/r (+12.7) | MI(1..20) 1.0964 (+13.0)
+    rotate 1 in para [inv]                                     periodic max z  65.4 at p= 37 (vs null +147.6) | code 4.9746 b/r (+12.8) | MI(1..20) 1.0935 (+11.7)
+    marks shifted +1 words (rotate in segment)                 periodic max z  45.7 at p= 37 (vs null +120.6) | code 4.9742 b/r (+13.2) | MI(1..20) 1.0905 (+12.0)
+  top by compression:
+    columnar w3 in para                                        periodic max z  20.1 at p=  2 (vs null +36.1) | code 4.9732 b/r (+20.9) | MI(1..20) 0.9761 ( +3.8)
+    columnar w3 in segment                                     periodic max z  19.8 at p=  2 (vs null +44.8) | code 4.9730 b/r (+19.5) | MI(1..20) 0.9770 ( +3.9)
+    columnar w3 in page                                        periodic max z  20.6 at p=  2 (vs null +52.2) | code 4.9738 b/r (+18.5) | MI(1..20) 0.9798 ( +4.4)
+  top by short-lag MI:
+    identity                                                   periodic max z 159.6 at p= 37 (vs null +414.7) | code 4.9739 b/r (+12.7) | MI(1..20) 1.0964 (+13.0)
+    rotate 2 in para [inv]                                     periodic max z  34.7 at p= 37 (vs null +73.6) | code 4.9739 b/r (+12.6) | MI(1..20) 1.0928 (+12.5)
+    marks shifted -2 words (rotate in segment)                 periodic max z  29.4 at p= 37 (vs null +40.7) | code 4.9742 b/r (+12.8) | MI(1..20) 1.0917 (+12.4)
+
+-- PLANT key BEFORE permutation: English, period-500 key, then words scrambled by columnar w7 in segment (162 rules; z > 0 = more structure than the null)
+  identity:
+    identity                                                   periodic max z   4.1 at p=  7 (vs null  +3.7) | code 5.0224 b/r ( +2.3) | MI(1..20) 0.9505 ( +1.0)
+  top by periodicity:
+    columnar w7 in segment [inv]                               periodic max z  22.8 at p=125 (vs null +35.8) | code 5.0295 b/r ( +2.0) | MI(1..20) 0.9594 ( +2.6)
+    columnar w11 in page [inv]                                 periodic max z   5.7 at p=  3 (vs null +11.5) | code 5.0358 b/r ( +1.0) | MI(1..20) 0.9190 ( -1.7)
+    value chain (Josephus step = word value) in para           periodic max z   4.9 at p=  3 (vs null  +7.6) | code 5.0274 b/r ( +2.1) | MI(1..20) 0.9511 ( +1.5)
+  top by compression:
+    value chain (Josephus step = word value) in segment        periodic max z   3.9 at p= 12 (vs null  +2.3) | code 5.0159 b/r ( +5.6) | MI(1..20) 0.9321 ( +0.0)
+    decimate/josephus step 2 in segment [inv]                  periodic max z   4.0 at p=  4 (vs null  +2.7) | code 5.0171 b/r ( +4.8) | MI(1..20) 0.9330 ( +0.2)
+    decimate/josephus step 5 in segment [inv]                  periodic max z   4.5 at p= 28 (vs null  +2.8) | code 5.0208 b/r ( +3.9) | MI(1..20) 0.9487 ( +1.1)
+  top by short-lag MI:
+    decimate/josephus step 5 in segment                        periodic max z   2.6 at p=  2 (vs null  -0.3) | code 5.0298 b/r ( +1.9) | MI(1..20) 0.9637 ( +3.2)
+    columnar w7 in segment                                     periodic max z   3.7 at p=  9 (vs null  +2.6) | code 5.0285 b/r ( +2.6) | MI(1..20) 0.9539 ( +2.6)
+    columnar w7 in segment [inv]                               periodic max z  22.8 at p=125 (vs null +35.8) | code 5.0295 b/r ( +2.0) | MI(1..20) 0.9594 ( +2.6)
+
+-- PLANT key BEFORE permutation: English, flat random key, then words scrambled by columnar w7 in segment (162 rules; z > 0 = more structure than the null)
+  identity:
+    identity                                                   periodic max z   2.7 at p=135 (vs null  -0.0) | code 5.0397 b/r ( -0.5) | MI(1..20) 0.9439 ( +0.4)
+  top by periodicity:
+    decimate/josephus step 8 in segment                        periodic max z   4.3 at p= 64 (vs null  +3.1) | code 5.0473 b/r ( -1.4) | MI(1..20) 0.9370 ( +0.4)
+    rail 4 in page                                             periodic max z   3.7 at p= 47 (vs null  +2.5) | code 5.0415 b/r ( -0.0) | MI(1..20) 0.9388 ( +1.1)
+    columnar w3 in para                                        periodic max z   3.5 at p= 24 (vs null  +2.3) | code 5.0387 b/r ( +0.3) | MI(1..20) 0.9482 ( +1.5)
+  top by compression:
+    rail 5 in para [inv]                                       periodic max z   2.0 at p= 71 (vs null  -1.2) | code 5.0303 b/r ( +2.6) | MI(1..20) 0.9362 ( -0.0)
+    columnar w12 in para                                       periodic max z   2.6 at p= 58 (vs null  -0.3) | code 5.0329 b/r ( +2.4) | MI(1..20) 0.9454 ( +1.7)
+    columnar w12 in segment                                    periodic max z   2.3 at p= 67 (vs null  -0.8) | code 5.0340 b/r ( +2.3) | MI(1..20) 0.9481 ( +1.7)
+  top by short-lag MI:
+    decimate/josephus step 8 in segment [inv]                  periodic max z   2.7 at p= 53 (vs null  -0.1) | code 5.0403 b/r ( +0.1) | MI(1..20) 0.9582 ( +3.2)
+    decimate/josephus step 5 in segment [inv]                  periodic max z   2.4 at p= 44 (vs null  -1.7) | code 5.0411 b/r ( +0.2) | MI(1..20) 0.9613 ( +3.0)
+    rail 5 in segment [inv]                                    periodic max z   2.8 at p=171 (vs null  +0.4) | code 5.0366 b/r ( +0.7) | MI(1..20) 0.9593 ( +2.7)
+
+-- UNSOLVED (162 rules; z > 0 = more structure than the null)
+  identity:
+    identity                                                   periodic max z   2.6 at p=  7 (vs null  -0.3) | code 5.0446 b/r ( +0.0) | MI(1..20) 0.9249 ( +1.6)
+  top by periodicity:
+    columnar w12 in segment [inv]                              periodic max z   4.2 at p= 53 (vs null  +4.2) | code 5.0403 b/r ( +0.9) | MI(1..20) 0.8876 ( -1.2)
+    columnar w9 in segment [inv]                               periodic max z   4.0 at p= 24 (vs null  +4.1) | code 5.0456 b/r ( -0.1) | MI(1..20) 0.8781 ( -2.3)
+    columnar w7 in segment [inv]                               periodic max z   3.8 at p=194 (vs null  +2.9) | code 5.0515 b/r ( -1.2) | MI(1..20) 0.8999 ( +0.1)
+    rail 5 in para                                             periodic max z   3.8 at p=123 (vs null  +2.8) | code 5.0416 b/r ( +0.9) | MI(1..20) 0.8760 ( -2.3)
+    rotate 2 in para [inv]                                     periodic max z   3.8 at p= 51 (vs null  +2.7) | code 5.0452 b/r ( -0.1) | MI(1..20) 0.9220 ( +1.2)
+    decimate/josephus step 11 in segment [inv]                 periodic max z   3.5 at p= 31 (vs null  +2.4) | code 5.0438 b/r ( +0.1) | MI(1..20) 0.9088 ( +0.9)
+  top by compression:
+    decimate/josephus step 4 in segment                        periodic max z   2.0 at p= 69 (vs null  -1.9) | code 5.0288 b/r ( +2.7) | MI(1..20) 0.9027 ( +0.4)
+    decimate/josephus step 13 in segment [inv]                 periodic max z   2.6 at p=133 (vs null  -0.2) | code 5.0307 b/r ( +2.4) | MI(1..20) 0.8969 ( -0.0)
+    columnar w10 in segment [inv]                              periodic max z   2.1 at p= 26 (vs null  -1.1) | code 5.0368 b/r ( +2.3) | MI(1..20) 0.8967 ( -0.2)
+    columnar w7 in page [inv]                                  periodic max z   3.5 at p=190 (vs null  +1.5) | code 5.0364 b/r ( +2.3) | MI(1..20) 0.9070 ( +0.7)
+    decimate/josephus step 3 in segment [inv]                  periodic max z   2.2 at p=157 (vs null  -1.2) | code 5.0373 b/r ( +2.0) | MI(1..20) 0.8957 ( +0.0)
+    rail 3 in para [inv]                                       periodic max z   3.5 at p= 97 (vs null  +1.8) | code 5.0348 b/r ( +1.9) | MI(1..20) 0.9001 ( +0.1)
+  top by short-lag MI:
+    columnar w12 in page [inv]                                 periodic max z   2.2 at p= 25 (vs null  -0.9) | code 5.0398 b/r ( +1.4) | MI(1..20) 0.9193 ( +3.0)
+    columnar w5 in segment [inv]                               periodic max z   2.2 at p=146 (vs null  -1.2) | code 5.0475 b/r ( -0.5) | MI(1..20) 0.9138 ( +2.2)
+    columnar w9 in page                                        periodic max z   2.3 at p=180 (vs null  -0.9) | code 5.0409 b/r ( +1.0) | MI(1..20) 0.9127 ( +1.7)
+    rotate 1 in para                                           periodic max z   2.4 at p=167 (vs null  -0.5) | code 5.0444 b/r ( +0.1) | MI(1..20) 0.9266 ( +1.7)
+    marks shifted +5 words (rotate in segment)                 periodic max z   2.7 at p=188 (vs null  +0.1) | code 5.0449 b/r ( -0.0) | MI(1..20) 0.9259 ( +1.6)
+    identity                                                   periodic max z   2.6 at p=  7 (vs null  -0.3) | code 5.0446 b/r ( +0.0) | MI(1..20) 0.9249 ( +1.6)
+  identity p=53 z -2.2
+  identity p=106 z -2.4
+  identity p=159 z -2.7
+  identity p=26 z -0.3
+identity: max periodic z 2.59 at p=7; null P(max >= obs) = 0.581 (500 nulls); x162 rules -> look-elsewhere 1.00
+  columnar w12 in segment [inv] p=53 z +4.2
+  columnar w12 in segment [inv] p=106 z +3.3
+  columnar w12 in segment [inv] p=159 z +2.4
+  columnar w12 in segment [inv] p=26 z -1.3
+columnar w12 in segment [inv]: max periodic z 4.22 at p=53; null P(max >= obs) = 0.006 (500 nulls); x162 rules -> look-elsewhere 0.97

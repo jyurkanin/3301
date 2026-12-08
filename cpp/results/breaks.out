@@ -1,0 +1,26 @@
+(1) break positions mod n (max chi2/df over n = 2..120; null: word order shuffled within segments)
+  from segment start      max chi2/df 1.47 at n = 7, p 0.709
+  from global rune index  max chi2/df 1.16 at n = 14, p 0.979
+
+(2) step c[i+1]-c[i] across breaks vs inside words: chi2 26.3 (28 df; 99% point 48.3); across-break steps: 23 104 132 90 102 96 105 98 98 113 120 93 112 124 108 105 116 93 85 107 94 97 88 96 97 114 109 98 101
+
+(3) length class (1..7+) vs a rune feature: contingency chi2, permutation p (2,000x)
+  first rune                   chi2  156.4 (168 df) p 0.732
+  second rune                  chi2  140.0 (168 df) p 0.503
+  last rune                    chi2  148.3 (168 df) p 0.867
+  GP sum mod 29                chi2  189.3 (168 df) p 0.126
+  index sum mod 29             chi2  182.7 (168 df) p 0.212
+  previous word's last rune    chi2  172.8 (168 df) p 0.398
+  next word's first rune       chi2  156.0 (168 df) p 0.742
+
+(4) mean rune index / GP value by word length (uniform: 14.0 / 48.6)
+  L= 1  n runes    99  mean index 14.14 (SE 0.84)  mean GP 51.1
+  L= 2  n runes   930  mean index 14.29 (SE 0.27)  mean GP 52.1
+  L= 3  n runes  2178  mean index 13.83 (SE 0.18)  mean GP 50.4
+  L= 4  n runes  2052  mean index 14.06 (SE 0.18)  mean GP 51.2
+  L= 5  n runes  1585  mean index 14.26 (SE 0.21)  mean GP 52.2
+  L= 6  n runes  1512  mean index 14.26 (SE 0.22)  mean GP 52.2
+  L= 7  n runes  1498  mean index 14.24 (SE 0.22)  mean GP 52.1
+  L= 8  n runes  1272  mean index 14.32 (SE 0.23)  mean GP 52.5
+  L= 9  n runes   693  mean index 13.73 (SE 0.32)  mean GP 50.0
+  L=10  n runes   510  mean index 14.09 (SE 0.37)  mean GP 51.5

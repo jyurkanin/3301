@@ -1,0 +1,40 @@
+== (A) cipher-word Fibonacci keys (deterministic); mean word score, real vs word-order-shuffled null
+  plant (words + start, conv 0): +9.55 per word (random-text level ~ -20)
+  words + start          conv 0: -16.367 per word (null -16.406, z +0.22)
+  words + end            conv 0: -16.168 per word (null -16.437, z +1.86)
+  words + reversed       conv 0: -16.349 per word (null -16.386, z +0.21)
+  words - start          conv 0: -16.299 per word (null -16.439, z +0.88)
+  words - end            conv 0: -16.155 per word (null -16.407, z +1.30)
+  words - reversed       conv 0: -16.527 per word (null -16.433, z -0.62)
+  words b-a start        conv 0: -16.200 per word (null -16.385, z +1.06)
+  words b-a end          conv 0: -16.420 per word (null -16.435, z +0.11)
+  words b-a reversed     conv 0: -16.453 per word (null -16.439, z -0.08)
+  index sums +           conv 0: -16.060 per word (null -16.224, z +0.95)
+  index sums -           conv 0: -16.244 per word (null -16.203, z -0.26)
+  index sums b-a         conv 0: -16.291 per word (null -16.231, z -0.36)
+  GP sums +              conv 0: -16.209 per word (null -16.227, z +0.11)
+  GP sums -              conv 0: -16.319 per word (null -16.177, z -1.13)
+  GP sums b-a            conv 0: -16.298 per word (null -16.241, z -0.39)
+  largest z over 15 rules x 6 conventions: +2.36
+
+== (B) plaintext-word Fibonacci chains seeded by simple decryptions of words 1 and 2
+  plant (p1 + p2, seeds const 5): +8.56 per word  p1 + p2 conv 0  limit.restrict.restrain.confine.disturb.or.conditian.it.it.is.subject.to.no.other.power.fo
+  seg  7: -5.91 per word (null -6.06 +- 0.08)  p1 - p2 conv 2  hmatheis.sort.nasi.do.bb.ooutheftass.ajma.faet.ed.unr.reof.lyn.ceonux.featiebergng.o.l.du.
+  seg  8: -8.37 per word (null -8.50 +- 0.54)  p1 - p2 conv 3  is.oscarloegly.cg.jaaj.aeuxbiu.waefcua.rattoes.ruth.jerlng.ulhauiggieu.b.brppfciao.t.imby.
+  seg  9: -6.37 per word (null -6.37 +- 0.25)  p1 + p2 conv 1  has.scribhn.am.in.lu.yrumhose.abb.nea.bath.g.i.jngheap.death.wudwea.aet.eac.ihs.odydied.si
+  seg 11: -6.52 per word (null -6.40 +- 0.23)  p1 - p2 conv 5  bors.to.bhoj.hap.rdeia.rggoer.aesthe.frucs.rc.aerc.lewifncr.laxmou.that.iawar.taaliaw.w.hu
+  seg 12: -8.21 per word (null -8.52 +- 0.33)  p1 - p2 conv 4  we.boiue.fy.fwths.urgcoelo.ex.if.strepe.iasmo.nusts.boeddeon.gorang.deaa.ter.wudg.dpdia.oa
+  seg 13: -5.62 per word (null -5.63 +- 0.25)  p1 - p2 conv 3  man.nhdrianymon.efu.jultung.e.ii.my.m.s.wm.orth.shwaeol.w.bfuemaurea.faux.o.aeod.dan.thuai
+  seg 14: -5.79 per word (null -5.77 +- 0.25)  p1 - p2 conv 5  and.parc.rustng.canggif.inf.joe.oys.t.a.ou.o.theot.t.ia.gulaetna.iuneaie.epp.cee.sixarjie.
+  seg 15: -6.12 per word (null -6.37 +- 0.10)  p1 + p2 conv 5  son.fits.heabar.oeia.ni.wids.thoung.a.ecaeeuilpler.sng.ubi.ae.aui.spicong.oeanic.in.fidu.b
+
+== (C) rune-level Fibonacci autokey k_i = x_{i-1} op x_{i-2}, continuous across words, first 30 words of each segment
+  plant (plaintext +, seeds 7,7): best +8.57 per word
+  seg  7: cipher-fed best -13.59, plaintext-fed best -10.25 (plain op0 conv2)  ongphiaaengb.anoedng.blxu.siag.woeth.ragemdgeoeaoo.sxgun.espy.dhj.thaea.enae.upi
+  seg  8: cipher-fed best -15.92, plaintext-fed best -12.62 (plain op0 conv5)  fia.paejyoeaeghurth.ned.thtxr.wymeoeag.ungopfxeo.sifpurj.jcid.iaaioge.hoeegnghhl
+  seg  9: cipher-fed best -14.58, plaintext-fed best -10.73 (plain op0 conv3)  oectb.doeohgueng.lwx.hng.sbea.nscepliwi.mero.isj.tioeth.ug.nb.iamreap.dmf.pehtmf
+  seg 11: cipher-fed best -12.13, plaintext-fed best -9.49 (plain op1 conv5)  oerno.ioe.ryoeoi.thhoc.mimma.acoptha.omoig.aedeaaeip.cthw.abs.xerslactng.ilgaexi
+  seg 12: cipher-fed best -15.76, plaintext-fed best -12.42 (plain op0 conv0)  dr.nhebbu.ngad.deaats.ydawjeml.theng.ymd.oeeoeoghda.onegl.guoerth.bojcesi.iadypt
+  seg 13: cipher-fed best -12.30, plaintext-fed best -9.54 (plain op1 conv3)  usb.gawngedoueuyeo.oeopc.iaiaoeolos.eas.exth.ded.iaa.e.naj.heorth.pjrtbii.mb.jcw
+  seg 14: cipher-fed best -13.43, plaintext-fed best -9.16 (plain op0 conv1)  oju.uuaeos.dlthyo.thadpbit.pcpi.hfea.oenot.nb.tp.eaeat.thoe.lyeath.po.th.sogcogn
+  seg 15: cipher-fed best -13.35, plaintext-fed best -9.49 (plain op0 conv4)  osea.birex.hnosi.pacj.fml.mfour.sacj.oeea.cfeogmtinenie.ysm.eaon.thia.wleos.laia

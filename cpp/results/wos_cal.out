@@ -1,0 +1,10 @@
+model: 101113 dictionary words; NW 12, abort after 2 words below -3.0
+mean word score: held-out English +9.49, random runes -28.03
+  plant standard                 12 words: true  +101.1 (min   +72.3), best of 120k wrong -400030.2; true wins 10/10; min partial at 2 words  +11.0
+  plant 1 rune/letter spelling   12 words: true  +106.9 (min   +75.7), best of 120k wrong -700025.1; true wins 10/10; min partial at 2 words   +4.6
+  plant fillers consume key      12 words: true  +101.2 (min   +74.0), best of 120k wrong -700014.8; true wins 10/10; min partial at 2 words   +9.5
+  plant no fillers               12 words: true  +116.8 (min   +99.4), best of 120k wrong -300037.0; true wins 10/10; min partial at 2 words   +6.9
+  plant fillers 0.6 + doubles    12 words: true   +91.1 (min   +50.0), best of 120k wrong -300055.6; true wins 10/10; min partial at 2 words   +2.5
+  plant literal F                12 words: true   +90.4 (min   +59.1), best of 120k wrong -200027.7; true wins 10/10; min partial at 2 words   +5.1
+  plant no doublet repair        12 words: true   +93.5 (min   +68.0), best of 120k wrong -400023.7; true wins 10/10; min partial at 2 words   +2.2
+null (random key, 120k tries per window), segment windows: -1000003.1 -999999.8 -999998.5 -44.4 -50.0 -1000003.3 -999998.5 -49.0

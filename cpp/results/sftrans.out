@@ -1,0 +1,4 @@
+words: screen tokeniser 117248, english_words 117248
+  lp (english_words)       exact rule: true 17.4 / best wrong 1.0   widened [s-1, s+1]: true 20.0 / best wrong 2.2
+  none (1 rune/letter)     exact rule: true 10.8 / best wrong 1.2   widened [s-1, s+1]: true 10.8 / best wrong 1.6
+  max (dedup + digraphs)   exact rule: true 13.2 / best wrong 1.0   widened [s-1, s+1]: true 19.4 / best wrong 2.0

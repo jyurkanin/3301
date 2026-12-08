@@ -1,0 +1,31 @@
+mode null 3: 38690 distinct column orders (width 2-24) from keywords; x 4 units x 2 directions = 309520 candidates
+
+PER periodicity max z (p 2-200): identity (cipher order) 3.416; top 8:
+     6.672  councillors/rune w11 page inverse  [p=2]
+     6.318  ordinately/latin w10 page forward  [p=49]
+     6.255  unsummoned/rune w10 paragraph forward  [p=5]
+     5.989  underlapp/rune w9 paragraph forward  [p=7]
+     5.935  forsookest/latin w10 whole inverse  [p=5]
+     5.908  exorcisations/latin w13 segment inverse  [p=10]
+     5.858  miscarrying/rune w9 paragraph inverse  [p=8]
+     5.844  betrayers/latin w9 whole inverse  [p=6]
+
+NUM best IoCx29 after a number stream: identity (cipher order) 1.001; top 8:
+     1.004  befitting/latin w9 paragraph inverse  [primes add]
+     1.004  distances/latin w9 segment forward  [fibonacci add]
+     1.004  transparency/rune w12 segment forward  [fibonacci add]
+     1.004  offended/rune w8 page forward  [fibonacci sub]
+     1.004  cincinnati/rune w10 paragraph inverse  [naturals sub]
+     1.004  hercules/rune w8 page inverse  [primes sub]
+     1.004  hypocrites/rune w10 segment forward  [fibonacci add]
+     1.004  farmhouse/rune w9 page forward  [naturals sub]
+
+LEN English word-order score: identity (cipher order) -0.328; top 8:
+     4.068  exclamations/rune w11 whole forward  [final +0.47 initial -0.46 r1 -0.039]
+     4.035  quakers/rune w7 whole inverse  [final +0.57 initial -0.44 r1 -0.030]
+     3.978  damoselle/rune w9 paragraph inverse  [final +0.33 initial -0.36 r1 -0.060]
+     3.923  jezerites/latin w9 whole inverse  [final +0.73 initial -0.29 r1 -0.026]
+     3.913  buondelmonte/latin w12 paragraph inverse  [final +0.38 initial -0.52 r1 -0.038]
+     3.898  selectest/rune w9 whole inverse  [final +1.05 initial -0.20 r1 -0.002]
+     3.832  dauntless/latin w9 whole inverse  [final +0.85 initial -0.12 r1 -0.027]
+     3.706  girasol/rune w7 whole inverse  [final +0.65 initial -0.36 r1 -0.020]

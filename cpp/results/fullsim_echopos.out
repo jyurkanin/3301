@@ -1,0 +1,40 @@
+== GEN_EPOS=1
+  lag-5 eq in words           102.0000   99.7700 11.2052   +0.2
+  lag-6 law in words           77.0000   69.7800  9.3751   +0.8
+  lag-5 eq at last rune        36.0000   40.3500  6.5550   -0.7
+  lag-6 law at last rune       31.0000   31.7200  5.6411   -0.1
+  lag-5 eq across 1 break     240.0000  252.4300 15.1600   -0.8
+  doublets on echo runes        2.0000    1.2800  1.1583   +0.6
+  echo hits before last 2      54.0000   44.2300  7.6601   +1.3
+  echo hits at 2nd last        53.0000   51.6000  7.7162   +0.2
+  sum z^2 (19 stats) = 16.0
+== GEN_EPOS=2
+  lag-5 eq in words           102.0000   99.2300 11.4148   +0.2
+  lag-6 law in words           77.0000   71.2000  9.4995   +0.6
+  lag-5 eq at last rune        36.0000   41.9400  6.8831   -0.9
+  lag-6 law at last rune       31.0000   31.6300  5.8183   -0.1
+  lag-5 eq across 1 break     240.0000  253.4300 16.9631   -0.8
+  doublets on echo runes        2.0000    1.1800  1.0038   +0.8
+  echo hits before last 2      54.0000   53.7900  8.3980   +0.0
+  echo hits at 2nd last        53.0000   41.2800  6.7942   +1.7
+  sum z^2 (19 stats) = 15.4
+== GEN_RECHO=2 GEN_PHI=0
+  lag-5 eq in words           102.0000   99.9900 11.7554   +0.2
+  lag-6 law in words           77.0000   62.6900  7.6690   +1.9
+  lag-5 eq at last rune        36.0000   36.2600  5.7803   -0.0
+  lag-6 law at last rune       31.0000   24.6900  4.9024   +1.3
+  lag-5 eq across 1 break     240.0000  252.7700 16.2763   -0.8
+  doublets on echo runes        2.0000    0.7900  1.0227   +1.2
+  echo hits before last 2      54.0000   59.6900  9.2948   -0.6
+  echo hits at 2nd last        53.0000   40.5700  7.1179   +1.7
+  sum z^2 (19 stats) = 19.0
+== GEN_PHI=0
+  lag-5 eq in words           102.0000   74.0200  8.4911   +3.3  <<
+  lag-6 law in words           77.0000   46.4800  7.4290   +4.1  <<
+  lag-5 eq at last rune        36.0000   27.9000  5.1293   +1.6
+  lag-6 law at last rune       31.0000   18.9700  4.7696   +2.5
+  lag-5 eq across 1 break     240.0000  250.4000 17.0065   -0.6
+  doublets on echo runes        2.0000    0.9300  1.0607   +1.0
+  echo hits before last 2      54.0000   42.7900  6.5822   +1.7
+  echo hits at 2nd last        53.0000   30.0500  5.6910   +4.0  <<
+  sum z^2 (19 stats) = 67.3

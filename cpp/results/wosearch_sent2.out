@@ -1,0 +1,309 @@
+model: 101113 dictionary words; NW 12, abort after 2 words below -3.0
+windows: 8 segment starts, 56 segment+page starts
+sentence-start windows: 161, offsets 0..400
+  RANDOM control 0 [sent]            shift +0  best    -22.0      passed  49/966  seg 11 page 34 conv 0 off 344  our.d_._an.weac.ng.br_.untr_e_em.m_.i_._ibi.he._esh
+  RANDOM control 0 [sent]            shift +1  best    -24.4      passed  43/966  seg 11 page 34 conv 2 off 63  but._j._in.that.e.F_F.re_ier_un._s.ye._uya._a.ri_t
+  RANDOM control 0 [sent]            shift -1  best    -17.0      passed  63/966  seg  8 page 19 conv 3 off 252  b.dong_.fear._of.e_.w_.a_s.we_.p_roe.gu_age._fF.t_o
+  RANDOM control 1 [sent]            shift +0  best    -22.5      passed  53/966  seg  8 page 19 conv 2 off 78  b.that_.no_.on_.a_.h_.the_._he._oena._phie_._oF._im
+  RANDOM control 1 [sent]            shift +1  best    -28.9      passed  49/966  seg  7 page 16 conv 2 off 213  o_r.ost._succng._a.c_.ha_ne_w._c._f.Fea_t.bu_xons.i_l.cao
+  RANDOM control 1 [sent]            shift -1  best    -28.3      passed  54/966  seg 13 page 46 conv 2 off 46  iii.s_.he_.h_e.ray._gi_lst.t.ode.w_ng.f_ro._pw_yan.it
+  RANDOM control 2 [sent]            shift +0  best    -20.7      passed  41/966  seg  8 page 19 conv 4 off 346  t._and.o_F.by_._e.t_.be_.bal.ua_l._p_utb._the._if
+  RANDOM control 2 [sent]            shift +1  best    -18.6      passed  46/966  seg  8 page 19 conv 3 off 121  y.ow_n.b_y.th_e.p_.o_.cor.ull.ts_i.po_o_h._oF._as
+  RANDOM control 2 [sent]            shift -1  best    -12.7      passed  56/966  seg 14 page 52 conv 0 off 275  sec._was.d_oes._u.a_mhi._on.f_ee_d._p._he.s_.eue.w
+  primes [sent]                      shift +0  best    -21.2      passed  63/966  seg 13 page 46 conv 5 off 136  For._a.his.of_.dy_.loira_s.a.th_e.os_.oor_.msi_c_s._e
+  primes [sent]                      shift +1  best    -21.2      passed  61/966  seg 13 page 46 conv 0 off 136  For._a.his.of_.dy_.loira_s.a.th_e.os_.oor_.msi_c_s._e
+  primes [sent]                      shift -1  best    -28.4      passed  58/966  seg 13 page 46 conv 4 off 273  ric.st.me_.a_.athibitia_.t_o.o_r.fer_.jebus_a_n.b_ed.rdaen_s
+  naturals [sent]                    shift +0  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 261  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  naturals [sent]                    shift +1  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 260  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  naturals [sent]                    shift -1  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 1  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  naturals0 [sent]                   shift +0  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 262  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  naturals0 [sent]                   shift +1  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 261  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  naturals0 [sent]                   shift -1  best    -49.0      passed   4/966  seg 15 page 55 conv 1 off 263  to.rd_.lies__.among.phth_.s_u.me_l.tng_.gul.i_sa_.s_.d_ry_
+  phi(n) [sent]                      shift +0  best    -23.5      passed  51/966  seg  8 page 19 conv 1 off 343  s.a_re._to.is_.p_.a_._in._lw.ar_c.e_nci_.an_.lii
+  phi(n) [sent]                      shift +1  best    -23.9      passed  44/966  seg 15 page 67 conv 2 off 132  in.th_e.s_.by_._c.fng_e.ro_w_th._bue._at.s_.f_or._s
+  phi(n) [sent]                      shift -1  best    -21.0      passed  50/966  seg 15 page 67 conv 1 off 138  oF.u_p.of._on._i.nam_._twis_.tes_._nj._g.ha_d.no
+  sigma(n) [sent]                    shift +0  best    -23.9      passed  50/966  seg  9 page 27 conv 4 off 340  of_._a.the_.Fiac_.s_.sp__ire.i_n.o_.aF_l._flux.j_.unha
+  sigma(n) [sent]                    shift +1  best    -19.9      passed  51/966  seg 15 page 55 conv 2 off 269  _i.war.john__._the.sy_n.pp_.lop_.f_F.h_o.joh_n.ye.b_ule
+  sigma(n) [sent]                    shift -1  best    -15.0      passed  44/966  seg  8 page 19 conv 1 off 292  a._mah._oF.do_._p.d_.i_n._leo.ga_u.real_i._oF._we
+  tau(n) [sent]                      shift +0  best    -21.2      passed  38/966  seg  9 page 27 conv 1 off 41  or_.a_.i_t.cui_.d_.lych_os._de._d.pu_s.__but._c.sat_
+  tau(n) [sent]                      shift +1  best    -23.4      passed  28/966  seg  9 page 25 conv 0 off 245  lice.no_n._i.e_ns.i_n.didae_.in_._f_laal._x.o_u_r.r.h_om
+  tau(n) [sent]                      shift -1  best    -20.3      passed  37/966  seg 15 page 67 conv 3 off 46  iF.o_f.a_._we.p_.em_a.b_othly._any.tse.m_.to_p.i_
+  mu(n) [sent]                       shift +0  best    -22.9      passed  13/966  seg 11 page 34 conv 0 off 224  th_e.a_.is_.lxi.t.f_F.yr_antech.en.foe.delng._a._raa
+  mu(n) [sent]                       shift +1  best    -22.3      passed  17/966  seg 11 page 34 conv 2 off 219  of_.a_.it_._pi.b.un_.fre_nte_n.m_._d.all_.u_.pry_
+  mu(n) [sent]                       shift -1  best    -22.9      passed  19/966  seg 11 page 34 conv 5 off 224  th_e.a_.is_.lxi.t.f_F.yr_antech.en.foe.delng._a._raa
+  Omega(n) [sent]                    shift +0  best    -22.0      passed  43/966  seg 11 page 34 conv 3 off 317  dear.the.b_y.cp_.n.aba.foenob__le._e.do._who.ea_._moth
+  Omega(n) [sent]                    shift +1  best    -29.0      passed  42/966  seg 13 page 46 conv 0 off 275  Few.he.the_.st_.e_d._maenod_.j.go_.m_e.w_ngs.arou_ij.o_
+  Omega(n) [sent]                    shift -1  best    -21.8      passed  32/966  seg 11 page 34 conv 2 off 397  of_.an.it_.as_.e.F_f.fre__emin._i.u_._eld.th_.sc_a
+  omega(n) [sent]                    shift +0  best    -33.3      passed  11/966  seg  8 page 19 conv 2 off 251  i.h_an.o_F.cup.b_.h_.thus.fy_.ou_ia.l__eam._go.gun
+  omega(n) [sent]                    shift +1  best    -25.9      passed  21/966  seg  8 page 19 conv 2 off 333  i.naan._to._up._i.n_.of_.u_d.rob_.__llam._no.nun
+  omega(n) [sent]                    shift -1  best    -19.8      passed  16/966  seg 11 page 34 conv 2 off 64  of_.a_.is_.lxi.e._iF.earedis_ci.m_._d.all_.f_._raa
+  sopfr(n) [sent]                    shift +0  best    -24.7      passed  53/966  seg  8 page 19 conv 3 off 68  a.had_.to_.o_f.a_.u_.t_u.ces.iyyu.ye_ws_._iF.pp_
+  sopfr(n) [sent]                    shift +1  best    -15.1      passed  52/966  seg  8 page 19 conv 5 off 29  a._tim.i_s.me_.ng_.b_.s_ea._no.e_tc.cordom.st_.mr_
+  sopfr(n) [sent]                    shift -1  best    -22.4      passed  44/966  seg  9 page 27 conv 1 off 240  o_r.a_.a_s.gale.thy.abtues_.mr_._n.ro_t._medy.p_.fe_u
+  lpf(n) [sent]                      shift +0  best    -15.3      passed  47/966  seg  9 page 27 conv 4 off 136  by_._a.t_o.p_er.t_.l_i_ghth.of_.a_._agr._hea_t._a.bo_y
+  lpf(n) [sent]                      shift +1  best    -15.3      passed  53/966  seg  9 page 27 conv 1 off 136  by_._a.t_o.p_er.t_.l_i_ghth.of_.a_._agr._hea_t._a.bo_y
+  lpf(n) [sent]                      shift -1  best    -20.6      passed  50/966  seg 13 page 46 conv 3 off 168  t_o._b.with.of_._by.t_er_nng.x.u_n._ce.eans_.en_oue_.by
+  spf(n) [sent]                      shift +0  best    -23.8      passed  27/966  seg 11 page 34 conv 3 off 377  a_n.the.b_y._it.h.F_F.ed_ot_hee.me.a_._haec._u.r_uth
+  spf(n) [sent]                      shift +1  best    -29.9      passed  30/966  seg  8 page 19 conv 2 off 361  i.idea_._so._the.e_.of.ou_.u_d.co_o.__amym._he.hon
+  spf(n) [sent]                      shift -1  best    -24.7      passed  35/966  seg 13 page 44 conv 4 off 142  me.pault_s._a.FF_F._my.c_.l_onger.ia.tb_.d_.ma_d._med
+  liouville(n) [sent]                shift +0  best    -49.3      passed   4/966  seg 15 page 60 conv 2 off 233  or_._reason.dest.__josiaticng.s.j_.rng_._h_igs.deag_.bb_.s_.
+  liouville(n) [sent]                shift +1  best    -35.6      passed   4/966  seg 14 page 49 conv 4 off 130  _a._drag._i.th_e.isy_.ood.a_plu_rmur._ny.de.he_.i_._we
+  liouville(n) [sent]                shift -1  best    -48.3      passed   4/966  seg 13 page 46 conv 1 off 290  shope.helm_a._s.t_uc.he__s.ew_ng.sum_p.ig_dp_.hom.su__s.oys_
+  squares [sent]                     shift +0  best    -65.5      passed   5/966  seg 13 page 43 conv 2 off 28  j.this.s.m_.ea_r.s_eat.f_ia._p._i.jhuet_h_.ts_.tmae_hea_d
+  squares [sent]                     shift +1  best    -59.8      passed   2/966  seg 13 page 43 conv 2 off 398  o.not.f.by._of._erc.th_y._n._o.biarct_ng_.p_i.iy__ller
+  squares [sent]                     shift -1  best    -20.5      passed   7/966  seg 15 page 55 conv 2 off 394  _i._of.co_nce._did.g_ag.fu_.d_ue._cF.e_r.si_n_.r_.wea_c
+  cubes [sent]                       shift +0  best    -35.2      passed   1/966  seg 13 page 46 conv 5 off 384  For._w.i_n._at.i_m.a_bsun_.e._on.at_.reb_._ydwy_n._h
+  cubes [sent]                       shift +1  best    -35.2      passed   2/966  seg 13 page 46 conv 0 off 384  For._w.i_n._at.i_m.a_bsun_.e._on.at_.reb_._ydwy_n._h
+  cubes [sent]                       shift -1  best    -52.7      passed   1/966  seg 13 page 46 conv 2 off 384  of_.sea.ease.it.mci__shiu._so.t_oe.t_he.umuwdl_y_.m_ax.als_n
+  triangular [sent]                  shift +0  best    -40.2      passed   3/966  seg 12 page 39 conv 2 off 141  rip.in._a.b_e._fF.fFer__.ps_.oh_.u_l.t_entha_.gong.Fatute_m
+  triangular [sent]                  shift +1  best    -42.6      passed   3/966  seg  9 page 27 conv 3 off 387  six._a.t_s.je_w._j.c_yrea_n.i_f.d_.cl_ng._abd_.s_.fl_e
+  triangular [sent]                  shift -1  best    -46.3      passed   2/966  seg 15 page 61 conv 5 off 386  up_.u_p.th_e.it._j.eorg_ot.p_oe.d_e_braeith.nae_.er_.i_t._b_
+  phi(p)=p-1 x p [sent]              shift +0  best    -16.8      passed  55/966  seg  8 page 19 conv 5 off 249  a.rope._it.at_.th_.th_.me_.ob_.may_.merr_ng.f_F._me
+  phi(p)=p-1 x p [sent]              shift +1  best    -16.8      passed  50/966  seg  8 page 19 conv 0 off 249  a.rope._it.at_.th_.th_.me_.ob_.may_.merr_ng.f_F._me
+  phi(p)=p-1 x p [sent]              shift -1  best    -26.7      passed  38/966  seg 14 page 52 conv 1 off 119  _is.d_id.cl_e.if.e__tc.r_ng.tela_x._o.xu_.a_._ab.l
+  p^2 [sent]                         shift +0  best    -26.8      passed  46/966  seg 15 page 67 conv 1 off 286  iF.ene.a_.own.d_.yp_e.cai_ia.go_n._no._h.e_ld._p
+  p^2 [sent]                         shift +1  best    -23.9      passed  49/966  seg  8 page 19 conv 4 off 179  i._ope.am_.may.me.s_.w_ng.mr_.ao_i.wa__nd._ld.the_
+  p^2 [sent]                         shift -1  best    -26.8      passed  57/966  seg 15 page 67 conv 4 off 286  iF.ene.a_.own.d_.yp_e.cai_ia.go_n._no._h.e_ld._p
+  n*p_n [sent]                       shift +0  best    -13.8      passed  46/966  seg  8 page 21 conv 3 off 169  alta_r.e.is._to._etam_.fy_.iceme.da_y.dors_.a_t._deo.diff
+  n*p_n [sent]                       shift +1  best    -21.9      passed  49/966  seg 15 page 67 conv 3 off 275  oF._on._a.dim._i._duh._wel_th._lud._pp.a_.base._i
+  n*p_n [sent]                       shift -1  best    -20.5      passed  52/966  seg  9 page 27 conv 4 off 365  my.sc_h.jers.Ful._i.m_.f_ear.t_os.rest.hu_g.c_ng._bl_erd
+  p_n*p_n+1 [sent]                   shift +0  best     -7.5      passed  55/966  seg 15 page 67 conv 3 off 47  a_.say.of.is_.up._but.Fe_a_t.socc.p_ia.e_.n_or.o_
+  p_n*p_n+1 [sent]                   shift +1  best    -21.1      passed  50/966  seg  9 page 27 conv 4 off 13  but._c.haw._and._s._man_an._in.thy._ssu.gubri.a_.h_ud
+  p_n*p_n+1 [sent]                   shift -1  best    -20.2      passed  58/966  seg 15 page 67 conv 2 off 60  a_.a_s.i_._as._a.uis_.cup_s_.bi_g.fot.e_.gi_u.be
+  p_n+p_n+1 [sent]                   shift +0  best    -15.1      passed  49/966  seg  8 page 19 conv 5 off 381  r.hig_.et_.mi_._i.r_.the_.box.o_ur.t_im_e._he._of
+  p_n+p_n+1 [sent]                   shift +1  best    -15.1      passed  57/966  seg  8 page 19 conv 0 off 381  r.hig_.et_.mi_._i.r_.the_.box.o_ur.t_im_e._he._of
+  p_n+p_n+1 [sent]                   shift -1  best     -7.1      passed  52/966  seg  9 page 27 conv 0 off 203  as.t_wo.ill_.we_.i_.p_.us_u.als_.font.r_us.on_.f_ress_
+  prime gaps [sent]                  shift +0  best    -25.6      passed  37/966  seg  9 page 27 conv 2 off 261  e_thanim.am_.as.fe_d.r__iw.t_.ga_y.iu_e.i_t._a.i_._est
+  prime gaps [sent]                  shift +1  best    -23.7      passed  40/966  seg  8 page 19 conv 3 off 41  i.moon._oF.da_.i_.s_._deo.d_o.de_ia.wracan.at_.t_s
+  prime gaps [sent]                  shift -1  best    -21.8      passed  44/966  seg  7 page 16 conv 2 off 18  it_.cua.julian_.i_.i_.ge_be_r._i._i.ue_h.ba_h_id._dia.now
+  prime digit sum [sent]             shift +0  best    -27.7      passed  39/966  seg 15 page 63 conv 2 off 384  inexed.him.m_y.f_a.lng_l_y._fuel.set.l_iar_.ic_e_._at._e.in
+  prime digit sum [sent]             shift +1  best    -24.6      passed  45/966  seg 11 page 34 conv 4 off 301  _the.i_.th_e.a_u.a._oF.t_ria_lmif._g.he.b_ut.pp.a_ld
+  prime digit sum [sent]             shift -1  best    -20.2      passed  52/966  seg  9 page 27 conv 0 off 180  ety._a.i_n.base.r_.f_ate_r.heath.th_.cit_._ente._s.n_oi
+  prime reversed [sent]              shift +0  best    -22.6      passed  51/966  seg  8 page 19 conv 1 off 391  i.h_er.chh.med.foe.c_._id.m_y.p_ut.ierma_.s_ea.w_e
+  prime reversed [sent]              shift +1  best    -17.1      passed  43/966  seg 15 page 56 conv 3 off 307  s_ex.t_o._beng.o_F._wh.fle_x.e_.the_n.ue_rbia.lian_.d_o.F_oe
+  prime reversed [sent]              shift -1  best    -22.6      passed  47/966  seg  8 page 19 conv 4 off 391  i.h_er.chh.med.foe.c_._id.m_y.p_ut.ierma_.s_ea.w_e
+  prime index of p (p_p_n) [sent]    shift +0  best    -31.3      passed  50/966  seg 13 page 44 conv 4 off 218  i_.isob_er._a._Far.e_t._u._s_tyx.g.o_s.a_.xxc_.b_ot
+  prime index of p (p_p_n) [sent]    shift +1  best    -30.5      passed  54/966  seg  9 page 27 conv 2 off 210  _m.gran._ope.this.a_._h.yer_.sis_.cy_r.eage_.ern.c_y_not
+  prime index of p (p_p_n) [sent]    shift -1  best    -26.6      passed  58/966  seg 15 page 63 conv 1 off 232  of.d_im.i_s.a.F_iny.fu_nge.labeo.haa__rb.e_r.a_.pit_es.lew
+  phi(p_n+1) [sent]                  shift +0  best    -29.6      passed  46/966  seg 12 page 39 conv 4 off 275  bow.i_.a_._the.they.is_ibu.i_n.foe_.ama.Faer_od_.o_r.Fine_d_
+  phi(p_n+1) [sent]                  shift +1  best    -29.6      passed  50/966  seg 12 page 39 conv 1 off 275  bow.i_.a_._the.they.is_ibu.i_n.foe_.ama.Faer_od_.o_r.Fine_d_
+  phi(p_n+1) [sent]                  shift -1  best    -20.2      passed  56/966  seg 11 page 34 conv 0 off 177  o_f._i.so_.doth.c._oF._hilarfs_.th_.a_.nip_.s_.ash_
+  phi(2n+1) [sent]                   shift +0  best    -26.4      passed  50/966  seg 15 page 67 conv 1 off 245  a_._it._a._the.th_.ua_ng.aggs_t._sie.hur._a.x_xu.a_
+  phi(2n+1) [sent]                   shift +1  best    -26.8      passed  49/966  seg 13 page 46 conv 0 off 182  i_f.by.i_n.by_.pes._bret_c.f.y_e._cl.ou_c.sl_urge._u
+  phi(2n+1) [sent]                   shift -1  best    -26.4      passed  47/966  seg 15 page 67 conv 4 off 245  a_._it._a._the.th_.ua_ng.aggs_t._sie.hur._a.x_xu.a_
+  pi(n) [sent]                       shift +0  best    -33.6      passed  12/966  seg  9 page 25 conv 4 off 20  h_as.low_._a.beng_._thy.ra__m.oe_t.thi_g_hs.e_.c_uhn.w.u_ie
+  pi(n) [sent]                       shift +1  best    -33.6      passed  14/966  seg  9 page 25 conv 1 off 20  h_as.low_._a.beng_._thy.ra__m.oe_t.thi_g_hs.e_.c_uhn.w.u_ie
+  pi(n) [sent]                       shift -1  best    -52.3      passed   8/966  seg  9 page 25 conv 1 off 170  h_as.low_._a.beng_._thy.r__eam.dea_.thi_g_hs.e_._nu_h.g.faen
+  phi(phi(n)) [sent]                 shift +0  best    -25.8      passed  46/966  seg 12 page 39 conv 0 off 292  th_e._e._a.but._he._deten.m_r.mia_.o_r.e_ngui_n.daeae.se_a_s
+  phi(phi(n)) [sent]                 shift +1  best    -15.9      passed  50/966  seg  8 page 19 conv 2 off 197  a.nace._or.no_._e.i_.ter._ts._mit._i_deth.o_F.n_o
+  phi(phi(n)) [sent]                 shift -1  best    -25.8      passed  38/966  seg 12 page 39 conv 5 off 292  th_e._e._a.but._he._deten.m_r.mia_.o_r.e_ngui_n.daeae.se_a_s
+  phi(n)*n [sent]                    shift +0  best    -18.9      passed  56/966  seg  9 page 27 conv 4 off 295  m_r.x_.with.th_at.l_.a_t_lay.i_s._a.theou_.tath_a.a_._add
+  phi(n)*n [sent]                    shift +1  best    -17.8      passed  56/966  seg 15 page 67 conv 4 off 63  the._me.or.thng_._r.cla_.Fl_est.w_ww._in.m_.ui_e.o_
+  phi(n)*n [sent]                    shift -1  best    -23.3      passed  50/966  seg  8 page 19 conv 3 off 76  p.wa_s.o_F.air._g.w_.ul_.f_a.f_ou.s_pine.o_F.t_s
+  sigma(n)-n [sent]                  shift +0  best    -22.4      passed  53/966  seg 11 page 34 conv 2 off 0  th_e._i.is_._be.e._ii.webs_t_iam.on._f.u_ol._n.xcix
+  sigma(n)-n [sent]                  shift +1  best    -17.9      passed  55/966  seg 11 page 31 conv 3 off 327  th_an.wit_h._to.pr_e.sed.t_eac.no_.we_._es.th._a.the_y_r
+  sigma(n)-n [sent]                  shift -1  best    -15.9      passed  49/966  seg 15 page 55 conv 2 off 334  a_.i_nd.fo_ur.nup_bear._a._we._soo.maxwel.ood_.w_e._cia.b_us
+  n-phi(n) [sent]                    shift +0  best    -13.5      passed  54/966  seg 15 page 67 conv 3 off 276  it.thus._i.o_f.a_.wrngng.t_ogma._any._theo.x_.i_er.a_
+  n-phi(n) [sent]                    shift +1  best    -21.4      passed  64/966  seg 15 page 67 conv 3 off 153  oF._an._n.his.s_.da_y.Firth_s.gae_f._an._h.se_t.e_
+  n-phi(n) [sent]                    shift -1  best    -19.7      passed  54/966  seg 14 page 48 conv 3 off 268  c_hurs._opatian._may.d_o.guia_._i.m_.Fix.i_._hat._th.u
+  collatz steps [sent]               shift +0  best    -17.4      passed  39/966  seg 11 page 34 conv 0 off 244  in_.the.two._ang.n._oF.ngot_eneph._a.b_.he_b.a_._thi
+  collatz steps [sent]               shift +1  best    -22.3      passed  35/966  seg 15 page 63 conv 3 off 345  a_.cult.t_o.e.as_ae.s_unt.oer_s._efa_ls._he.p_.muc_h_.ange
+  collatz steps [sent]               shift -1  best    -17.4      passed  37/966  seg 11 page 34 conv 5 off 244  in_.the.two._ang.n._oF.ngot_eneph._a.b_.he_b.a_._thi
+  fibonacci [sent]                   shift +0  best    -29.5      passed   1/966  seg  8 page 19 conv 4 off 392  d.a_ny.o_F._no.g_.l_.ou_.or_._oen._doers._du.atha
+  fibonacci [sent]                   shift +1  best    -29.5      passed   4/966  seg  8 page 19 conv 1 off 392  d.a_ny.o_F._no.g_.l_.ou_.or_._oen._doers._du.atha
+  fibonacci [sent]                   shift -1  best    -51.8      passed   5/966  seg 15 page 63 conv 1 off 386  of.to_i.we_.a.F__oe.e_nr_.thim_._cl_inc.i_t.p_.so_c_ia._ng
+  lucas [sent]                       shift +0  best    -46.8      passed   2/966  seg 14 page 53 conv 1 off 384  noose_._that.cu_o_ur.c.li_tiu.lyng.tae_m_.nly._lear_thert.c_
+  lucas [sent]                       shift +1  best    -42.9      passed   2/966  seg 15 page 63 conv 4 off 393  is_.i_n.its_._p.pi_s.id_.th.Fo_uth.yg_ian.c_af.g_r_uid._me
+  lucas [sent]                       shift -1  best    -46.8      passed   3/966  seg 14 page 53 conv 4 off 384  noose_._that.cu_o_ur.c.li_tiu.lyng.tae_m_.nly._lear_thert.c_
+  tribonacci [sent]                  shift +0  best    -16.1      passed  22/966  seg 15 page 67 conv 5 off 232  oF.o_r._a.an_._i.b_or.bab_le.w_uth.xu_.c_.la_w.f_
+  tribonacci [sent]                  shift +1  best    -16.1      passed  25/966  seg 15 page 67 conv 0 off 232  oF.o_r._a.an_._i.b_or.bab_le.w_uth.xu_.c_.la_w.f_
+  tribonacci [sent]                  shift -1  best    -22.4      passed  21/966  seg 12 page 39 conv 0 off 134  _is.in._s.th_e.it_.ugwoe_.i_n._ad.y_ea.Firm__a._be.afil_eadn
+  pell [sent]                        shift +0  best    -43.3      passed   3/966  seg 15 page 56 conv 5 off 398  u_se.the_.lic_.i_F.a_t.c_e_r._y.eo_r_y.mer_y_.to_s.j_e.rel
+  pell [sent]                        shift +1  best    -43.3      passed   4/966  seg 15 page 56 conv 0 off 398  u_se.the_.lic_.i_F.a_t.c_e_r._y.eo_r_y.mer_y_.to_s.j_e.rel
+  pell [sent]                        shift -1  best    -43.3      passed   4/966  seg 15 page 56 conv 2 off 388  u_se.the_.lic_.i_F.a_t.c_e_r._y.eo_r_y.mer_y_.to_s.j_e.rel
+  prime cumsum [sent]                shift +0  best    -17.9      passed  60/966  seg  8 page 19 conv 2 off 65  e.fore.m_e.t_o.l_.th_.mng_.c_p._but.boam_e._il.m_e
+  prime cumsum [sent]                shift +1  best    -30.2      passed  54/966  seg  8 page 19 conv 2 off 220  a.uo_l._oF.ui_.s_.o_.yea_.ff_.isae_.lanu_m._be.we_
+  prime cumsum [sent]                shift -1  best    -27.2      passed  59/966  seg 15 page 56 conv 4 off 387  neue._is.p_ic.o_F.art._imly._th.ung__o.rom_eoy.hu_e.a_t.Fal
+  phi cumsum [sent]                  shift +0  best    -20.3      passed  58/966  seg  8 page 19 conv 1 off 242  i._ass.do_.son._d.g_.le_.th_e.uers.ia_m_bi.cp_.cid
+  phi cumsum [sent]                  shift +1  best    -21.8      passed  46/966  seg 15 page 56 conv 3 off 387  ea_rl.the_.isle._oF._te.a_thyr.i_.cry_ng.yas_ar.ua_ng.b_y._u
+  phi cumsum [sent]                  shift -1  best    -20.3      passed  68/966  seg  8 page 19 conv 4 off 242  i._ass.do_.son._d.g_.le_.th_e.uers.ia_m_bi.cp_.cid
+  mertens [sent]                     shift +0  best    -19.6      passed  34/966  seg 14 page 48 conv 1 off 393  g_roof.ol_dine.scal._im.d_uc._d.l_.ease.tr._pig._t.p
+  mertens [sent]                     shift +1  best    -34.6      passed  29/966  seg 15 page 55 conv 1 off 363  to.uer.puncu_.not_.abi_.do_.d_eng._lia.thy_.c_nel.i_.b__eth
+  mertens [sent]                     shift -1  best    -19.6      passed  34/966  seg 14 page 48 conv 4 off 393  g_roof.ol_dine.scal._im.d_uc._d.l_.ease.tr._pig._t.p
+  partitions [sent]                  shift +0  best    -22.1      passed  55/966  seg 11 page 34 conv 4 off 83  t_o.e_.ea_t.and.f.ul_.raiosthe_._b.i_.g_ot._j.lea_r
+  partitions [sent]                  shift +1  best    -22.1      passed  59/966  seg 11 page 34 conv 1 off 83  t_o.e_.ea_t.and.f.ul_.raiosthe_._b.i_.g_ot._j.lea_r
+  partitions [sent]                  shift -1  best    -23.1      passed  50/966  seg 15 page 67 conv 4 off 56  oF._as._a._we._u.wa_x.bl_a_s.ut_t._as._m.ja_n._p
+  2^n [sent]                         shift +0  best    -32.4      passed   7/966  seg 14 page 49 conv 0 off 398  _a.mee_t.i_.urb.foh_.c_e.fng_embin_d.earth._u._ts.i_._by
+  2^n [sent]                         shift +1  best    -27.7      passed   4/966  seg  9 page 27 conv 2 off 131  thngs._l.o_n.triar._s.ric_a_h.au_._a._fiat.an_ap._m.th_in
+  2^n [sent]                         shift -1  best    -27.7      passed   7/966  seg  9 page 27 conv 0 off 397  thngs._l.o_n.triar._s.ric_a_h.au_._a._fiat.an_ap._m.th_in
+  3301^n [sent]                      shift +0  best   -999.0      passed   0/966  seg  8 page 18 conv 5 off 386  by_.as_.uen._s._t.m_a_c._mit_y.e_m.eor_ial_.peg_msat_iah.bei
+  3301^n [sent]                      shift +1  best   -999.0      passed   0/966  seg  8 page 18 conv 0 off 386  by_.as_.uen._s._t.m_a_c._mit_y.e_m.eor_ial_.peg_msat_iah.bei
+  3301^n [sent]                      shift -1  best    -83.8      passed   1/966  seg  7 page 16 conv 2 off 390  s.a_.a_.brng.moes__t.to_nja.fl__nge.m__arsl.au_c_h._h_im._fy
+  GP cycle [sent]                    shift +0  best    -49.6      passed   5/966  seg  8 page 21 conv 1 off 139  cee_py.s._i._the.a_s_sa.hae_.ye__s.oe_p.ua__n._ao.a_s._dly
+  GP cycle [sent]                    shift +1  best    -41.3      passed   5/966  seg  9 page 27 conv 3 off 261  by.o_rd.g_ong._is.d_.d_.etia_.thocia.easy_.aint._si.__cicaia
+  GP cycle [sent]                    shift -1  best    -36.0      passed   4/966  seg 11 page 34 conv 1 off 386  _the.s_.who._by.d._iF.ae_ngecoth_oe.x_.he.lea_f._th.tose
+  emirps [sent]                      shift +0  best    -28.3      passed  47/966  seg 15 page 63 conv 0 off 213  _it.ear.iuen.we.hia_n.on_.r.o_mar._jham.f_oe.o_w_lin.so_
+  emirps [sent]                      shift +1  best    -30.6      passed  42/966  seg  8 page 19 conv 2 off 266  t.but_.i_F.t_o.u_.do.ga_._ear.joel_.o_ppy_.caes._yea
+  emirps [sent]                      shift -1  best    -25.0      passed  48/966  seg 15 page 67 conv 1 off 224  oF.b_y._a.m_y._a.ey_e.en__uy._waef.mut.i_.o_sy._a
+  twin primes (lower) [sent]         shift +0  best    -16.0      passed  45/966  seg 15 page 67 conv 3 off 277  oF.th_e.it.i_u.s_.i_ll._dol_l.ob_i._so._a.su_a._i
+  twin primes (lower) [sent]         shift +1  best    -21.6      passed  57/966  seg  8 page 19 conv 1 off 355  i.ha_s.o_F._cng.br.c_._so.ruth.n_to.te_ms_.i_F.de_
+  twin primes (lower) [sent]         shift -1  best    -16.7      passed  52/966  seg  8 page 19 conv 4 off 108  th.cope._oF.is_._s.tea._in.o_n.cnge_.cl__ah._oF.w_e
+  sophie germain [sent]              shift +0  best    -14.8      passed  48/966  seg 15 page 55 conv 3 off 313  if.is_.f_lowd.said.mat_._be._sad.c_o.e_i._ot_h.my._dea_th
+  sophie germain [sent]              shift +1  best    -29.5      passed  44/966  seg  8 page 19 conv 3 off 150  a.ener.a_s.t_u.m_.s_.g_o.c_f.dh_a.u__ape.to_.x_i
+  sophie germain [sent]              shift -1  best    -18.9      passed  51/966  seg 14 page 52 conv 2 off 397  the_.haic.curs._a.sa__w.inc.nea__pp.s_._ii._i.on_.d
+  safe primes [sent]                 shift +0  best    -24.2      passed  50/966  seg  9 page 27 conv 4 off 328  m_r.i_.th_e.held.s_.nyan_s_.thie.a_.aelias.men_s._t._hya
+  safe primes [sent]                 shift +1  best    -24.2      passed  52/966  seg  9 page 27 conv 1 off 328  m_r.i_.th_e.held.s_.nyan_s_.thie.a_.aelias.men_s._t._hya
+  safe primes [sent]                 shift -1  best    -19.8      passed  45/966  seg  9 page 27 conv 3 off 93  a_.li_e.hi_s.tal.sh._a.ico_.loung.m_he.fl_ea.b_e.al_so_r
+  primes 3 mod 4 [sent]              shift +0  best    -22.9      passed  49/966  seg  9 page 27 conv 4 off 255  of.the_.fi_j.yng_._u.the.unc_.sume.t_en.ther_._ui.t_o_ocy
+  primes 3 mod 4 [sent]              shift +1  best    -22.9      passed  51/966  seg  9 page 27 conv 1 off 255  of.the_.fi_j.yng_._u.the.unc_.sume.t_en.ther_._ui.t_o_ocy
+  primes 3 mod 4 [sent]              shift -1  best    -24.4      passed  54/966  seg  8 page 19 conv 3 off 191  a.put_.o_F.as_.a_.p_.tn_.my_.ha_o._uo_li.o_F.x_i
+  primes 1 mod 4 [sent]              shift +0  best    -23.5      passed  48/966  seg 15 page 63 conv 5 off 96  _a.uous._be.e.Fi__g.opus_.d_iam.ecc_ouia.hath.s_.e_lia_s._iu
+  primes 1 mod 4 [sent]              shift +1  best    -23.5      passed  60/966  seg 15 page 63 conv 0 off 96  _a.uous._be.e.Fi__g.opus_.d_iam.ecc_ouia.hath.s_.e_lia_s._iu
+  primes 1 mod 4 [sent]              shift -1  best    -26.5      passed  54/966  seg 13 page 43 conv 5 off 105  a._he.u.at._ma.mon_._the.y_.th.legan_d_.yea.th_rad_ra
+  palindromic primes [sent]          shift +0  best    -26.6      passed  57/966  seg 15 page 56 conv 4 off 364  _the.be_.t_in._oF.foe_.w_oes_._i.u_els.lo_ad_.m_ug._my._in
+  palindromic primes [sent]          shift +1  best    -23.3      passed  57/966  seg 13 page 43 conv 3 off 66  i._the.i._a._mo.eme_.to_.to._i._lea_dgeac.s_t.s__narrea
+  palindromic primes [sent]          shift -1  best    -14.0      passed  67/966  seg 14 page 52 conv 2 off 281  d_e._was.wh_o._a._cai_.th_y.__from.co.w_e._y.ad_.i
+  composites [sent]                  shift +0  best    -20.4      passed  34/966  seg  8 page 19 conv 3 off 362  c.res_.o_F._the._l.e_.a_n.da_.te_l.yad_ed.i_F.o_f
+  composites [sent]                  shift +1  best    -16.5      passed  37/966  seg 15 page 67 conv 5 off 286  oF._in.i_.gian.be.g_lo.F_ley_.a_nt._ay.xu.a_ll.a_
+  composites [sent]                  shift -1  best    -18.2      passed  30/966  seg 15 page 67 conv 0 off 361  oF._in.i_.gian._s.oct_.F_et_ng._ent._ay.xu.a_ll.a_
+  semiprimes [sent]                  shift +0  best    -22.4      passed  62/966  seg 11 page 34 conv 0 off 266  _the.a_.of_.c_ng.a.F_F.rhee_ro_t.a_.o_.li_c._o.brng_
+  semiprimes [sent]                  shift +1  best    -27.3      passed  58/966  seg  9 page 27 conv 4 off 18  dong.a_.b_y.beuf._a.euitng__.jes.s_.ph_a.t_w_o._u.j_ang
+  semiprimes [sent]                  shift -1  best    -22.4      passed  53/966  seg 11 page 34 conv 5 off 266  _the.a_.of_.c_ng.a.F_F.rhee_ro_t.a_.o_.li_c._o.brng_
+  squarefree [sent]                  shift +0  best    -25.0      passed  48/966  seg 12 page 39 conv 2 off 283  _is.pp.a_.no_._oF._s_pic.x_u.as_.d_ia.comm_ao.ten.eth__weh
+  squarefree [sent]                  shift +1  best    -28.3      passed  46/966  seg 14 page 52 conv 0 off 231  t_o.d_ow.s_ex.the._Faedia.p_h.su_p_h._d.f_f.c_._to.s
+  squarefree [sent]                  shift -1  best    -24.5      passed  45/966  seg  9 page 28 conv 1 off 132  wre_cc.lycao.a.dear.po_.e_d._i.ux_o.owng_.thithe.so_r_d._o
+  pi digits b10 [sent]               shift +0  best    -21.5      passed  48/966  seg 14 page 52 conv 2 off 243  a_s.w_er.cas_.the.f__un.m_e.f_aulu.y_._pea.go.sei.a
+  pi digits b10 [sent]               shift +1  best    -19.9      passed  61/966  seg 14 page 52 conv 3 off 112  the_.e_go.bu_t.a_._euad.gip.a_uuia.f_.op_.my._he.f
+  pi digits b10 [sent]               shift -1  best    -20.9      passed  38/966  seg 15 page 67 conv 3 off 356  oF._of.a_.oh_.x_.yew_.fro_m_.muj_._be.u_.seate.i_
+  pi digits b29 [sent]               shift +0  best    -20.5      passed  63/966  seg 15 page 67 conv 1 off 354  oF.y_e.it.w_e._i.ru_b.utha_rb.iria_.how.s_.lxx_._s
+  pi digits b29 [sent]               shift +1  best    -17.1      passed  50/966  seg 15 page 67 conv 4 off 218  _a.her.in.b_y._m.n_aia._w_eir.on_e.sil._c.p_it._a
+  pi digits b29 [sent]               shift -1  best    -17.8      passed  58/966  seg  9 page 27 conv 0 off 56  our.st.aiah.tary._m.num_ers._yu.th_._Ful._thi_s.g_.bi_s
+  e digits b10 [sent]                shift +0  best    -24.3      passed  39/966  seg 13 page 43 conv 2 off 215  j.o_f.a._a.t_ea._boy.he_.we.do.awil_f_th._by.m_arclng_
+  e digits b10 [sent]                shift +1  best    -21.3      passed  52/966  seg  8 page 21 conv 5 off 313  bett_ng.i.o_.by_.ceada__.son.__wow.ab_a.pes_t.with.pdf.b_uy
+  e digits b10 [sent]                shift -1  best    -18.8      passed  39/966  seg  8 page 19 conv 2 off 47  s.x_ui.it_._the.l_.x_.cox._thng.cial_.dals_e.o_F.won
+  e digits b29 [sent]                shift +0  best    -16.2      passed  55/966  seg  8 page 19 conv 4 off 333  b._then.o_f.as_.c_.e_.u_i.or_.tim_._u_pon._aen.yet
+  e digits b29 [sent]                shift +1  best    -16.2      passed  53/966  seg  8 page 19 conv 1 off 333  b._then.o_f.as_.c_.e_.u_i.or_.tim_._u_pon._aen.yet
+  e digits b29 [sent]                shift -1  best    -30.0      passed  57/966  seg 13 page 44 conv 0 off 80  a_.occeed_.e_.head.d_oe.i_.bir_d_.d.ta_.i_.yst_.tele
+  phi digits b10 [sent]              shift +0  best    -26.1      passed  43/966  seg 14 page 52 conv 5 off 329  tar.th_is.a_ny._c.p_elF.pun._heane.l_._ct.d_.wha.b
+  phi digits b10 [sent]              shift +1  best    -26.1      passed  40/966  seg 14 page 52 conv 0 off 329  tar.th_is.a_ny._c.p_elF.pun._heane.l_._ct.d_.wha.b
+  phi digits b10 [sent]              shift -1  best    -27.5      passed  35/966  seg  9 page 28 conv 1 off 387  f_reed.gwen_.r.oF_._cp.seal.f_.eu_x._leap._song.e_thiaix.a_
+  phi digits b29 [sent]              shift +0  best    -22.9      passed  50/966  seg 15 page 67 conv 3 off 358  a_.her.i_.to_.i_.hum_.os_ir_.yes_.o_r._o.w_ox._i
+  phi digits b29 [sent]              shift +1  best    -27.8      passed  51/966  seg 15 page 67 conv 5 off 100  oF._the.l_.hoe_._e.men_.F_ith_.ab_h._it._c._ther.s_
+  phi digits b29 [sent]              shift -1  best    -24.2      passed  52/966  seg  8 page 19 conv 0 off 303  u.judg._so.cen.b_.r_._it.ff_.men_.the__rd.i_F.u_i
+  sqrt2 digits b10 [sent]            shift +0  best    -27.6      passed  38/966  seg 11 page 34 conv 0 off 190  a_s.a_.one._no.b.F_F.yowergnia_.b_.a_.m_ix._d.g_le
+  sqrt2 digits b10 [sent]            shift +1  best    -28.4      passed  34/966  seg  8 page 19 conv 5 off 111  c.abeth._oF.far._a.th_._bh._be.a_re.tip_p_.a_y.ul_
+  sqrt2 digits b10 [sent]            shift -1  best    -26.4      passed  56/966  seg 11 page 34 conv 3 off 86  maw.the.b_y._is.j.F_F.yago_n_al._p.a_.ohi_._a.sa_y
+  sqrt2 digits b29 [sent]            shift +0  best    -24.4      passed  64/966  seg  8 page 19 conv 2 off 65  a.de_d._oF.to_._c.p_.th_e.r_d.e_cc.bs__ol._to.pos
+  sqrt2 digits b29 [sent]            shift +1  best    -20.2      passed  59/966  seg  9 page 27 conv 5 off 143  n_o.the._up.F_ar.o_.esdell_.je_._a.the_w.braw_._i.p_lea
+  sqrt2 digits b29 [sent]            shift -1  best    -25.3      passed  56/966  seg  9 page 25 conv 3 off 221  res_.mies.a_.and_._mr.re_be.cc_.faes_uls.th_.launt.o.isob
+  sqrt3 digits b10 [sent]            shift +0  best    -17.3      passed  50/966  seg  9 page 27 conv 1 off 106  pythiu_s._de.i_.cune.ope_r._c.e_ls.aer_t._my._j.p_._but
+  sqrt3 digits b10 [sent]            shift +1  best    -22.9      passed  55/966  seg 15 page 67 conv 3 off 296  oF.cuae._i._the.n_.ter_.Fear_d_.tana.b_e.l_.n_et.r_
+  sqrt3 digits b10 [sent]            shift -1  best    -17.3      passed  40/966  seg  9 page 27 conv 4 off 106  pythiu_s._de.i_.cune.ope_r._c.e_ls.aer_t._my._j.p_._but
+  sqrt3 digits b29 [sent]            shift +0  best    -18.1      passed  43/966  seg  9 page 27 conv 1 off 278  hol_ely.st_._a.gen_.ba_d_.if.h_ath._noem.F_oe.i_.i_.e_ye
+  sqrt3 digits b29 [sent]            shift +1  best    -23.8      passed  47/966  seg 15 page 67 conv 0 off 120  a_._it.a_._the._j.nimo.enne__.a_sp.m_e.b_.ea_ch.du
+  sqrt3 digits b29 [sent]            shift -1  best    -18.1      passed  50/966  seg  9 page 27 conv 4 off 278  hol_ely.st_._a.gen_.ba_d_.if.h_ath._noem.F_oe.i_.i_.e_ye
+  sqrt5 digits b10 [sent]            shift +0  best    -22.0      passed  53/966  seg  9 page 27 conv 4 off 111  punihis.let.p_.n_ot.ceo__n._n.i_ts.iag_e.he_.w_._e.n_ot
+  sqrt5 digits b10 [sent]            shift +1  best    -22.0      passed  56/966  seg  9 page 27 conv 1 off 111  punihis.let.p_.n_ot.ceo__n._n.i_ts.iag_e.he_.w_._e.n_ot
+  sqrt5 digits b10 [sent]            shift -1  best    -16.2      passed  51/966  seg 14 page 48 conv 0 off 168  dil_y_._career.we_r.is_.ri_m.w_._s.ah_.c_.ea_se.i_.p
+  sqrt5 digits b29 [sent]            shift +0  best    -23.1      passed  60/966  seg 14 page 49 conv 0 off 11  i_._just._o.Fear.lay_.tu_.maech_rong_.a_s._a.o_n.e_.ogd
+  sqrt5 digits b29 [sent]            shift +1  best    -29.0      passed  60/966  seg  8 page 19 conv 0 off 43  e.then_.o_F.of_.i_.i_.l_a._bh._dry.ty__bi._ly._if
+  sqrt5 digits b29 [sent]            shift -1  best    -23.1      passed  48/966  seg 14 page 49 conv 5 off 11  i_._just._o.Fear.lay_.tu_.maech_rong_.a_s._a.o_n.e_.ogd
+  lp_text [sent]                     shift +0  best    -21.5      passed  56/966  seg 13 page 46 conv 1 off 2  of_.a_.then.ia_o.real.to_dly_.a.x_i.s_o.n_er._w_hore._b
+  lp_text [sent]                     shift +1  best    -21.5      passed  49/966  seg  8 page 19 conv 5 off 154  i._can.ofF._the.s_.a_.s_t.eoa_.c_hs.h_out_.o_F._tea
+  lp_text [sent]                     shift -1  best    -21.5      passed  60/966  seg 13 page 46 conv 4 off 2  of_.a_.then.ia_o.real.to_dly_.a.x_i.s_o.n_er._w_hore._b
+  lp_plain [sent]                    shift +0  best    -14.8      passed  45/966  seg  8 page 19 conv 1 off 190  i._sap.th_e.sin.my.o_._be.o_x.ueaux.pi_ts_.els._of
+  lp_plain [sent]                    shift +1  best    -21.5      passed  38/966  seg 13 page 46 conv 3 off 2  of_.a_.then.ia_o.real.to_dly_.a.x_i.s_o.n_er._w_hore._b
+  lp_plain [sent]                    shift -1  best    -14.8      passed  57/966  seg  8 page 19 conv 4 off 190  i._sap.th_e.sin.my.o_._be.o_x.ueaux.pi_ts_.els._of
+  lp_text_gp [sent]                  shift +0  best    -20.0      passed  52/966  seg  9 page 25 conv 4 off 327  Fia_n.then.is.h_om._he.w_oef.ale.l_af_ox.a_.xui__.i.ye_t
+  lp_text_gp [sent]                  shift +1  best    -20.0      passed  47/966  seg  9 page 25 conv 1 off 327  Fia_n.then.is.h_om._he.w_oef.ale.l_af_ox.a_.xui__.i.ye_t
+  lp_text_gp [sent]                  shift -1  best    -23.8      passed  46/966  seg 15 page 67 conv 5 off 346  _a.that.in._je.l_.h_am.F_ond_._hsng.at_._o.g_oeth.th_
+  lp_plain_gp [sent]                 shift +0  best    -13.6      passed  45/966  seg 11 page 34 conv 2 off 257  of_.the.x_l.for.a.F_F.foe_xalt_.he.a_.r_ead.f_.h_ao
+  lp_plain_gp [sent]                 shift +1  best    -27.8      passed  46/966  seg  8 page 19 conv 2 off 224  m.n_ot.o_F._the.e_.b_.sr_.d_oe.ca_r.lum_er.u_o.loi
+  lp_plain_gp [sent]                 shift -1  best    -22.2      passed  40/966  seg  7 page 16 conv 4 off 138  us_._in.ei_ghth._a.a_.ocr__aw.o_.c_._death.bea_re_.wng_.g_o
+  lp_text_gpsum [sent]               shift +0  best    -12.4      passed  61/966  seg 14 page 52 conv 2 off 120  _in.c_en.outs._a.th_y_.eag_.r_oams._p.i_s.the.deo_.a
+  lp_text_gpsum [sent]               shift +1  best    -16.0      passed  58/966  seg  8 page 19 conv 3 off 189  o.laid.is_.o_f.c_.a_._me._ye._ced.usa_tth._fF.to_
+  lp_text_gpsum [sent]               shift -1  best    -29.7      passed  56/966  seg  8 page 19 conv 5 off 258  e.ord_._oF._of._d.s_.at_.re_.c_yc.palae_s.t_u._wo
+  lp_plain_gpsum [sent]              shift +0  best    -16.3      passed  54/966  seg 14 page 52 conv 4 off 16  sin._lad.t_he._e.aF__F.hop.pius__._a.a_n.is.s_u.g
+  lp_plain_gpsum [sent]              shift +1  best    -16.3      passed  55/966  seg 14 page 52 conv 1 off 16  sin._lad.t_he._e.aF__F.hop.pius__._a.a_n.is.s_u.g
+  lp_plain_gpsum [sent]              shift -1  best    -15.9      passed  62/966  seg  9 page 27 conv 3 off 289  rufin_i.the_._p.m_el.te_rm.no.ri_g.cue_.dr_.s_._d.j_os
+  lp_hash_b29 [sent]                 shift +0  best    -16.4      passed  15/966  seg  9 page 27 conv 4 off 163  and_iamo.o_f.n_.h_ad.bu__t.p_.theol_.jir_.wot._a.j_.me_n
+  lp_hash_b29 [sent]                 shift +1  best    -16.4      passed  13/966  seg  9 page 27 conv 1 off 268  and_iamo.o_f.n_.h_ad.bu__t.p_.theol_.jir_.wot._a.j_.me_n
+  lp_hash_b29 [sent]                 shift -1  best    -24.9      passed  16/966  seg 15 page 55 conv 2 off 341  the.so_.lif__e.nued._gil._on.a_ul.th_y.r_ng.wr_ol._i.cn_os
+  lp_hash_b29r [sent]                shift +0  best    -14.5      passed  15/966  seg  9 page 28 conv 1 off 306  c_rown.high_.e.eos_._to.go_.c_.deal_.woof.p_eng.obe_d_._a
+  lp_hash_b29r [sent]                shift +1  best    -30.6      passed  18/966  seg  9 page 27 conv 2 off 315  admit_e.w_oe.a_._For.b__iat.t_.g_ap.t_un.t_o.h_.u_.ju_n
+  lp_hash_b29r [sent]                shift -1  best    -14.5      passed  16/966  seg  9 page 28 conv 4 off 96  c_rown.high_.e.eos_._to.go_.c_.deal_.woof.p_eng.obe_d_._a
+  lp_hash_bytes [sent]               shift +0  best    -48.5      passed   3/966  seg  9 page 27 conv 5 off 32  a_t._a.d_o.t_he._e.hiamf_o_.p_a.he._try._o_Ff.u_._goa
+  lp_hash_bytes [sent]               shift +1  best    -27.6      passed  10/966  seg  9 page 27 conv 4 off 157  eph._i.thy_.died.or.__manil.he_.b_.w_uo._suF_._b.bo_th
+  lp_hash_bytes [sent]               shift -1  best    -61.5      passed   4/966  seg 14 page 49 conv 0 off 50  a_.si_ts.g_.all._yeof.ra_.dgl_ian_use.t_r._d.g_a.a_._cp
+  inv3301 [sent]                     shift +0  best    -21.0      passed  39/966  seg  9 page 27 conv 3 off 83  _we.a_.t_o._wer._m.upraia_m.nah._th.s_ey._cond._l.ce_r
+  inv3301 [sent]                     shift +1  best    -21.0      passed  37/966  seg  9 page 27 conv 1 off 358  _we.a_.t_o._wer._m.upraia_m.nah._th.s_ey._cond._l.ce_r
+  inv3301 [sent]                     shift -1  best    -24.7      passed  43/966  seg  9 page 28 conv 4 off 274  emor_n.pil_s.c.the_._so.han.i_._six.u_iu._blng.__capn._d
+  inv1033 [sent]                     shift +0  best    -27.7      passed  38/966  seg 15 page 67 conv 3 off 185  as.t_o._s.i_n.no._jath._wat_s.lun_.o_h.b_.bner.s_
+  inv1033 [sent]                     shift +1  best    -20.6      passed  47/966  seg  8 page 19 conv 4 off 198  a.gu_n.hath.the_.yea.mr.earth._oh.fae_d.fr_ania._cng.t_h
+  inv1033 [sent]                     shift -1  best    -13.5      passed  47/966  seg 15 page 67 conv 2 off 340  oF.i_n.a_.mr_.a_.s_ix.Fe_e_l.mur_._if._s.u_et.en
+  pi29 [sent]                        shift +0  best    -20.5      passed  63/966  seg 15 page 67 conv 1 off 353  oF.y_e.it.w_e._i.ru_b.utha_rb.iria_.how.s_.lxx_._s
+  pi29 [sent]                        shift +1  best    -17.1      passed  50/966  seg 15 page 67 conv 4 off 217  _a.her.in.b_y._m.n_aia._w_eir.on_e.sil._c.p_it._a
+  pi29 [sent]                        shift -1  best    -17.8      passed  58/966  seg  9 page 27 conv 0 off 55  our.st.aiah.tary._m.num_ers._yu.th_._Ful._thi_s.g_.bi_s
+  e29 [sent]                         shift +0  best    -16.2      passed  55/966  seg  8 page 19 conv 4 off 332  b._then.o_f.as_.c_.e_.u_i.or_.tim_._u_pon._aen.yet
+  e29 [sent]                         shift +1  best    -16.2      passed  53/966  seg  8 page 19 conv 1 off 332  b._then.o_f.as_.c_.e_.u_i.or_.tim_._u_pon._aen.yet
+  e29 [sent]                         shift -1  best    -30.0      passed  57/966  seg 13 page 44 conv 0 off 79  a_.occeed_.e_.head.d_oe.i_.bir_d_.d.ta_.i_.yst_.tele
+  gfib_pstep_cyc [sent]              shift +0  best    -17.4      passed  61/966  seg 15 page 67 conv 4 off 31  oF._the.a_.sex._d.gal_.Fool_m.ues_.j_o.a_.cr_o._th
+  gfib_pstep_cyc [sent]              shift +1  best    -17.4      passed  61/966  seg 15 page 67 conv 1 off 31  oF._the.a_.sex._d.gal_.Fool_m.ues_.j_o.a_.cr_o._th
+  gfib_pstep_cyc [sent]              shift -1  best    -24.5      passed  64/966  seg  9 page 27 conv 3 off 345  ears._th.sus.euel.c_.op__ena.a_m._u.floet.do_et.ea_.mish
+  gfib_pstep_mod29 [sent]            shift +0  best    -14.9      passed  45/966  seg 11 page 31 conv 5 off 78  buil._till.we_.oc_t.n_o._law.d_p.y_ea.th_e.j._u.on__ly
+  gfib_pstep_mod29 [sent]            shift +1  best    -14.9      passed  56/966  seg 11 page 31 conv 0 off 78  buil._till.we_.oc_t.n_o._law.d_p.y_ea.th_e.j._u.on__ly
+  gfib_pstep_mod29 [sent]            shift -1  best    -17.9      passed  41/966  seg 15 page 67 conv 1 off 248  or.th_e.ll.by_._c.mu_n.Fe_ddo._pig.o_f.m_._all._p
+  gfib_blocks [sent]                 shift +0  best    -22.8      passed  48/966  seg  8 page 19 conv 3 off 255  a.mere.b_e._thy.a_.p_.tau._in._bay.e_d_oth._mr._op
+  gfib_blocks [sent]                 shift +1  best    -27.0      passed  45/966  seg 15 page 67 conv 0 off 201  a_.o_r.a_.see._j.dan_.Fo_rn_._dir.it_.p_.tae_l.pp
+  gfib_blocks [sent]                 shift -1  best    -24.9      passed  40/966  seg 12 page 39 conv 3 off 243  lag.the.by.we_._oF.mo_ue_.on_.ax_.ep_.tyr_s_t._eat._shio_ns
+  gfib_blocks_cells [sent]           shift +0  best    -18.8      passed  61/966  seg  8 page 19 conv 5 off 293  a._sam.o_F.o_n.a_.m_.u_t.ixth._lie.shau_g.as_.i_f
+  gfib_blocks_cells [sent]           shift +1  best    -18.8      passed  56/966  seg  8 page 19 conv 0 off 293  a._sam.o_F.o_n.a_.m_.u_t.ixth._lie.shau_g.as_.i_f
+  gfib_blocks_cells [sent]           shift -1  best    -19.0      passed  52/966  seg 14 page 52 conv 5 off 57  ary.gong_.with_._a.goe_st._in.u_ng_o.o_._so._m._mr.r
+  lp_sha_hash_chain [sent]           shift +0  best    -26.1      passed  55/966  seg  8 page 19 conv 1 off 188  p.sh_e.o_F.be_.p_.p_._li.ld_.er_a.g__rim._he.lam
+  lp_sha_hash_chain [sent]           shift +1  best    -27.0      passed  44/966  seg  8 page 19 conv 1 off 254  s.it_s.o_F.s_o.s_.b_.in_.alg.ep_i.i_thalf.b_l.ye_
+  lp_sha_hash_chain [sent]           shift -1  best    -23.5      passed  64/966  seg 15 page 63 conv 2 off 34  a_.not_.p_s.a.i_deat.i_gin._syn._em_ply._oea._l.misaph._it
+  lp_sha_hash_chain_rej [sent]       shift +0  best    -18.1      passed  59/966  seg 15 page 58 conv 4 off 310  doe_s.made.w_oo._so.b_i.o_F.a_._i.m__axs._b.th_e.c_u_etor
+  lp_sha_hash_chain_rej [sent]       shift +1  best    -18.1      passed  55/966  seg 15 page 58 conv 1 off 310  doe_s.made.w_oo._so.b_i.o_F.a_._i.m__axs._b.th_e.c_u_etor
+  lp_sha_hash_chain_rej [sent]       shift -1  best    -20.7      passed  62/966  seg  8 page 19 conv 1 off 258  u.out_._iF.the_._a.an.i_n.mr_._engo.the__l.f_F.i_t
+  lp_sha_hash_ctr [sent]             shift +0  best    -21.4      passed  47/966  seg 15 page 63 conv 1 off 387  so_und.o_f._the._thng._t_imb._wi_th.o_F.d_emy_._p_le.go_._s.
+  lp_sha_hash_ctr [sent]             shift +1  best    -26.4      passed  55/966  seg 13 page 46 conv 3 off 388  thin._i.o_f._we._to.cy_ria_s.h._ho.et_.enj_.en_ien_._a
+  lp_sha_hash_ctr [sent]             shift -1  best    -21.4      passed  49/966  seg 15 page 63 conv 4 off 387  so_und.o_f._the._thng._t_imb._wi_th.o_F.d_emy_._p_le.go_._s.
+  lp_sha_hash_ctr_rej [sent]         shift +0  best    -27.1      passed  52/966  seg  9 page 27 conv 4 off 139  be_.a_.of_.y_ear._e._occyeng._me.s_.m_ad.sas__.sea.n_um
+  lp_sha_hash_ctr_rej [sent]         shift +1  best    -26.5      passed  62/966  seg  8 page 19 conv 2 off 64  m.the_y._oF.mic._th.d_.sc_.bias.on_a.d_ye_d._cng.t_o
+  lp_sha_hash_ctr_rej [sent]         shift -1  best    -33.3      passed  46/966  seg 15 page 67 conv 4 off 175  st.a_s._a.gong.m_.ob_s._ac_ad._ccc._doe.s_.t_eac._a
+  lp_sha_hex_chain [sent]            shift +0  best    -17.9      passed  54/966  seg  8 page 19 conv 5 off 259  b.un_d._oF.to_.d_.d_.t_o.u_s._that._dur_n.i_F._ex
+  lp_sha_hex_chain [sent]            shift +1  best     -8.8      passed  52/966  seg  9 page 27 conv 3 off 107  b_e.o_.und.o_ut.l_.meme_ria._be._a.ear_s.sob_s.so.yet_
+  lp_sha_hex_chain [sent]            shift -1  best    -22.6      passed  59/966  seg 15 page 67 conv 5 off 109  oF.i_s.i_.get._l.jo_t.wa_nng_.o_lc.sus.c_.u_na.a_
+  lp_sha_hex_chain_rej [sent]        shift +0  best    -27.9      passed  57/966  seg  8 page 19 conv 3 off 205  a.he_r.c_h._is.m_.w_.eye.p_u.tang_.ba_pt_._oF.c_e
+  lp_sha_hex_chain_rej [sent]        shift +1  best    -24.3      passed  53/966  seg 14 page 52 conv 2 off 38  ere._uow.th_at._i._f_at._he.fung__e._d.foe_._a.the_.m
+  lp_sha_hex_chain_rej [sent]        shift -1  best    -32.3      passed  63/966  seg 15 page 67 conv 0 off 94  if.th_e.dr._is._a._lhi.nep_t_._snea._sc._a._dal._m
+  lp_sha_hex_ctr [sent]              shift +0  best    -13.6      passed  52/966  seg 14 page 52 conv 2 off 321  lib._not.wall.n_._Flux._go.geniar_.n_.in_._m.a_b.t
+  lp_sha_hex_ctr [sent]              shift +1  best    -25.6      passed  50/966  seg  9 page 27 conv 5 off 185  eue.the._to.aedd_._j.s_ereec._at.i_._Few.p__ra._a._meth
+  lp_sha_hex_ctr [sent]              shift -1  best    -23.4      passed  47/966  seg  8 page 19 conv 4 off 54  p.uil_.way._of._j.c_.ch_.c_h.lo_w.si__ru.o_F._it
+  lp_sha_hex_ctr_rej [sent]          shift +0  best    -18.5      passed  54/966  seg 15 page 67 conv 2 off 221  oF.was._r.hod.a_.his_._diss_.er_l._be._c.eo_c._a
+  lp_sha_hex_ctr_rej [sent]          shift +1  best    -24.6      passed  55/966  seg 15 page 67 conv 0 off 381  oF.b_e.l_.c_c.e_.c_ey.Fel__l.dhy_._re.a_.i_ts._o
+  lp_sha_hex_ctr_rej [sent]          shift -1  best    -23.4      passed  50/966  seg  8 page 19 conv 4 off 50  p.uil_.way._of._j.c_.ch_.c_h.lo_w.si__ru.o_F._it
+  lp_sha_b60_chain [sent]            shift +0  best    -22.9      passed  56/966  seg 15 page 67 conv 0 off 11  oF.o_f.i_.o_h._s._nye.hen_dt.wat_.b_y.a_.s_ec.m_
+  lp_sha_b60_chain [sent]            shift +1  best    -22.1      passed  57/966  seg 14 page 52 conv 4 off 172  d_o.sort.b_ag.a_._Fren._sng._can_oe.p_.m_y._s.ss_.y
+  lp_sha_b60_chain [sent]            shift -1  best    -22.9      passed  54/966  seg 15 page 67 conv 5 off 11  oF.o_f.i_.o_h._s._nye.hen_dt.wat_.b_y.a_.s_ec.m_
+  lp_sha_b60_chain_rej [sent]        shift +0  best    -25.2      passed  58/966  seg 14 page 52 conv 2 off 324  he_.hi_m.p_et.he._dane.l_e.eyg__ia.s_.d_e.p_.a_t.u
+  lp_sha_b60_chain_rej [sent]        shift +1  best    -17.1      passed  53/966  seg  8 page 19 conv 5 off 190  i.c_ol._oF._as._t.in.jap.n_o.bo_th.m_ald_.err.m_e
+  lp_sha_b60_chain_rej [sent]        shift -1  best    -14.9      passed  53/966  seg 13 page 46 conv 1 off 101  son.a_._by.t_o.phy._fran_c.w._thng._eat.e_gy.antheo__n._c
+  lp_sha_b60_ctr [sent]              shift +0  best    -19.4      passed  57/966  seg  9 page 27 conv 4 off 348  h_e.ii.b_e.o_wn._a.for__thy.d_e._o.cuae_.s_e_c._e.e_sc
+  lp_sha_b60_ctr [sent]              shift +1  best    -19.4      passed  64/966  seg  9 page 27 conv 1 off 348  h_e.ii.b_e.o_wn._a.for__thy.d_e._o.cuae_.s_e_c._e.e_sc
+  lp_sha_b60_ctr [sent]              shift -1  best    -24.9      passed  53/966  seg  8 page 19 conv 4 off 380  m.juli.o_F._by._b.p_.th_e.do_._mith.c_hry_._mr._ui
+  lp_sha_b60_ctr_rej [sent]          shift +0  best    -25.0      passed  59/966  seg 15 page 67 conv 5 off 129  by._do._b.but.e_.sow_.F_aceth.j_gs._the.j_.ai_d.l_
+  lp_sha_b60_ctr_rej [sent]          shift +1  best    -20.0      passed  58/966  seg  9 page 27 conv 3 off 344  _of.a_._or.F_ar.d_.newcous.sam.pp._dial.ye__s.ear.d_yc
+  lp_sha_b60_ctr_rej [sent]          shift -1  best    -22.9      passed  55/966  seg 15 page 67 conv 0 off 0  a_._so.of.th_e._s.s_ab.ch__ang._lit._oc.a_.fe_m._a
+
+top 10 by score:
+      -7.1  p_n+p_n+1 [sent] shift 28 conv 0 off 203
+      -7.5  p_n*p_n+1 [sent] shift 0 conv 3 off 47
+      -8.8  lp_sha_hex_chain [sent] shift 1 conv 3 off 107
+     -12.4  lp_text_gpsum [sent] shift 0 conv 2 off 120
+     -12.7  RANDOM control 2 [sent] shift 28 conv 0 off 275
+     -13.5  inv1033 [sent] shift 28 conv 2 off 340
+     -13.5  n-phi(n) [sent] shift 0 conv 3 off 276
+     -13.6  lp_sha_hex_ctr [sent] shift 0 conv 2 off 321
+     -13.6  lp_plain_gp [sent] shift 0 conv 2 off 257
+     -13.8  n*p_n [sent] shift 0 conv 3 off 169

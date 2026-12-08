@@ -1,0 +1,12 @@
+== block 5
+  len r1                       -0.0082   -0.0355  0.0174   +1.6
+  final-word len excess        -0.2033    0.0593  0.1847   -1.4
+  sum z^2 = 15.6
+== block 20
+  len r1                       -0.0082   -0.0029  0.0163   -0.3
+  final-word len excess        -0.2033   -0.0196  0.1921   -1.0
+  sum z^2 = 12.0
+== block 50
+  len r1                       -0.0082    0.0016  0.0196   -0.5
+  final-word len excess        -0.2033    0.0057  0.1768   -1.2
+  sum z^2 = 13.4

@@ -1,0 +1,39 @@
+
+== UNSOLVED
+  (1) lag 5: 102 hits / 2073 pairs, chance 71.5, excess +30.5 (sd 8.5); lag 6: 77 / 1267, chance 43.7, excess +33.3 (sd 6.6); total excess 64
+  (2) excess by distance of the echo rune from the word end:  0: +20.1 (z +3.0)  1: +25.2 (z +4.6)  2: +6.0 (z +1.4)  3: +3.2 (z +1.0)  4: +7.6 (z +3.3)  5: +0.3 (z +0.2)
+      excess by index from the word start:                5: +7.2 (z +1.4)  6: +20.8 (z +3.4)  7: +12.6 (z +2.6)  8: +9.5 (z +2.7)  9: +5.8 (z +2.2)  10: +5.3 (z +2.8)  11: +2.3 (z +1.8)
+  (3) doublets of echo runes with neighbours: 4 / 358 = 0.0112; same positions, non-hit pairs: 54 / 6322 = 0.0085; chance 1/29 = 0.0345
+  (4) words >= 6 runes: share of 7-8-rune words among words with a hit 0.407 (n 145), without 0.475 (n 661)
+
+== PLANT: echo-made share of fillers 0.00, inserted BEFORE the doublet step (one replicate shown)
+  (1) lag 5: 53 hits / 1805 pairs, chance 62.2, excess -9.2 (sd 7.9); lag 6: 34 / 1112, chance 38.3, excess -4.3 (sd 6.2); total excess -14
+  (2) excess by distance of the echo rune from the word end:  0: -2.1 (z -0.3)  1: -10.0 (z -2.0)  2: +1.5 (z +0.4)  3: +0.6 (z +0.2)  4: -2.4 (z -1.1)  5: -1.6 (z -1.0)
+      excess by index from the word start:                5: -3.9 (z -0.8)  6: -4.4 (z -0.8)  7: +4.5 (z +1.0)  8: -5.4 (z -1.5)  9: -3.3 (z -1.2)  10: -0.5 (z -0.3)  11: -1.7 (z -1.3)
+  (3) doublets of echo runes with neighbours: 1 / 174 = 0.0057; same positions, non-hit pairs: 16 / 5660 = 0.0028; chance 1/29 = 0.0345
+  (4) words >= 6 runes: share of 7-8-rune words among words with a hit 0.329 (n 79), without 0.358 (n 614)
+  mean of 30 replicates: total excess 1.0; echo-rune doublet rate 0.0059 vs control 0.0070
+
+== PLANT: echo-made share of fillers 0.15, inserted BEFORE the doublet step (one replicate shown)
+  (1) lag 5: 65 hits / 1798 pairs, chance 62.0, excess +3.0 (sd 7.9); lag 6: 58 / 1118, chance 38.6, excess +19.4 (sd 6.2); total excess 22
+  (2) excess by distance of the echo rune from the word end:  0: +16.1 (z +2.6)  1: +10.2 (z +2.0)  2: -2.7 (z -0.7)  3: -4.0 (z -1.3)  4: +1.7 (z +0.7)  5: -1.4 (z -0.9)
+      excess by index from the word start:                5: +0.6 (z +0.1)  6: +3.1 (z +0.6)  7: +2.3 (z +0.5)  8: +6.4 (z +1.8)  9: +3.7 (z +1.4)  10: +3.6 (z +2.0)  11: +0.6 (z +0.5)
+  (3) doublets of echo runes with neighbours: 0 / 246 = 0.0000; same positions, non-hit pairs: 28 / 5586 = 0.0050; chance 1/29 = 0.0345
+  (4) words >= 6 runes: share of 7-8-rune words among words with a hit 0.352 (n 105), without 0.397 (n 575)
+  mean of 30 replicates: total excess 38.1; echo-rune doublet rate 0.0068 vs control 0.0066
+
+== PLANT: echo-made share of fillers 0.15, inserted AFTER the doublet step (one replicate shown)
+  (1) lag 5: 85 hits / 1789 pairs, chance 61.7, excess +23.3 (sd 7.9); lag 6: 45 / 1103, chance 38.0, excess +7.0 (sd 6.2); total excess 30
+  (2) excess by distance of the echo rune from the word end:  0: +26.3 (z +4.3)  1: +5.8 (z +1.2)  2: -2.6 (z -0.6)  3: +2.9 (z +0.9)  4: -2.2 (z -1.0)  5: -0.4 (z -0.3)
+      excess by index from the word start:                5: +9.3 (z +2.0)  6: +4.9 (z +0.9)  7: +0.7 (z +0.2)  8: +7.2 (z +2.0)  9: +6.7 (z +2.5)  10: +0.8 (z +0.5)  11: +0.4 (z +0.3)
+  (3) doublets of echo runes with neighbours: 2 / 260 = 0.0077; same positions, non-hit pairs: 28 / 5524 = 0.0051; chance 1/29 = 0.0345
+  (4) words >= 6 runes: share of 7-8-rune words among words with a hit 0.333 (n 117), without 0.373 (n 569)
+  mean of 30 replicates: total excess 40.7; echo-rune doublet rate 0.0151 vs control 0.0066
+
+== PLANT: echo-made share of fillers 0.30, inserted AFTER the doublet step (one replicate shown)
+  (1) lag 5: 122 hits / 1825 pairs, chance 62.9, excess +59.1 (sd 7.9); lag 6: 66 / 1135, chance 39.1, excess +26.9 (sd 6.3); total excess 86
+  (2) excess by distance of the echo rune from the word end:  0: +46.7 (z +7.6)  1: +37.1 (z +7.4)  2: +0.0 (z +0.0)  3: +0.6 (z +0.2)  4: +0.6 (z +0.2)  5: -1.3 (z -0.9)
+      excess by index from the word start:                5: +27.2 (z +5.7)  6: +24.0 (z +4.4)  7: +6.2 (z +1.4)  8: +10.9 (z +3.1)  9: +9.3 (z +3.4)  10: +4.8 (z +2.8)  11: +1.6 (z +1.3)
+  (3) doublets of echo runes with neighbours: 7 / 376 = 0.0186; same positions, non-hit pairs: 34 / 5544 = 0.0061; chance 1/29 = 0.0345
+  (4) words >= 6 runes: share of 7-8-rune words among words with a hit 0.361 (n 166), without 0.380 (n 524)
+  mean of 30 replicates: total excess 90.3; echo-rune doublet rate 0.0194 vs control 0.0076

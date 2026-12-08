@@ -1,0 +1,90 @@
+2926 unsolved words in 8 segments
+streams ready
+plant C1 b+V(c-1)                true base 777: best  +76.5 at base 777  an.larger.them.truth.of.is.the.held.the.the.agreement.the
+plant C3 b+cum V(c)              true base 777: best  +57.5 at base 777  by.can.all.play.that.in.himself.mother.shall.at.hacc.cey
+plant P1b b+V(p-1)               true base 777: best +114.9 at base 777  infinitely.little.of.mental.this.humorously.not.store.toward.great.it.their
+plant P2 seed,u,V(p-1)+V(p-2)    true base 777: best  +60.3 at base 271  this.to.grasped.for.come.and.subtle.a.reactian.us.in.poor
+plant P3 b+cum V(p)              true base 777: best +112.5 at base 777  all.asced.appropriate.could.always.the.and.what.of.of.ancient.of
+9 streams x 9 drivers x 20 value functions x bases/seeds 0..2999 x 6 conventions x 8 windows of 12 words
+  primes          C1 b+V(c-1)              best   -78.5     passed       43  index sum seg 15 conv 2 b 1262
+  primes          C2 b+V(c-1)+V(c-2)       best   -72.6     passed       42  index sum seg 15 conv 3 b 2748
+  primes          C3 b+cum V(c)            best   -78.3     passed       36  GP x rev-index seg 9 conv 1 b 2950
+  primes          C4 b+V(c own)            best   -72.5     passed       42  base-29 number seg 15 conv 2 b 2001
+  primes          P1 seed,V(p-1)           best   -45.4     passed       27  GP prod mod 1033 seg 9 conv 1 seed 2075
+  primes          P1b b+V(p-1)             best   -45.3     passed       78  sum GP^2 seg 9 conv 5 seed 803
+  primes          P2 seed,u,V(p-1)+V(p-2)  best    -8.8     passed    24302  sum GP^2 seg 14 conv 2 seed 79
+  primes          P2b b+V(p-1)+V(p-2)      best   -29.1     passed       62  sigma(GP sum) seg 14 conv 4 seed 1839
+  primes          P3 b+cum V(p)            best   -26.7     passed       62  sum GP^2 seg 14 conv 5 seed 943
+  totient         C1 b+V(c-1)              best   -81.8     passed       42  sigma(GP sum) seg 11 conv 1 b 2831
+  totient         C2 b+V(c-1)+V(c-2)       best   -60.0     passed       35  index sum seg 15 conv 0 b 555
+  totient         C3 b+cum V(c)            best   -78.3     passed       37  GP x rev-index seg 9 conv 4 b 2950
+  totient         C4 b+V(c own)            best   -73.6     passed       41  GP prod mod 3301 seg 15 conv 1 b 1666
+  totient         P1 seed,V(p-1)           best   -45.4     passed       63  GP prod mod 1033 seg 9 conv 4 seed 339
+  totient         P1b b+V(p-1)             best   -37.1     passed       63  pi(GP sum) seg 9 conv 3 seed 1771
+  totient         P2 seed,u,V(p-1)+V(p-2)  best   -11.4     passed    21861  GP sum seg 14 conv 0 seed 1696
+  totient         P2b b+V(p-1)+V(p-2)      best   -38.6     passed       69  GP sum seg 15 conv 5 seed 886
+  totient         P3 b+cum V(p)            best   -40.9     passed       64  base-29 number seg 9 conv 3 seed 2956
+  phi_n           C1 b+V(c-1)              best   -62.7     passed       42  digit reversal seg 15 conv 3 b 1124
+  phi_n           C2 b+V(c-1)+V(c-2)       best   -72.8     passed       43  digit sum seg 11 conv 0 b 811
+  phi_n           C3 b+cum V(c)            best   -51.3     passed       41  sum GP^2 seg 9 conv 3 b 569
+  phi_n           C4 b+V(c own)            best   -47.4     passed       39  pos-weighted seg 15 conv 2 b 2340
+  phi_n           P1 seed,V(p-1)           best   -49.0     passed       25  GP prod mod 1033 seg 9 conv 1 seed 2447
+  phi_n           P1b b+V(p-1)             best   -26.3     passed       76  GP sum seg 14 conv 2 seed 2859
+  phi_n           P2 seed,u,V(p-1)+V(p-2)  best    -6.5     passed    24013  sum GP^2 seg 14 conv 1 seed 1908
+  phi_n           P2b b+V(p-1)+V(p-2)      best   -30.2     passed       88  sum GP^2 seg 14 conv 0 seed 386
+  phi_n           P3 b+cum V(p)            best    -8.1     passed       79  GP x rev-index seg 14 conv 1 seed 320
+  sigma_n         C1 b+V(c-1)              best   -63.6     passed       42  sum GP^2 seg 9 conv 5 b 2032
+  sigma_n         C2 b+V(c-1)+V(c-2)       best   -27.0     passed       32  len x GP sum seg 14 conv 4 b 2278
+  sigma_n         C3 b+cum V(c)            best   -58.8     passed       36  digit sum seg 15 conv 0 b 1969
+  sigma_n         C4 b+V(c own)            best   -86.4     passed       39  GP x rev-index seg 12 conv 5 b 1694
+  sigma_n         P1 seed,V(p-1)           best   -46.3     passed       69  Atbash GP sum seg 9 conv 3 seed 2438
+  sigma_n         P1b b+V(p-1)             best   -24.6     passed       66  len x GP sum seg 14 conv 0 seed 2935
+  sigma_n         P2 seed,u,V(p-1)+V(p-2)  best    -8.3     passed    24672  (index+1) sum seg 14 conv 4 seed 744
+  sigma_n         P2b b+V(p-1)+V(p-2)      best   -17.1     passed       60  A1Z26 letters seg 14 conv 2 seed 2598
+  sigma_n         P3 b+cum V(p)            best   -22.6     passed       65  |alt sum| seg 14 conv 1 seed 2814
+  emirp           C1 b+V(c-1)              best   -75.4     passed       44  len x GP sum seg 9 conv 1 b 2319
+  emirp           C2 b+V(c-1)+V(c-2)       best   -58.8     passed       45  GP x rev-index seg 15 conv 0 b 2294
+  emirp           C3 b+cum V(c)            best   -26.1     passed       33  digit reversal seg 14 conv 1 b 1612
+  emirp           C4 b+V(c own)            best   -79.8     passed       41  sigma(GP sum) seg 9 conv 0 b 2958
+  emirp           P1 seed,V(p-1)           best   -38.5     passed       37  len x GP sum seg 15 conv 1 seed 2119
+  emirp           P1b b+V(p-1)             best   -44.4     passed       70  pos-weighted seg 9 conv 0 seed 1265
+  emirp           P2 seed,u,V(p-1)+V(p-2)  best    -9.8     passed    24021  GP x rev-index seg 14 conv 2 seed 2141
+  emirp           P2b b+V(p-1)+V(p-2)      best   -33.1     passed       81  sum GP^2 seg 9 conv 0 seed 313
+  emirp           P3 b+cum V(p)            best   -18.8     passed       70  (index+1) sum seg 14 conv 2 seed 871
+  prime_cumsum    C1 b+V(c-1)              best   -74.8     passed       48  pos-weighted seg 9 conv 2 b 704
+  prime_cumsum    C2 b+V(c-1)+V(c-2)       best   -70.2     passed       52  index sum seg 15 conv 5 b 1932
+  prime_cumsum    C3 b+cum V(c)            best   -70.3     passed       49  prime(GP sum) seg 9 conv 2 b 37
+  prime_cumsum    C4 b+V(c own)            best   -32.0     passed       39  GP prod mod 3301 seg 14 conv 3 b 477
+  prime_cumsum    P1 seed,V(p-1)           best   -41.7     passed       82  GP prod mod 1033 seg 9 conv 1 seed 2321
+  prime_cumsum    P1b b+V(p-1)             best   -44.2     passed       70  digit sum seg 15 conv 0 seed 1393
+  prime_cumsum    P2 seed,u,V(p-1)+V(p-2)  best   -12.0     passed    31267  GP prod mod 1033 seg 14 conv 2 seed 2287
+  prime_cumsum    P2b b+V(p-1)+V(p-2)      best   -15.4     passed       75  index sum seg 14 conv 4 seed 2
+  prime_cumsum    P3 b+cum V(p)            best   -23.1     passed       79  GP x rev-index seg 14 conv 1 seed 874
+  pi29            C1 b+V(c-1)              best   -71.6     passed       45  prime(GP sum) seg 15 conv 4 b 2544
+  pi29            C2 b+V(c-1)+V(c-2)       best   -66.5     passed       45  index sum seg 15 conv 4 b 1588
+  pi29            C3 b+cum V(c)            best   -53.9     passed       35  (index+1) sum seg 9 conv 5 b 1726
+  pi29            C4 b+V(c own)            best   -62.4     passed       36  sum GP^2 seg 15 conv 0 b 2628
+  pi29            P1 seed,V(p-1)           best   -47.2     passed       23  prime(GP sum) seg 9 conv 0 seed 2070
+  pi29            P1b b+V(p-1)             best   -28.4     passed       68  prime(GP sum) seg 9 conv 2 seed 2634
+  pi29            P2 seed,u,V(p-1)+V(p-2)  best    -6.8     passed    23631  GP x rev-index seg 14 conv 5 seed 501
+  pi29            P2b b+V(p-1)+V(p-2)      best   -41.2     passed       79  GP prod mod 3301 seg 15 conv 4 seed 2975
+  pi29            P3 b+cum V(p)            best   -38.1     passed       62  sum GP^2 seg 9 conv 4 seed 2699
+  e29             C1 b+V(c-1)              best   -73.5     passed       40  prime(GP sum) seg 11 conv 5 b 2389
+  e29             C2 b+V(c-1)+V(c-2)       best   -88.4     passed       25  GP sum seg 12 conv 5 b 658
+  e29             C3 b+cum V(c)            best   -24.2     passed       38  Atbash GP sum seg 14 conv 2 b 1321
+  e29             C4 b+V(c own)            best   -48.1     passed       35  GP x rev-index seg 15 conv 0 b 1571
+  e29             P1 seed,V(p-1)           best   -51.9     passed       18  GP x rev-index seg 9 conv 2 seed 222
+  e29             P1b b+V(p-1)             best   -45.8     passed       59  GP prod mod 3301 seg 9 conv 3 seed 180
+  e29             P2 seed,u,V(p-1)+V(p-2)  best    -6.9     passed    19924  prime(GP sum) seg 14 conv 3 seed 940
+  e29             P2b b+V(p-1)+V(p-2)      best   -30.2     passed       72  GP sum seg 14 conv 5 seed 2199
+  e29             P3 b+cum V(p)            best   -47.9     passed       58  GP prod mod 1033 seg 15 conv 1 seed 1944
+  RANDOM control  C1 b+V(c-1)              best   -50.8     passed       35  Atbash GP sum seg 14 conv 4 b 1149
+  RANDOM control  C2 b+V(c-1)+V(c-2)       best   -60.1     passed       46  sum GP^2 seg 14 conv 3 b 817
+  RANDOM control  C3 b+cum V(c)            best   -39.2     passed       33  GP x rev-index seg 14 conv 3 b 1684
+  RANDOM control  C4 b+V(c own)            best   -55.5     passed       30  digit sum seg 14 conv 5 b 131
+  RANDOM control  P1 seed,V(p-1)           best   -41.6     passed      364  |alt sum| seg 7 conv 3 seed 2804
+  RANDOM control  P1b b+V(p-1)             best   -45.5     passed       66  sum GP^2 seg 15 conv 0 seed 2175
+  RANDOM control  P2 seed,u,V(p-1)+V(p-2)  best    -4.9     passed    23233  sum GP^2 seg 15 conv 4 seed 693
+  RANDOM control  P2b b+V(p-1)+V(p-2)      best   -43.3     passed       59  sum GP^2 seg 15 conv 4 seed 3
+  RANDOM control  P3 b+cum V(p)            best   -30.1     passed       65  GP sum seg 14 conv 4 seed 78
+done

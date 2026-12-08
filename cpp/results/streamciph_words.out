@@ -1,0 +1,14 @@
+454596 passphrases x 6 ciphers x 2 byte maps
+plant (ChaCha20 sha256("Sharing"), reject map, conv 0): top = "Sharing" ChaCha20 sha256 map 1 conv 0 s1 -3.147 (2nd -3.441) FOUND
+
+null (random passphrases) best stage-1 -3.457; real top 10 by stage 1, re-read by stage 2 (English ~ -2.3, salad ~ -3.4):
+  s1 -3.470 s2 -3.490  RC4 raw            map 0 conv 3  "Desirest"  ooawtmcx.jiiangp.eobji.pnge.phw.oegenonygngcn.eamimc.idthp.i
+  s1 -3.472 s2 -3.481  RC4 sha256         map 0 conv 2  "58868"  muuijegw.eaerpa.ofsh.foeb.ulx.sph_ilobggf.pbngung.jopa.m_y.r
+  s1 -3.472 s2 -3.481  RC4 sha256         map 0 conv 2  "58868"  muuijegw.eaerpa.ofsh.foeb.ulx.sph_ilobggf.pbngung.jopa.m_y.r
+  s1 -3.474 s2 -3.497  ChaCha20 sha256    map 1 conv 4  "Exclude"  dngoguxdc.camrx.iafyr.txa.fiaw.aeabi_eauaesxb.oeiaagu.aeeoip
+  s1 -3.476 s2 -3.492  AES128-CTR md5     map 1 conv 0  "deliveredst"  ttoianeooh.aesteai.thamg.laei.thael.aecpaexdpaujth.ojeaaep.b
+  s1 -3.476 s2 -3.497  ChaCha20 sha256    map 0 conv 4  "37964"  xwiibhww.bmufng.riaod.prx.jtx.dwrwoectaewep.u_piw.fgeaoe.e_u
+  s1 -3.476 s2 -3.497  ChaCha20 sha256    map 0 conv 4  "37964"  xwiibhww.bmufng.riaod.prx.jtx.dwrwoectaewep.u_piw.fgeaoe.e_u
+  s1 -3.479 s2 -3.489  AES128-CTR md5     map 1 conv 3  "Destroyeth"  dbhwiaathe._gody.ngnnm.nsp.nngs.ialiangiahxdgbg.uoiaueo.ambf
+  s1 -3.480 s2 -3.478  RC4 raw            map 0 conv 1  "66012"  _tithofmp.mnm_c.xnthh._om.e_c.thpxeoeoaoaenglo.eaaeiaeop.aeb
+  s1 -3.480 s2 -3.478  RC4 raw            map 0 conv 1  "66012"  _tithofmp.mnm_c.xnthh._om.e_c.thpxeoeoaoaenglo.eaaeiaeop.aeb

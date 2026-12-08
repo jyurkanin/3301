@@ -1,0 +1,14 @@
+5649 passphrases x 6 ciphers x 2 byte maps
+plant (ChaCha20 sha256("SOMEMOREFINALLY"), reject map, conv 0): top = "SOMEMOREFINALLY" ChaCha20 sha256 map 1 conv 0 s1 -3.094 (2nd -3.258) FOUND
+
+null (random passphrases) best stage-1 -3.482; real top 10 by stage 1, re-read by stage 2 (English ~ -2.3, salad ~ -3.4):
+  s1 -3.485 s2 -3.497  AES256-CTR sha256  map 0 conv 4  "EITHER THE WORDS"  a_bbuceoo._iabcr.heoaeo.mnj.jia_.teanger_edorth.dfeowj.eoeeo
+  s1 -3.494 s2 -3.500  RC4 raw            map 1 conv 5  "FOLLOWNG"  bsyngclmp.come_._but._wea.dis.app_oaeueaxyg.iuthnb.lceae.eau
+  s1 -3.494 s2 -3.494  RC4 md5            map 1 conv 0  "IS NOT AN"  reaclngnbea.leoeij.laeeat.eapng._ym.ruugeoeaeomwteo.xtheoiao
+  s1 -3.495 s2 -3.487  ChaCha20 sha256    map 1 conv 3  "NOTHNGON"  sc_reagbr.hfn_th.cngear.gjp._rt.oecieaunthrieaa.mhhrb.iaeobc
+  s1 -3.496 s2 -3.488  AES256-CTR sha256  map 1 conv 3  "TO IT IS"  rniaoethuiaj.ytheongeo.bo_y.sep.hgh.sn_earthgoeiawi.tenpi.uu
+  s1 -3.496 s2 -3.487  AES256-CTR sha256  map 1 conv 4  "TOEXPLAINWHAT"  diwnh_al.form_.yngyn._wea.lbeo.eoiaiaiagtrhly.twoeul.tubeo.h
+  s1 -3.496 s2 -3.498  RC4 raw            map 1 conv 2  "toomuch"  cpa_oiayae.etpcng.heooel.iwj.jaeeo.rtcngbwfjbf.xthcial.uheaf
+  s1 -3.498 s2 -3.496  AES256-CTR sha256  map 0 conv 3  "HEASCED"  _eydcoetae.saeo_l.pxxp.gnia.cwia.leoxwjgngghjth.bm_mr.dongs.
+  s1 -3.498 s2 -3.496  RC4 raw            map 0 conv 1  "follow dogma"  ha_raoed.eafeaeb.dpba.ea_h.oehl.jniagoejeowo_oe.oehgaem.thwe
+  s1 -3.500 s2 -3.487  AES128-CTR md5     map 0 conv 5  "andberight"  _wwnneaeaea.mngth_l.riaeoth.tge.eagf.thaehi_apngbgj.mxuthu.u

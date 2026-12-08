@@ -65,3 +65,5 @@ cpp/spacing
 cpp/spacing2
 cpp/spacing3
 cpp/echosrc
+# Gutenberg library for the sentence-fingerprint screen (attempts SFP5)
+data/gutenberg/

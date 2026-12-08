@@ -1,0 +1,22 @@
+unsolved mean word length 4.42; G (lower = better; ~11 df); cal = G of the book's own held-out 2,926 words vs itself (no fillers)
+  source                      mean | no filler | +1 per word p    | Poisson lambda   | +1 on >=2 p      |   cal
+  Emerson Essays              4.08 |     235.4 |    60.0 (p 0.390) |    73.0 (l 0.41) |    25.0 (p 0.410) |  26.4
+  Cicada solved LP (743 w)    4.01 |     202.9 |    38.1 (p 0.355) |    38.7 (l 0.40) |    30.2 (p 0.350) |  -1.0
+  Zarathustra                 3.99 |     178.3 |    54.3 (p 0.330) |    50.6 (l 0.37) |    47.7 (p 0.320) | 100.7
+  Walden                      3.99 |     211.4 |    48.0 (p 0.400) |    57.5 (l 0.43) |    57.4 (p 0.365) |  36.6
+  Meditations                 4.04 |     199.4 |    83.9 (p 0.300) |    75.2 (l 0.35) |    49.9 (p 0.335) |  92.1
+  Leaves of Grass             3.95 |     251.5 |    57.4 (p 0.435) |    70.8 (l 0.46) |    85.1 (p 0.370) |  39.8
+  Tao Te Ching                4.00 |     289.7 |   119.6 (p 0.370) |   117.7 (l 0.42) |    63.3 (p 0.415) |  32.2
+  Canterbury Tales            3.86 |     249.1 |   103.8 (p 0.360) |    86.4 (l 0.44) |   115.9 (p 0.325) |  70.9
+  Divine Comedy               3.90 |     251.0 |   110.8 (p 0.345) |    96.0 (l 0.41) |   104.6 (p 0.335) |  31.9
+  Paradise Lost               4.23 |     147.6 |   133.9 (p 0.115) |   132.7 (l 0.13) |   121.9 (p 0.155) |  38.6
+  Pilgrim's Progress          3.69 |     420.1 |   186.5 (p 0.405) |   126.6 (l 0.56) |   183.6 (p 0.390) |  40.3
+  KJV Old Testament           3.77 |     419.6 |   217.4 (p 0.375) |   180.6 (l 0.50) |   165.1 (p 0.415) |  97.4
+  The Prophet                 3.79 |     384.4 |   244.1 (p 0.320) |   203.4 (l 0.44) |   212.1 (p 0.345) |  22.5
+
+residuals (obs - fit)/sqrt(fit) for the 3 best sources (best of the 3 filler models):
+  length:     1     2     3     4     5     6     7     8     9    10    11    12    13    14
+  unsolved%:   3.4  15.9  24.8  17.5  10.8   8.6   7.3   5.4   2.6   1.7   1.0   0.6   0.1   0.1
+  Emerson Essa  +1.2  -0.2  +0.7  -0.1  -1.6  -0.3  +1.8  +2.7  -1.7  -1.4  -1.1  -0.2  -1.6  -0.9
+  Cicada solve  -1.4  +0.2  +1.0  -2.8  -0.5  +0.5  +0.3  +2.7  +0.5  +1.1  +1.1  +2.3  -1.4  -1.4
+  Zarathustra   -1.3  +0.1  +1.1  -3.3  -2.0  +0.3  +2.3  +4.4  +0.6  -0.0  +0.6  +2.7  -0.0  +0.9

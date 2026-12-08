@@ -1,0 +1,79 @@
+
+== SENTENCE sums prime: 31 of 167 (null 21.5, z +2.21)
+  segment  7:   0 of   9  null   1.2  z -1.19
+  segment  8:   4 of  17  null   2.3  z +1.22
+  segment  9:   6 of  26  null   3.6  z +1.43
+  segment 11:   2 of  19  null   2.3  z -0.20
+  segment 12:   0 of   9  null   1.0  z -1.08
+  segment 13:   9 of  25  null   3.2  z +3.60
+  segment 14:   4 of  19  null   2.5  z +1.07
+  segment 15:   6 of  43  null   5.4  z +0.26
+  1-3 words :   6 of  21  null   3.4  z +1.61
+  4-6       :  10 of  25  null   3.6  z +3.64
+  7-10      :   4 of  26  null   3.4  z +0.37
+  11-15     :   2 of  22  null   2.8  z -0.49
+  16-25     :   5 of  31  null   3.7  z +0.71
+  26+       :   4 of  42  null   4.7  z -0.33
+  short sentences (<= 6 words):
+    seg  7 page 15   662   2 w  sheogmiaf-syengc
+    seg  7 page 16  1155   4 w  oeaaengsdpt-crthia-rbodthf-yxit
+    seg  8 page 18   742   3 w  lj-eohngcthtaejtxh-tuoe
+    seg  8 page 18   137*  1 w  pdth
+    seg  8 page 19  1052   6 w  theaxae-emetoet-eacf-ceag-th-picn
+    seg  8 page 21   661*  4 w  atxb-m-giasb-xeo
+    seg  8 page 22  1710   6 w  bit-eacoeoeng-choehaej-oex-icetsweniayjm-eca
+    seg  8 page 22   344   2 w  do-oetthae
+    seg  8 page 22   422   3 w  cwj-xea-geam
+    seg  9 page 25   437   2 w  yiaewh-aet
+    seg  9 page 26   938   5 w  nlng-thniea-biarfeiw-nfmugn-jlcr
+    seg  9 page 26   340   2 w  eotuo-oedfus
+    seg  9 page 27   701*  5 w  ryn-iea-lws-fthaea-pg
+    seg  9 page 27  1327*  5 w  tgiaoeeaiab-xjb-en-dfeam-thamfa
+    seg  9 page 27  1039*  5 w  soew-pgngoe-gthfjgc-bimleoeaw-naewg
+    seg  9 page 28  1033*  6 w  ohatnj-yngtiang-u-ofy-mub-tfp
+    seg  9 page 29   389*  2 w  eohyap-ns
+    seg 11 page 30   430   3 w  lungn-cu-bntfng
+    seg 11 page 32   870   4 w  jxia-oeaiaeng-b-xtjis
+    seg 11 page 37   718   3 w  eoxya-gto-ewbpgngb
+    seg 11 page 37   571*  4 w  iathfsn-bthf-eongea-fnx
+    seg 12 page 38   786   4 w  ua-wnggxdg-ibi-eotbiy
+    seg 13 page 42  1109*  3 w  mpy-lsoaaehleeoiml-lscp
+    seg 13 page 43   375   4 w  j-ugea-m-eoa
+    seg 13 page 44   874   4 w  coeithpwx-eu-oejngsung-ciaea
+    seg 13 page 44   587*  3 w  beoeor-wjtia-caae
+    seg 13 page 45  1637*  5 w  dalp-si-uyaleangw-atpcy-ngaehmdgl
+    seg 13 page 45  1030   5 w  eaxb-eoiase-yil-yeay-h
+    seg 13 page 45   866   3 w  yxntaexsthawm-ar-aoh
+    seg 13 page 46  1190   6 w  pedsi-lihnngr-hp-eouaed-lhxcp-imxc
+    seg 13 page 46   318   3 w  xyh-tho-eodu
+    seg 13 page 48   379*  2 w  deo-xcfiawhg
+    seg 14 page 48   295   2 w  ngtheo-ifcoeeo
+    seg 14 page 49   340   2 w  eani-aeeu
+    seg 14 page 50  2490   6 w  eooe-ipylaia-cteasebng-aeoeaededyia-eaaethlae-csaogwl
+    seg 14 page 53   865   5 w  ngj-hjleaoe-jtg-lbngut-hc
+    seg 14 page 54  1061*  6 w  ntheobc-geeooelp-wn-hgreot-pgb-wmswoeh
+    seg 14 page 54   173*  1 w  iacs
+    seg 15 page 55  1231*  4 w  eapl-dolixeanger-npewia-njty
+    seg 15 page 55  1135   4 w  pia-eaia-symdys-bdjd
+    seg 15 page 58   869   4 w  hsthf-tfjrwfsnwjebuth-oeoaep-iaoe
+    seg 15 page 61  1102   6 w  iangs-cith-gty-wo-nge-bamtagb
+    seg 15 page 62   719*  5 w  thd-iaeon-sgpaeo-ythw-ng
+    seg 15 page 63   480   3 w  ngeu-iati-lorp
+    seg 15 page 63   737   3 w  thoehpelae-oefm-iang
+    seg 15 page 69   597   2 w  a-mngdiathxim
+
+== PARAGRAPH sums prime: 1 of 14 (null 2.0, z -1.06)
+  segment  7:   1 of   1  null   1.0  z +0.00
+  segment  8:   0 of   3  null   0.3  z -0.57
+  segment  9:   0 of   1  null   0.0  z +0.00
+  segment 11:   0 of   1  null   0.0  z +0.00
+  segment 12:   0 of   1  null   0.0  z +0.00
+  segment 13:   0 of   2  null   0.2  z -0.53
+  segment 14:   0 of   2  null   0.2  z -0.47
+  segment 15:   0 of   3  null   0.3  z -0.57
+  1-3 words :   0 of   0  null   0.0  z +0.00
+  4-6       :   0 of   0  null   0.0  z +0.00
+  7-10      :   0 of   0  null   0.0  z +0.00
+  11-15     :   0 of   0  null   0.0  z +0.00
+  16-25     :   0 of   2  null   0.2  z -0.50
+  26+       :   1 of  12  null   1.8  z -0.93

@@ -1,0 +1,58 @@
+word value = sum of GP primes
+solved runes 2977, lp_plain 4000
+
+z-scores against the length-matched random-rune null (300x); raw values below each line
+UNSOLVED cipher                 2926 words | coinc -1.1 G +1.0 distinct +1.7 MIq +0.0 MI29 -1.0 PE3 +0.3 PE4 +1.0 prime -0.3 div29 -1.8 ioc29 -0.8
+                                     raw   | coinc 0.00236 (null 0.00240, x0.98)  distinct 586 (575)  MIq 0.0023 (0.0022)  MI29 0.1994 (0.2096)  PE4 4.582 (4.580)  prime 0.211 (0.213)
+solved cipher (all)              743 words | coinc +20.5 G +12.7 distinct -9.6 MIq +2.9 MI29 +5.3 PE3 +1.2 PE4 +1.7 prime -2.7 div29 -2.0 ioc29 +6.8
+                                     raw   | coinc 0.00533 (null 0.00270, x1.97)  distinct 290 (356)  MIq 0.0204 (0.0088)  MI29 1.0256 (0.8717)  PE4 4.573 (4.556)  prime 0.170 (0.200)
+solved plaintext                 743 words | coinc +81.1 G +46.7 distinct -21.0 MIq +1.0 MI29 +3.4 PE3 -2.6 PE4 -3.6 prime -0.9 div29 -1.1 ioc29 +28.8
+                                     raw   | coinc 0.01328 (null 0.00271, x4.90)  distinct 216 (355)  MIq 0.0135 (0.0090)  MI29 0.9673 (0.8706)  PE4 4.518 (4.556)  prime 0.187 (0.199)
+An End cipher (totient key)       25 words | coinc +0.1 G -0.5 distinct -0.1 MIq -1.0 MI29 -0.8 PE3 +1.1 PE4 +1.4 prime +1.0 div29 +0.2 ioc29 +0.6
+                                     raw   | coinc 0.00333 (null 0.00312, x1.07)  distinct 24 (24)  MIq 0.2102 (0.3438)  MI29 3.0016 (3.2602)  PE4 4.005 (3.748)  prime 0.240 (0.175)
+English (Walden)                2926 words | coinc +178.4 G +183.2 distinct -17.9 MIq +0.2 MI29 +5.6 PE3 -1.7 PE4 -1.9 prime -4.3 div29 -2.5 ioc29 +61.6
+                                     raw   | coinc 0.01200 (null 0.00277, x4.34)  distinct 424 (539)  MIq 0.0025 (0.0023)  MI29 0.2666 (0.2093)  PE4 4.563 (4.570)  prime 0.198 (0.226)
+plant: flat key + fillers       2926 words | coinc +1.3 G +1.3 distinct -2.1 MIq +0.1 MI29 -0.3 PE3 -1.1 PE4 -2.1 prime +0.1 div29 -0.4 ioc29 +0.9
+                                     raw   | coinc 0.00256 (null 0.00251, x1.02)  distinct 550 (564)  MIq 0.0023 (0.0023)  MI29 0.2062 (0.2097)  PE4 4.563 (4.571)  prime 0.241 (0.240)
+plant: codebook (sum = word's)  2926 words | coinc +242.2 G +154.5 distinct -22.5 MIq -1.6 MI29 +5.2 PE3 -2.0 PE4 -2.7 prime -7.3 div29 -2.6 ioc29 +59.6
+                                     raw   | coinc 0.01200 (null 0.00251, x4.79)  distinct 424 (562)  MIq 0.0007 (0.0024)  MI29 0.2666 (0.2088)  PE4 4.563 (4.572)  prime 0.198 (0.245)
+
+larger units of the unsolved text (value = sum over the unit)
+clauses                          167 words | coinc +1.9 G -0.6 distinct -1.9 MIq +0.3 MI29 -0.5 PE3 -0.9 PE4 -0.6 prime +2.2 div29 +2.1 ioc29 -0.0
+                                     raw   | coinc 0.00029 (null 0.00012, x2.39)  distinct 163 (165)  MIq 0.0441 (0.0407)  MI29 2.2390 (2.2723)  PE4 4.410 (4.430)  prime 0.186 (0.129)
+lines                            593 words | coinc +2.5 G +0.5 distinct -2.3 MIq -1.8 MI29 -1.0 PE3 -1.6 PE4 -0.9 prime -0.8 div29 +1.2 ioc29 -1.0
+                                     raw   | coinc 0.00174 (null 0.00150, x1.16)  distinct 381 (401)  MIq 0.0020 (0.0115)  MI29 1.0174 (1.0505)  PE4 4.551 (4.560)  prime 0.128 (0.139)
+pages                             56 words | coinc -0.5 G +0.6 distinct +0.5 MIq +0.0 MI29 +1.5 PE3 +1.0 PE4 +0.2 prime -0.0 div29 +0.1 ioc29 -1.1
+                                     raw   | coinc 0.00000 (null 0.00015, x0.00)  distinct 56 (56)  MIq 0.0000 (0.0000)  MI29 3.4449 (3.1643)  PE4 4.155 (4.124)  prime 0.107 (0.109)
+
+unsolved most frequent word values: 180(x19) 132(x18) 114(x18) 151(x17) 126(x17) 102(x17) 205(x16) 168(x16) 167(x16) 137(x16) 209(x15) 134(x15)
+solved plaintext most frequent:    72(x46) 66(x26) 113(x22) 84(x22) 97(x19) 86(x19) 175(x18) 215(x15) 90(x15) 161(x14) 49(x14) 95(x13)
+word value = sum of rune indices
+solved runes 2977, lp_plain 4000
+
+z-scores against the length-matched random-rune null (300x); raw values below each line
+UNSOLVED cipher                 2926 words | coinc -0.5 G +1.5 distinct +1.0 MIq -0.2 MI29 +0.4 PE3 -0.2 PE4 +0.8 prime -0.5 div29 -0.8 ioc29 -0.3
+                                     raw   | coinc 0.00872 (null 0.00878, x0.99)  distinct 193 (190)  MIq 0.0020 (0.0022)  MI29 0.2135 (0.2096)  PE4 4.581 (4.580)  prime 0.231 (0.235)
+solved cipher (all)              743 words | coinc +7.5 G +14.6 distinct -2.5 MIq +5.0 MI29 +4.7 PE3 +0.8 PE4 +1.4 prime +1.8 div29 -1.8 ioc29 +3.7
+                                     raw   | coinc 0.01192 (null 0.00962, x1.24)  distinct 138 (146)  MIq 0.0289 (0.0090)  MI29 1.0069 (0.8716)  PE4 4.569 (4.556)  prime 0.271 (0.242)
+solved plaintext                 743 words | coinc +36.6 G +54.5 distinct -9.5 MIq +3.9 MI29 +6.1 PE3 -2.4 PE4 -4.1 prime -2.2 div29 -2.8 ioc29 +21.2
+                                     raw   | coinc 0.02012 (null 0.00964, x2.09)  distinct 115 (146)  MIq 0.0261 (0.0092)  MI29 1.0626 (0.8686)  PE4 4.512 (4.555)  prime 0.206 (0.241)
+An End cipher (totient key)       25 words | coinc -0.2 G -0.3 distinct +0.1 MIq -0.1 MI29 +2.0 PE3 +1.1 PE4 +1.3 prime -0.6 div29 -0.9 ioc29 -1.8
+                                     raw   | coinc 0.01000 (null 0.01148, x0.87)  distinct 22 (22)  MIq 0.3164 (0.3237)  MI29 3.8350 (3.2249)  PE4 4.005 (3.724)  prime 0.200 (0.254)
+English (Walden)                2926 words | coinc +79.2 G +167.1 distinct -7.3 MIq +2.8 MI29 +7.7 PE3 -3.8 PE4 -3.7 prime -2.5 div29 -3.7 ioc29 +75.8
+                                     raw   | coinc 0.01935 (null 0.00969, x2.00)  distinct 158 (181)  MIq 0.0052 (0.0022)  MI29 0.2880 (0.2100)  PE4 4.555 (4.569)  prime 0.222 (0.242)
+plant: flat key + fillers       2926 words | coinc +1.6 G +0.9 distinct +0.3 MIq +1.3 MI29 +0.5 PE3 -2.3 PE4 -3.5 prime -0.4 div29 -0.2 ioc29 +1.6
+                                     raw   | coinc 0.00908 (null 0.00891, x1.02)  distinct 189 (188)  MIq 0.0036 (0.0022)  MI29 0.2165 (0.2113)  PE4 4.557 (4.570)  prime 0.233 (0.237)
+plant: codebook (sum = word's)  2926 words | coinc +87.4 G +165.8 distinct -9.5 MIq +1.1 MI29 +7.5 PE3 -4.7 PE4 -4.1 prime -4.6 div29 -3.6 ioc29 +31.0
+                                     raw   | coinc 0.01935 (null 0.00919, x2.10)  distinct 158 (189)  MIq 0.0033 (0.0022)  MI29 0.2886 (0.2090)  PE4 4.555 (4.570)  prime 0.196 (0.231)
+
+larger units of the unsolved text (value = sum over the unit)
+clauses                          167 words | coinc +0.3 G -1.2 distinct -0.4 MIq -1.0 MI29 -0.3 PE3 -0.7 PE4 -0.3 prime -0.4 div29 -0.7 ioc29 -0.3
+                                     raw   | coinc 0.00051 (null 0.00045, x1.13)  distinct 160 (161)  MIq 0.0298 (0.0401)  MI29 2.2523 (2.2725)  PE4 4.410 (4.421)  prime 0.144 (0.153)
+lines                            593 words | coinc +4.0 G +1.3 distinct -2.5 MIq -1.1 MI29 -0.1 PE3 -0.1 PE4 +0.4 prime +0.1 div29 +1.9 ioc29 +0.4
+                                     raw   | coinc 0.00717 (null 0.00607, x1.18)  distinct 178 (191)  MIq 0.0057 (0.0119)  MI29 1.0441 (1.0476)  PE4 4.563 (4.558)  prime 0.164 (0.163)
+pages                             56 words | coinc +0.7 G +0.1 distinct -0.8 MIq +0.0 MI29 -1.2 PE3 +1.0 PE4 +0.5 prime +0.8 div29 -0.1 ioc29 +0.8
+                                     raw   | coinc 0.00130 (null 0.00082, x1.59)  distinct 54 (55)  MIq 0.0000 (0.0000)  MI29 2.9120 (3.1394)  PE4 4.218 (4.151)  prime 0.161 (0.126)
+
+unsolved most frequent word values: 33(x48) 48(x47) 39(x47) 44(x45) 35(x45) 37(x44) 47(x43) 32(x43) 42(x42) 56(x41) 63(x40) 53(x39)
+solved plaintext most frequent:    20(x47) 25(x41) 19(x32) 42(x25) 30(x24) 24(x24) 26(x23) 56(x20) 46(x19) 18(x18) 38(x17) 34(x16)

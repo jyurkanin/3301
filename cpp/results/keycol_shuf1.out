@@ -1,0 +1,31 @@
+mode shuf 1: 38690 distinct column orders (width 2-24) from keywords; x 4 units x 2 directions = 309520 candidates
+
+PER periodicity max z (p 2-200): identity (cipher order) 2.556; top 8:
+     5.913  chryses/rune w7 segment forward  [p=97]
+     5.771  clarion/latin w7 segment forward  [p=97]
+     5.681  copulation/latin w10 whole forward  [p=26]
+     5.655  gambling/latin w8 whole inverse  [p=29]
+     5.652  flageolets/latin w10 page inverse  [p=3]
+     5.600  undiminished/latin w12 paragraph forward  [p=29]
+     5.563  storage/latin w7 page forward  [p=54]
+     5.538  necessair/latin w9 segment inverse  [p=21]
+
+NUM best IoCx29 after a number stream: identity (cipher order) 1.000; top 8:
+     1.004  rhetorician/rune w10 paragraph forward  [naturals sub]
+     1.004  malevolence/latin w11 paragraph forward  [naturals add]
+     1.004  luxemburg/rune w9 segment forward  [primes add]
+     1.004  digression/rune w9 paragraph forward  [primes add]
+     1.004  impersonally/latin w12 segment inverse  [fibonacci add]
+     1.004  unmingled/latin w9 segment forward  [primes add]
+     1.004  amateurs/rune w8 paragraph forward  [primes add]
+     1.004  clifts/rune w6 page inverse  [fibonacci sub]
+
+LEN English word-order score: identity (cipher order) -0.202; top 8:
+     4.372  inferiors/rune w8 paragraph inverse  [final +0.39 initial -0.36 r1 -0.071]
+     4.052  resistlessly/latin w12 segment forward  [final +0.53 initial -0.44 r1 -0.039]
+     3.906  aristobulus/latin w11 segment inverse  [final +0.25 initial -0.62 r1 -0.045]
+     3.905  songstresses/latin w12 segment forward  [final +0.62 initial -0.29 r1 -0.039]
+     3.877  internecine/latin w11 page inverse  [final +0.39 initial -0.42 r1 -0.049]
+     3.870  authentically/rune w12 paragraph forward  [final +0.65 initial -0.23 r1 -0.040]
+     3.862  plaudits/latin w8 paragraph inverse  [final +0.48 initial -0.22 r1 -0.059]
+     3.837  erarches/latin w8 paragraph inverse  [final +0.17 initial -0.50 r1 -0.062]

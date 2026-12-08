@@ -1,0 +1,33 @@
+plant keyword divinity/latin not distinct, using first key
+plant: English + 0.4 fillers, totient-stream key, then columnar by 'anarchical/rune' (w 10) in paragraph (cipher = plain[o]); expected hit: same key, unit, direction 'inverse'
+mode plant 1: 38690 distinct column orders (width 2-24) from keywords; x 4 units x 2 directions = 309520 candidates
+
+PER periodicity max z (p 2-200): identity (cipher order) 2.045; top 8:
+     6.649  unweariedly/rune w10 whole inverse  [p=15]
+     5.824  cressicla/rune w9 page inverse  [p=87]
+     5.814  annoyance/rune w9 paragraph inverse  [p=37]
+     5.744  arbitrement/latin w11 segment forward  [p=12]
+     5.619  discomforte/latin w11 whole inverse  [p=168]
+     5.581  congregatioun/latin w13 page forward  [p=74]
+     5.556  assertions/latin w10 page forward  [p=169]
+     5.466  schedule/rune w8 segment inverse  [p=59]
+
+NUM best IoCx29 after a number stream: identity (cipher order) 1.000; top 8:
+     1.586  anarchical/rune w10 paragraph inverse  [primes sub]
+     1.107  anarchical/rune w10 segment inverse  [primes sub]
+     1.070  traitorous/latin w10 paragraph inverse  [primes sub]
+     1.069  tartareous/latin w10 paragraph inverse  [primes sub]
+     1.063  thucydides/latin w10 paragraph inverse  [primes sub]
+     1.054  deflowered/rune w10 paragraph inverse  [primes sub]
+     1.043  misbelieve/latin w10 paragraph inverse  [primes sub]
+     1.042  schoolboys/rune w10 paragraph inverse  [primes sub]
+
+LEN English word-order score: identity (cipher order) -0.341; top 8:
+     4.504  liberated/rune w9 paragraph forward  [final +0.62 initial -0.41 r1 -0.031]
+     4.398  potestate/rune w9 page inverse  [final +0.55 initial -0.34 r1 -0.041]
+     4.350  revealest/latin w9 whole forward  [final +0.43 initial -0.57 r1 -0.029]
+     4.343  scattered/latin w9 paragraph inverse  [final +0.43 initial -0.60 r1 -0.026]
+     4.244  boundless/rune w9 paragraph inverse  [final +0.48 initial -0.37 r1 -0.041]
+     4.168  contumacy/rune w9 whole forward  [final +0.29 initial -0.64 r1 -0.031]
+     4.164  guingelot/latin w9 whole forward  [final +0.53 initial -0.41 r1 -0.029]
+     4.148  augmented/latin w9 whole forward  [final +0.44 initial -0.50 r1 -0.029]

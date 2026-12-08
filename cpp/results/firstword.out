@@ -1,0 +1,38 @@
+1098 simple hypotheses per word
+
+== (1) first three words of each unsolved segment: best simple decryptions (p = chance a random word of that length does as well)
+  seg  7 word 1 sheogmiaf      ( 8 runes) best   -2.3 p 0.914 :  [-2.3 affine a20 b17 -> yuthose]  [-2.5 affine a11 b15 -> falsonae]  [-2.6 affine a24 b23 -> moursac]
+  seg  7 word 2 syengc         ( 5 runes) best   +6.3 p 0.266 :  [+6.3 affine a16 b7 -> some]  [+3.5 primes+25 conv3 -> sort]  [+3.5 GPcycle+25 conv3 -> sort]
+  seg  7 word 3 thjgae         ( 4 runes) best   +4.4 p 0.914 :  [+4.4 affine a13 b1 -> not]  [+4.3 affine a21 b0 -> was]  [+4.1 const 7 conv0 -> are]
+  seg  8 word 1 lj             ( 2 runes) best   +4.7 p 0.960 :  [+4.7 affine a23 b3 -> the]  [+4.5 affine a3 b11 -> of]  [+4.0 affine a23 b0 -> to]
+  seg  8 word 2 eohngcthtaejtxh (11 runes) best   -4.1 p 0.233 :  [-4.1 naturals+16 conv3 -> foerglibed]  [-7.1 affine a19 b22 -> upothelreap]  [-7.7 affine a24 b0 -> simblangloi]
+  seg  8 word 3 tuoe           ( 3 runes) best   +5.4 p 0.641 :  [+5.4 affine a12 b9 -> one]  [+5.3 vig sacred conv3 -> you]  [+5.2 vig interconnectedness conv3 -> them]
+  seg  9 word 1 xixm           ( 4 runes) best   +4.9 p 0.704 :  [+4.9 affine a17 b14 -> fifth]  [+4.4 affine a16 b28 -> ibid]  [+3.3 fib+22 conv3 -> lamp]
+  seg  9 word 2 uxmcthpob      ( 8 runes) best   +3.8 p 0.136 :  [+3.8 affine a13 b12 -> becaynt]  [+2.7 vig koan conv1 -> brothell]  [+0.8 vig primus conv0 -> binsump]
+  seg  9 word 3 iant           ( 3 runes) best   +6.1 p 0.349 :  [+6.1 primes+21 conv3 -> was]  [+6.1 GPcycle+21 conv3 -> was]  [+4.5 affine a15 b26 -> than]
+  seg 11 word 1 lungn          ( 4 runes) best   +6.1 p 0.312 :  [+6.1 const 9 conv2 -> fiue]  [+6.1 const 20 conv0 -> fiue]  [+6.1 const 19 conv5 -> fiue]
+  seg 11 word 2 cu             ( 2 runes) best   +4.7 p 0.960 :  [+4.7 affine a7 b20 -> the]  [+4.5 primes+25 conv2 -> of]  [+4.5 naturals+27 conv2 -> of]
+  seg 11 word 3 bntfng         ( 5 runes) best   +5.8 p 0.442 :  [+5.8 affine a26 b12 -> uery]  [+3.6 affine a24 b20 -> hard]  [+3.3 primes+12 conv2 -> arms]
+  seg 12 word 1 ua             ( 2 runes) best   +4.7 p 0.960 :  [+4.7 affine a25 b9 -> the]  [+4.5 affine a2 b24 -> of]  [+4.0 vig shed conv2 -> to]
+  seg 12 word 2 wnggxdg        ( 6 runes) best   +3.9 p 0.658 :  [+3.9 affine a15 b2 -> inhaph]  [+3.6 fib+5 conv3 -> susan]  [+2.1 vig firfumferenfe conv5 -> giungs]
+  seg 12 word 3 ibi            ( 3 runes) best   +4.1 p 0.950 :  [+4.1 affine a24 b9 -> did]  [+3.2 vig welcome conv5 -> the]  [+3.2 affine a5 b7 -> the]
+  seg 13 word 1 mpy            ( 3 runes) best   +6.2 p 0.296 :  [+6.2 const 9 conv5 -> not]  [+6.2 const 19 conv2 -> not]  [+6.2 const 10 conv0 -> not]
+  seg 13 word 2 lsoaaehleeoiml (12 runes) best  -11.4 p 0.601 :  [-11.4 fib+11 conv0 -> hominesaethgi]  [-11.4 fib+10 conv5 -> hominesaethgi]  [-18.0 fib+17 conv3 -> magpiaudrmng]
+  seg 13 word 3 lscp           ( 4 runes) best   +6.1 p 0.312 :  [+6.1 affine a19 b16 -> born]  [+5.1 primes+27 conv2 -> the]  [+5.1 GPcycle+27 conv2 -> the]
+  seg 14 word 1 ngtheo         ( 3 runes) best   +7.8 p 0.013 :  [+7.8 affine a9 b8 -> and]  [+3.9 affine a24 b5 -> let]  [+3.2 vig truth conv4 -> the]
+  seg 14 word 2 ifcoeeo        ( 5 runes) best   +4.8 p 0.708 :  [+4.8 affine a11 b10 -> went]  [+4.6 fib+18 conv0 -> liue]  [+4.6 fib+17 conv5 -> liue]
+  seg 14 word 3 dbyiayu        ( 6 runes) best   +6.4 p 0.166 :  [+6.4 affine a20 b24 -> promon]  [+6.1 naturals+12 conv1 -> battes]  [+6.1 naturals+11 conv4 -> battes]
+  seg 15 word 1 fnm            ( 3 runes) best   +3.6 p 0.970 :  [+3.6 affine a21 b4 -> son]  [+3.2 primes+25 conv0 -> the]  [+3.2 primes+24 conv5 -> the]
+  seg 15 word 2 ygdaeh         ( 5 runes) best   +6.0 p 0.319 :  [+6.0 const 27 conv1 -> floue]  [+6.0 const 26 conv4 -> floue]  [+6.0 const 2 conv3 -> floue]
+  seg 15 word 3 apxyh          ( 5 runes) best   +5.8 p 0.395 :  [+5.8 primes+14 conv1 -> lord]  [+5.8 primes+13 conv4 -> lord]  [+5.8 GPcycle+14 conv1 -> lord]
+  first words: smallest p 0.013 (of 8), Fisher sum -2 ln p = 14.5 (chi2 16 df; > 26.3 is p < 0.05)
+
+== (2) chains. PLANT (V1, conv 0, seed const 7, no fillers): best 8.79 per word  const 6 V1 conv0  throw.much.light.upon.many.of.the.problems.of.mental.influence.let.us.begin.with.a.consideratian.of.
+  seg  7: best -7.04 per word (null -7.12 +- 0.32, z +0.3)  naturals+11 V3 conv1  raecelij.eliar.shu.xx.rj.uxossbbleth.lins.jngeat.we.cas.meon.uba.jedst.fyuoeuxelut.o.x.if.ow.aegiabr
+  seg  8: best -10.34 per word (null -10.21 +- 0.26, z -0.5)  fib+19 V2 conv3  by.moynsslabo.ne.agr.iapneia.yeuthto.eostheolx.sig.murthm.eggithfeciatng.s.neswluyd.j.iane.mr.braaec
+  seg  9: best -7.25 per word (null -7.80 +- 0.18, z +3.0)  GPcycle+11 V1 conv0  earth.ssoonue.eod.t.bi.bethjerol.rngu.wh.put.me.oe.juden.lx.graftho.iah.soes.bn.weacarnt.mss.he.ceu.
+  seg 11: best -6.58 per word (null -6.93 +- 0.31, z +1.1)  const 9 V1 conv5  fiue.f.hseal.uxi.lifiai.nappo.taif.cetulo.es.joe.usmnetsi.hungaie.doe.exod.biarnauy.he.gang.o.f.lful
+  seg 12: best -9.35 per word (null -9.54 +- 0.66, z +0.3)  const 8 V7 conv2  no.undys.iaea.rgias.beaugeor.ef.lod.cimaemea.raue.yeolw.regimi.furte.tre.wnge.gle.wdeme.ngecyicc.oec
+  seg 13: best -6.67 per word (null -6.71 +- 0.21, z +0.2)  naturals+14 V4 conv3  as.oudhipfnghxia.ulp.tchasp.is.so.to.thng.i.upa.ngap.ungahue.d.wyeaiangnly.iaho.l.pae.this.also.gree
+  seg 14: best -7.02 per word (null -7.12 +- 0.28, z +0.3)  naturals+7 V6 conv2  few.ugdp.uarrh.ynthemi.eald.ae.aub.d.j.hle.up.loci.am.w.houoeyley.boxxiaean.asr.uei.thucyatheon.acwa
+  seg 15: best -7.13 per word (null -7.41 +- 0.34, z +0.8)  const 24 V6 conv2  asc.saxy.dawe.dif.oec.fmaen.mace.i.egahujiamolo.et.to.e.day.gitefia.yodro.oi.adu.eag.rulantheax.isra

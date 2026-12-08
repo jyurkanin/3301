@@ -1,0 +1,4 @@
+UNSOLVED
+  pooled (one K)   best z  +5.7 at lag  6 a 27 (look-elsewhere p 0.015) | lag-6 a=27(-2):  +5.7 | lag-5 a=1:  +2.9
+  K per segment    best z  +3.5 at lag  4 a 26 (look-elsewhere p 0.215) | lag-6 a=27(-2):  -0.2 | lag-5 a=1:  -0.2
+  K per page       best z  +3.7 at lag  8 a  2 (look-elsewhere p 0.074) | lag-6 a=27(-2):  +0.5 | lag-5 a=1:  +0.0

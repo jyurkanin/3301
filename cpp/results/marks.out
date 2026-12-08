@@ -1,0 +1,33 @@
+
+MARK1b: marks by parity of the word index (1-based, from the segment start / paragraph start)
+  seg  7: marks after an even word  5, odd  4 | from paragraph start even  5 odd  4 | sentence length even  5 odd  4
+  seg  8: marks after an even word 10, odd  7 | from paragraph start even  9 odd  8 | sentence length even 10 odd  7
+  seg  9: marks after an even word 17, odd  9 | from paragraph start even 17 odd  9 | sentence length even 11 odd 15
+  seg 11: marks after an even word 11, odd  8 | from paragraph start even 11 odd  8 | sentence length even 10 odd  9
+  seg 12: marks after an even word  4, odd  5 | from paragraph start even  4 odd  5 | sentence length even  4 odd  5
+  seg 13: marks after an even word 13, odd 12 | from paragraph start even 13 odd 12 | sentence length even  9 odd 16
+  seg 14: marks after an even word 11, odd  8 | from paragraph start even 11 odd  8 | sentence length even 10 odd  9
+  seg 15: marks after an even word 28, odd 15 | from paragraph start even 28 odd 15 | sentence length even 22 odd 21
+  total even 99 odd 68 (all words: even share 0.499); binomial z +2.43
+(1) sentence lengths: mean log-likelihood per sentence (higher = better fit); unsolved n 167, mean 17.5
+  random marks (geometric, mean 17.5): LL -3.834   [<=2 words: model 11.1%, <=5: 25.5%]
+  unsolved observed: <=2 words 6.6%, <=5 23.4%
+  Zarathustra                  mean  15.4, <=2  8.4% | unsolved LL under this book -3.854 (vs geometric -0.020) | book's own held-out sample: LL book -3.804 vs geometric -3.689 (-0.114)
+  Pilgrim's Progress           mean  18.2, <=2 29.3% | unsolved LL under this book -4.118 (vs geometric -0.284) | book's own held-out sample: LL book -3.862 vs geometric -3.882 (+0.020)
+  The Prophet                  mean  19.2, <=2  0.0% | unsolved LL under this book -4.385 (vs geometric -0.551) | book's own held-out sample: LL book -3.691 vs geometric -3.848 (+0.157)
+  Meditations (. ! ? ; :)      mean  14.8, <=2 15.7% | unsolved LL under this book -3.913 (vs geometric -0.079) | book's own held-out sample: LL book -3.637 vs geometric -3.554 (-0.083)
+  Emerson (. ! ? ; :)          mean  16.9, <=2  1.9% | unsolved LL under this book -3.925 (vs geometric -0.090) | book's own held-out sample: LL book -3.700 vs geometric -3.813 (+0.112)
+  Canterbury (. ! ? ; :)       mean  16.8, <=2  8.7% | unsolved LL under this book -3.879 (vs geometric -0.045) | book's own held-out sample: LL book -3.770 vs geometric -3.814 (+0.044)
+  Divine Comedy (. ! ? ; :)    mean  18.7, <=2  4.2% | unsolved LL under this book -3.983 (vs geometric -0.149) | book's own held-out sample: LL book -3.731 vs geometric -3.980 (+0.248)
+  Meditations                  mean  20.6, <=2 19.8% | unsolved LL under this book -3.987 (vs geometric -0.153) | book's own held-out sample: LL book -3.918 vs geometric -3.821 (-0.097)
+  Emerson                      mean  20.8, <=2  1.5% | unsolved LL under this book -3.998 (vs geometric -0.164) | book's own held-out sample: LL book -3.923 vs geometric -4.015 (+0.091)
+  solved LP: mean 7.8, <=2 18.9%, LL own geometric -2.990
+
+(2) last rune before a mark: chi2 26.9 (perm p 0.436); first rune after a mark: chi2 28.3 (p 0.359)
+    doublets across marks 1 / 159 = 0.0063; across plain word breaks 22 / 2759 = 0.0080
+
+(3) marks followed by a line break: 34 / 159 = 0.214; plain word breaks: 549 / 2759 = 0.199; page break after a mark 4 (plain 0.016)
+
+(4) mark positions mod n from the segment start (max over n = 2..60 of chi2/df; perm by moving marks to random word breaks)
+  counted in runes: max chi2/df 2.95 at n = 9, perm p 0.132
+  counted in words: max chi2/df 5.88 at n = 2, perm p 0.024

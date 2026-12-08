@@ -1,0 +1,10 @@
+
+pairing from the segment start (1|2, 3|4 ...)
+  inside a pair  breaks 1460 | lag-5 across 114/ 3657 (z -1.1) | lag-6 law across 108/ 3214 (z -0.3) | doublets 12 (0.0082) | length r -0.010 (SE 0.026)
+  between pairs  breaks 1458 | lag-5 across 126/ 3645 (z +0.0) | lag-6 law across 118/ 3213 (z +0.7) | doublets 11 (0.0075) | length r -0.007 (SE 0.026)
+
+CONTROL: pairing shifted by one (2|3, 4|5 ...)
+  inside a pair  breaks 1458 | lag-5 across 126/ 3645 (z +0.0) | lag-6 law across 118/ 3213 (z +0.7) | doublets 11 (0.0075) | length r -0.007 (SE 0.026)
+  between pairs  breaks 1460 | lag-5 across 114/ 3657 (z -1.1) | lag-6 law across 108/ 3214 (z -0.3) | doublets 12 (0.0082) | length r -0.010 (SE 0.026)
+
+mean word length: odd-numbered words 4.414 (n 1466), even-numbered 4.436 (n 1460)

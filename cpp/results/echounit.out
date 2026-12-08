@@ -1,0 +1,8 @@
+UNSOLVED
+  pooled (one K)   best z  +6.2 at lag  6 a 27 (look-elsewhere p 0.003) | lag-6 a=27(-2):  +6.2 | lag-5 a=1:  +2.9
+  K per segment    best z  +3.9 at lag  4 a 26 (look-elsewhere p 0.096) | lag-6 a=27(-2):  -0.2 | lag-5 a=1:  -0.3
+  K per page       best z  +3.7 at lag  8 a  2 (look-elsewhere p 0.056) | lag-6 a=27(-2):  +0.5 | lag-5 a=1:  -0.1
+PLANT: 15% of lag-6 pairs obey K_seg - 2c, K random per segment
+  pooled (one K)   best z  +5.3 at lag  6 a 27 (look-elsewhere p 0.030) | lag-6 a=27(-2):  +5.3 | lag-5 a=1:  -1.6
+  K per segment    best z +28.7 at lag  6 a 27 (look-elsewhere p 0.003) | lag-6 a=27(-2): +28.7 | lag-5 a=1:  -2.1
+  K per page       best z +10.1 at lag  6 a 27 (look-elsewhere p 0.003) | lag-6 a=27(-2): +10.1 | lag-5 a=1:  -1.4

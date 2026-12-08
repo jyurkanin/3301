@@ -1,0 +1,18 @@
+z vs the same number of marks placed at random word breaks (word order kept)
+  UNSOLVED                                      F +1.074 (null +0.987, z  +0.9)  rNL +0.100 (null +0.000, z  +1.5)  rAdj -0.006 (null -0.016, z  +0.1)
+  solved LP (Cicada's prose)                    F +1.188 (null +1.067, z  +0.9)  rNL -0.398 (null +0.003, z  -4.6)  rAdj -0.005 (null +0.044, z  -0.5)
+
+English, 2,926 words, + 0.4 fillers on >= 2-rune words
+  walden.txt                                    F +1.209 (null +1.174, z  +0.3)  rNL +0.066 (null +0.011, z  +0.6)  rAdj +0.076 (null +0.104, z  -0.3)
+  meditations.txt                               F +0.846 (null +0.808, z  +0.4)  rNL +0.328 (null +0.013, z  +3.3)  rAdj -0.156 (null -0.021, z  -1.4)
+  pg2944.body                                   F +0.782 (null +0.786, z  -0.0)  rNL +0.038 (null +0.009, z  +0.4)  rAdj +0.051 (null -0.021, z  +0.9)
+  pg1998.body                                   F +1.121 (null +1.035, z  +1.0)  rNL -0.068 (null +0.004, z  -1.3)  rAdj +0.281 (null +0.035, z  +3.4)
+  pg58585.body                                  F +0.894 (null +0.873, z  +0.3)  rNL -0.063 (null +0.007, z  -1.0)  rAdj +0.076 (null +0.019, z  +0.7)
+  pg216.body                                    F +1.073 (null +0.911, z  +2.1)  rNL -0.147 (null +0.010, z  -2.1)  rAdj +0.020 (null +0.032, z  -0.2)
+  pg131.body                                    F +0.798 (null +0.978, z  -2.0)  rNL +0.054 (null +0.005, z  +0.7)  rAdj +0.096 (null +0.021, z  +1.0)
+  pg10.body                                     F +1.133 (null +1.176, z  -0.5)  rNL -0.274 (null +0.001, z  -3.3)  rAdj +0.323 (null +0.119, z  +2.0)
+
+same, words shuffled inside each sentence (statistics should be unchanged)
+  walden.txt (shuffled in sentence)             F +1.213 (null +1.303, z  -0.7)  rNL +0.069 (null +0.007, z  +0.7)  rAdj +0.176 (null +0.071, z  +1.0)
+  pg2944.body (shuffled in sentence)            F +0.794 (null +0.827, z  -0.4)  rNL +0.010 (null +0.006, z  +0.1)  rAdj +0.044 (null -0.035, z  +1.0)
+  pg1998.body (shuffled in sentence)            F +1.142 (null +1.015, z  +1.5)  rNL -0.068 (null +0.002, z  -1.2)  rAdj +0.225 (null +0.009, z  +3.1)

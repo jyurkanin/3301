@@ -1,0 +1,101 @@
+1. Value-made fillers: 40 relations x 6 positions, words of >= 3 runes, null = uniform runes + doublet rule (200x)
+   relation                          total obs (exp)  z   |  z by distance from word end: last, 2nd-last, 3rd, 4th, 5th, 6th+ |  z by index from start 0..5+
+   c_j = prefix idx-sum                240 ( 263.6)  -1.6 |  -1.1  -2.2  -0.3  -0.3  +0.5  +0.8  |  +0.0  -1.3  -0.9  +1.0  -1.3  -1.2
+   GP(c_j) = prefix idx-sum            279 ( 269.4)  +0.6 |  +0.3  -0.2  -0.4  +1.6  +0.1  +0.4  |  +0.0  +1.3  -0.8  +0.6  -0.9  +0.9
+   c_j = -prefix idx-sum               337 ( 330.9)  +0.3 |  -0.7  +2.2  +0.4  -1.2  -1.5  +0.6  |  +0.0  -0.1  +0.9  -0.3  -1.6  +1.4
+   GP(c_j) = -prefix idx-sum           296 ( 274.1)  +1.4 |  +0.5  +2.0  +1.1  -0.6  +0.1  -0.7  |  +0.0  +0.6  +0.7  -1.9  +0.9  +2.2
+   c_j = suffix idx-sum                259 ( 262.2)  -0.2 |  +0.0  +0.6  +1.0  -0.0  -2.2  -0.2  |  +0.5  -1.2  -0.3  -0.1  -0.8  +1.5
+   GP(c_j) = suffix idx-sum            266 ( 270.8)  -0.3 |  +0.0  -0.4  +0.4  -1.2  +1.2  -0.6  |  +0.0  -2.6  +0.6  +1.7  +0.3  +0.0
+   c_j = -suffix idx-sum               320 ( 328.9)  -0.5 |  +0.0  +0.8  -0.7  -1.0  -1.9  +1.2  |  -0.7  -0.8  -0.3  -0.0  +0.3  +0.9
+   GP(c_j) = -suffix idx-sum           262 ( 269.6)  -0.5 |  +0.0  -0.3  -0.9  +1.2  -0.7  -0.3  |  +0.2  -1.8  +0.5  +0.4  -0.2  +0.1
+   c_j = others idx-sum                408 ( 411.4)  -0.2 |  -1.1  -0.4  +0.9  -0.5  -0.5  +1.1  |  +0.5  -0.0  -1.3  -0.2  +0.5  +0.3
+   GP(c_j) = others idx-sum            340 ( 340.6)  -0.0 |  +0.3  +0.9  +0.2  -1.7  +0.3  -0.3  |  +0.0  +0.7  -0.4  -0.5  -0.7  +0.4
+   c_j = -others idx-sum               402 ( 407.6)  -0.1 |  -0.7  -0.7  -0.7  -0.5  -0.2  +1.1  |  -0.7  -0.7  -0.7  -0.5  -0.2  +1.1
+   GP(c_j) = -others idx-sum           334 ( 340.4)  -0.4 |  +0.5  -1.1  +0.7  +1.1  -1.3  -1.0  |  +0.2  -1.6  +0.3  -2.8  +2.4  +1.2
+   c_j = prefix GP-sum                 327 ( 327.9)  -0.1 |  +1.9  -1.9  -0.7  -0.8  +1.8  +0.2  |  +0.0  -0.2  +0.3  -0.3  -1.0  +0.7
+   GP(c_j) = prefix GP-sum             249 ( 233.1)  +1.1 |  -0.9  +0.3  +1.4  +1.3  +2.3  -0.4  |  +0.0  +0.2  -0.2  +0.7  +2.1  +0.3
+   c_j = -prefix GP-sum                315 ( 332.8)  -1.0 |  -1.0  -0.8  +0.3  +0.2  +0.3  -1.0  |  +0.0  -0.2  -0.1  -1.0  -0.8  -0.2
+   GP(c_j) = -prefix GP-sum            237 ( 263.0)  -1.7 |  -1.9  +0.9  -0.9  -0.3  -0.3  -1.8  |  +0.0  -1.5  -1.1  -0.8  +0.7  -0.5
+   c_j = suffix GP-sum                 363 ( 328.8)  +2.0 |  +0.0  +1.2  -0.2  -0.1  +1.3  +2.2  |  -0.4  +2.1  +0.6  +1.2  +1.9  -0.2
+   GP(c_j) = suffix GP-sum             228 ( 231.1)  -0.2 |  +0.0  -0.6  +0.1  +0.5  +0.1  -0.6  |  -1.3  +0.9  +0.1  +1.3  -0.7  -0.4
+   c_j = -suffix GP-sum                334 ( 331.2)  +0.2 |  +0.0  -0.1  +2.4  -0.5  -0.5  -1.2  |  -0.3  +0.1  +1.3  +0.8  -1.2  -0.5
+   GP(c_j) = -suffix GP-sum            240 ( 262.3)  -1.5 |  +0.0  -0.6  -1.1  -1.4  +1.1  -0.8  |  -1.7  -1.3  +1.1  -0.5  +0.2  -0.7
+   c_j = others GP-sum                 449 ( 411.6)  +1.8 |  +1.9  -0.8  +2.0  -1.8  +0.4  +2.7  |  -0.4  +1.1  +0.5  +0.2  +0.3  +2.9
+   GP(c_j) = others GP-sum             337 ( 340.0)  -0.2 |  -0.9  -1.5  +2.6  +0.2  -0.9  -0.0  |  -1.3  +2.2  -0.8  +1.3  -0.7  -1.4
+   c_j = -others GP-sum                404 ( 411.4)  -0.4 |  -1.0  +1.5  +0.4  -1.1  -1.1  +0.2  |  -0.3  +1.3  -0.8  -1.9  -0.5  +1.0
+   GP(c_j) = -others GP-sum            245 ( 334.8)  -2.1 |  -1.9  -2.1  -1.3  -2.2  -0.8  -2.2  |  -1.7  -1.7  -2.3  -1.8  -1.1  -1.9
+   c_j = others idx-sum - L            390 ( 411.0)  -1.1 |  -0.9  +0.9  -1.4  +0.6  -1.6  -0.3  |  -0.5  -0.5  -0.6  -0.2  -1.5  +0.4
+   c_j = others idx-sum + L            396 ( 410.5)  -0.8 |  +0.3  +0.2  -0.9  +0.2  -1.3  -0.4  |  -1.1  -0.2  +0.2  -0.2  -0.2  -0.2
+   c_j = c_{j-1} + c_{j-2}             243 ( 247.5)  -0.3 |  +0.9  -1.8  +0.4  -0.5  -1.4  +1.5  |  +0.0  +0.0  -0.9  -0.3  -0.4  +0.9
+   c_j = c_{j-1} - c_{j-2}             222 ( 249.8)  -1.7 |  -0.6  -1.1  -0.7  -0.8  -2.4  +0.8  |  +0.0  +0.0  +0.1  -1.7  -0.9  -1.2
+   c_j = c_{j-2} - c_{j-1}             245 ( 247.1)  -0.1 |  +1.0  -0.7  -1.2  -0.4  -0.1  +0.8  |  +0.0  +0.0  +0.4  -0.8  -0.5  +0.4
+   c_j = c_{j-1} * c_{j-2}             249 ( 240.4)  +0.6 |  -0.4  +1.3  +1.0  -0.4  -0.1  +0.0  |  +0.0  +0.0  -0.2  +1.2  -0.6  +0.7
+   c_j = GP c_{j-1} + GP c_{j-2}       245 ( 249.6)  -0.3 |  +1.2  -1.1  -0.3  -0.9  +0.5  -0.4  |  +0.0  +0.0  +0.3  +0.5  -0.2  -1.2
+   c_j = c_{j-1} + c_{j+1}             222 ( 249.8)  -1.7 |  +0.0  -0.6  -1.1  -0.7  -0.8  -0.9  |  +0.0  +0.1  -1.7  -0.9  -0.4  -1.2
+   c_j = (c_{j-1} + c_{j+1})/2         266 ( 253.0)  +0.8 |  +0.0  +1.3  -1.1  +1.0  -0.4  +1.1  |  +0.0  +1.7  +1.6  +0.5  -0.5  -2.2
+   c_j = c_0 (first rune)              255 ( 249.4)  +0.4 |  +0.9  +2.1  -0.1  -1.5  -0.6  -1.0  |  +0.0  +0.0  -0.6  -0.2  +1.0  +0.7
+   c_j = c_0 + c_{j-1}                 234 ( 246.7)  -0.8 |  -0.9  -1.2  -0.1  -0.3  +0.5  +0.8  |  +0.0  +0.0  -0.9  -0.7  +0.1  -0.1
+   c_j = L                             417 ( 409.6)  +0.4 |  +1.3  +1.1  -0.2  -1.4  -1.6  +1.1  |  -0.1  -0.9  +0.6  +1.0  +0.6  +0.0
+   c_j = L - 1                         425 ( 412.4)  +0.6 |  +0.5  +1.4  +0.2  -0.0  -1.1  +0.1  |  +0.0  +2.2  -1.7  +0.7  +0.2  +0.0
+   c_j = j                             414 ( 412.5)  +0.1 |  +0.5  -0.2  +0.4  -1.3  +1.5  -0.4  |  +2.1  -1.3  +0.4  -0.7  -0.3  -0.2
+   c_j = GP(L) mod 29                  425 ( 412.3)  +0.7 |  +0.4  -0.6  -0.0  -0.1  +0.5  +1.5  |  +1.8  -1.1  -0.2  -0.9  +1.3  +1.0
+   c_j = 0 (F)                         430 ( 409.2)  +1.1 |  -0.8  -1.9  +3.3  +1.3  +1.3  +0.1  |  +2.1  +0.5  +1.1  -0.9  -1.3  +0.2
+   cells with |z| > 3: 1 of 480 (expected ~1.3); largest +3.32 (c_j = 0 (F) end-2)
+   plant (455 words end in 'c_j = others GP-sum'): last-rune z +53.5
+   plant (472 words end in 'c_j = -prefix idx-sum'): last-rune z +52.8
+   plant (469 words end in 'c_j = c_0 (first rune)'): last-rune z +53.0
+
+2. Mean word length by place (solved = Cicada's plaintext lengths); extra = unsolved - solved
+   place                        unsolved      n   solved      n   extra
+   all                              4.42   2926     4.01    745   +0.42
+   sentence start                   4.41    167     3.85     96   +0.55
+   sentence end                     4.22    167     5.56     96   -1.34
+   sentence middle                  4.44   2594     3.81    559   +0.62
+   line start                       4.16    205     4.09     78   +0.07
+   line end                         4.36    205     4.58     78   -0.22
+   line middle                      4.45   2516     3.93    591   +0.52
+   by segment:  s7 4.56  s8 4.42  s9 4.49  s11 4.31  s12 4.50  s13 4.33  s14 4.45  s15 4.44
+
+3. Candidate words with an inserted rune (uppercase = suspect rune; D = internal doublet, E5/E6 = word-final lag-5/6 echo)
+   doublet + echo (2):
+     s13p42 eo-r-n-s-o-O-c-a-e-y-E-E D D E6 E6
+     s15p70 e-s-eo-th-TH-E-S D E5 E5
+   doublet only (60):
+
+     s7p15 ea-m-ng-x-X-eo-d-b D        s7p16 c-p-th-x-p-ea-EA D          s8p18 r-l-L-e-b-w-n-h-m-f-oe-b D  s8p18 h-ae-AE-ea-g D              
+     s8p18 x-i-y-g-s-S-b-ea D          s8p21 ae-AE-i-e-f-ng-th-h D       s9p23 eo-ae-n-N D                 s9p23 n-oe-OE-s-g-m-p-e-t-l-n-j D 
+     s9p24 th-f-F-y-oe-ia D            s9p24 ea-l-g-x-y-Y-r-j D          s9p24 a-ia-t-g-G-w D              s9p26 c-u-U-e D                   
+     s9p27 ia-ae-AE D                  s11p31 p-w-g-G D                  s11p33 x-eo-g-f-ia-IA-oe-u D      s11p34 r-o-O-j D                  
+     s11p34 d-i-n-m-M-c D              s11p34 a-ea-h-H-s-ae D            s11p34 j-g-w-W D                  s11p34 th-d-D-p-ng D              
+     s11p35 o-x-X D                    s11p36 e-ng-th-j-J-f-l-n-o-b D    s11p37 oe-ea-EA-a D               s12p38 l-t-ae-AE D                
+     s12p39 x-g-G D                    s12p39 th-ia-IA-p-c-a-o D         s12p39 m-o-O-ae D                 s12p39 h-j-s-ia-w-n-N-ia-w-l D    
+     s12p40 ng-x-X-a-e D               s12p40 b-i-ae-h-e-u-t-l-L D       s12p41 s-S-ea D                   s12p41 o-e-E D                    
+     s13p42 r-R-ng-m D                 s13p42 oe-r-ia-n-c-C-t D          s13p44 f-F-g-f D                  s13p44 b-eo-EO-r D                
+     s13p44 x-ae-AE-s-c-ia-n-eo D      s13p45 u-th-oe-g-e-a-oe-eo-EO D   s14p48 m-c-o-t-T-f-u-j D          s14p48 p-s-w-d-D D                
+     s14p49 f-r-R-i-x-u-th-h D         s14p50 th-TH D                    s14p50 i-ae-l-s-ng-j-J-ia D       s14p51 f-ea-ae-AE-o D             
+     s14p51 x-ae-y-r-ae-y-f-F-m-ia D   s14p51 r-x-X D                    s15p56 oe-a-b-i-I-s D             s15p56 oe-OE-c-t-j D              
+     s15p57 w-W-y-l-eo D               s15p58 ea-h-ia-r-ea-EA-x-s D      s15p58 n-N-y-ia D                 s15p59 l-r-eo-th-a-i-I D          
+     s15p59 j-ia-b-y-m-ae-AE D         s15p59 x-X-m-n-ae-s D             s15p60 e-E-w D                    s15p61 th-r-e-E-y-s-n D           
+     s15p62 b-p-P D                    s15p63 w-W-oe-o-b-o D             s15p66 w-W-p D                    s15p67 t-y-Y D                    
+   echo only (109), first 40:
+
+     s7p15 s-p-t-f-p-u-ng-y-ng-x-IA E6 s7p15 ng-g-m-j-r-o-l-EO E6        s7p16 j-f-i-n-ia-c-y-ea-i-IA E5   s7p17 b-eo-l-d-h-B-M E5 E6        
+     s7p17 p-t-f-h-r-d-e-F-t E5        s7p17 ea-x-d-w-h-EA E5            s7p17 r-i-g-th-ea-e-T-G E6 E5     s8p18 eo-h-ng-c-th-t-ae-j-t-X-h E6
+     s8p18 y-n-a-g-eo-ng-N E5          s8p19 ae-eo-g-n-ae-s-EO E5        s8p20 p-ng-eo-p-o-i-l-e-F E6      s8p20 th-y-eo-th-j-th-r-U E6      
+     s8p21 w-i-ia-s-p-l-th-a-S-j E5    s8p22 ia-ae-th-w-h-p-eo-a-g-p-H-ea E6s9p23 a-o-j-ia-u-A-x E5           s9p24 a-s-ia-th-s-th-s-f-m-g-D-ea E6
+     s9p24 ng-p-o-a-y-ng-P-s E5        s9p25 u-w-ng-h-ae-U-p E5          s9p25 n-eo-th-oe-t-eo-c-F E6      s9p25 e-o-h-m-o-oe-B-th E6        
+     s9p26 n-f-m-u-g-N E5              s9p26 ng-y-x-s-a-oe-r-X-c E5      s9p26 ae-eo-f-th-c-l-o-x-l-o-L E5 s9p27 j-i-p-h-f-x-ng-P-n E5       
+     s9p27 x-ea-p-a-o-g-f-c-IA-j E6    s9p27 ea-c-i-x-h-th-Y E6          s9p27 b-eo-r-w-t-x-n-ea-e-I E6    s9p28 ia-oe-w-n-o-u-w-e-I E6      
+     s9p28 f-y-d-ea-eo-F-ae E5         s9p28 th-r-ae-b-l-TH E5           s9p28 b-g-d-x-m-b-x-c-ng-th-y-d-AE-ea E6s9p28 s-a-d-ae-w-j-D E6           
+     s11p31 e-d-a-ae-t-o-ea-e-ea-x-c-EA-t E5s11p31 ng-w-s-r-i-NG E5           s11p31 c-b-u-oe-c-b-l-n-oe-ng-X-o E6s11p31 y-g-f-ng-ia-p-G-b E5       
+     s11p31 oe-n-w-ia-p-OE E5          s11p32 eo-r-ng-ia-b-w-l-T E6      s11p32 oe-a-y-i-ea-j-A E5         s11p33 g-a-h-ea-l-G-o E5          
+
+   internal doublets by position of the 2nd rune from the word end (share of doublets vs share of pair slots):
+     0:  19 doublets   30.2%  vs slots  28.2%
+     1:  14 doublets   22.2%  vs slots  23.6%
+     2:  13 doublets   20.6%  vs slots  16.3%
+     3:   7 doublets   11.1%  vs slots  11.2%
+     4:   3 doublets    4.8%  vs slots   8.0%
+     5:   3 doublets    4.8%  vs slots   5.5%
+     6:   2 doublets    3.2%  vs slots   3.4%
+     >=7:   2 doublets    3.2%  vs slots   3.7%

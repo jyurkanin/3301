@@ -1,0 +1,25 @@
+unsolved: mean 4.42  1-rune 3.4%  2-rune 15.9%  3-rune 24.8%
+
+pg2944.body (74891 words)
+  runes (Gematria digraphs)    mean 4.12 1: 3.0% 2:27.0% 3:21.7% | G no fillers  223.4 | best fillers p 0.400 G   24.2
+  letters (1 rune/letter)      mean 4.34 1: 3.0% 2:20.0% 3:24.1% | G no fillers   57.3 | best fillers p 0.165 G   31.1
+  TH/NG digraphs only          mean 4.18 1: 3.0% 2:26.9% 3:20.9% | G no fillers  230.1 | best fillers p 0.400 G   37.1
+  letters, doubles merged      mean 4.26 1: 3.0% 2:21.1% 3:24.8% | G no fillers   77.9 | best fillers p 0.225 G   25.6
+
+walden.txt (117248 words)
+  runes (Gematria digraphs)    mean 4.02 1: 4.7% 2:24.8% 3:21.4% | G no fillers  204.0 | best fillers p 0.365 G   50.9
+  letters (1 rune/letter)      mean 4.24 1: 4.7% 2:18.5% 3:22.9% | G no fillers   60.4 | best fillers p 0.110 G   49.3
+  TH/NG digraphs only          mean 4.07 1: 4.7% 2:24.7% 3:20.6% | G no fillers  196.4 | best fillers p 0.360 G   52.2
+  letters, doubles merged      mean 4.15 1: 4.7% 2:19.2% 3:24.1% | G no fillers   79.1 | best fillers p 0.165 G   51.3
+
+meditations.txt (72049 words)
+  runes (Gematria digraphs)    mean 4.06 1: 2.8% 2:24.4% 3:25.5% | G no fillers  176.3 | best fillers p 0.335 G   34.2
+  letters (1 rune/letter)      mean 4.32 1: 2.8% 2:20.2% 3:21.0% | G no fillers  108.1 | best fillers p 0.185 G   69.9
+  TH/NG digraphs only          mean 4.11 1: 2.8% 2:24.3% 3:25.0% | G no fillers  167.3 | best fillers p 0.325 G   36.9
+  letters, doubles merged      mean 4.23 1: 2.9% 2:21.5% 3:21.9% | G no fillers  102.1 | best fillers p 0.225 G   47.7
+
+pg1998.body (113582 words)
+  runes (Gematria digraphs)    mean 4.08 1: 3.7% 2:23.0% 3:23.5% | G no fillers  139.7 | best fillers p 0.295 G   30.6
+  letters (1 rune/letter)      mean 4.35 1: 3.7% 2:17.3% 3:22.3% | G no fillers   59.5 | best fillers p 0.070 G   53.9
+  TH/NG digraphs only          mean 4.13 1: 3.7% 2:22.9% 3:23.0% | G no fillers  123.6 | best fillers p 0.290 G   28.9
+  letters, doubles merged      mean 4.25 1: 3.7% 2:18.5% 3:23.3% | G no fillers   57.4 | best fillers p 0.130 G   39.5

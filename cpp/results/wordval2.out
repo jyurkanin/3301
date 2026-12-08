@@ -1,0 +1,96 @@
+sentence units: 167
+line units: 591
+page units: 56
+plant U1 sentence, true b 777: best +78.9 at b 777  a.out._do.others.infinite|.hurled.som_e.the.haue|.it.he.actian
+9 streams x (3 units x 3 drivers + T1 stride) x 20 value functions x b 0..2999 x 6 conventions x 8 windows of 12 words
+  primes          sentence  U1 V(prev)     best   -30.3      prime(GP sum) seg 11 conv 5 b 2575
+  primes          sentence  U2 cum V       best   -26.5      digit sum seg 14 conv 4 b 2143
+  primes          sentence  U3 V(own)      best   -22.2      phi(GP sum) seg 14 conv 2 b 2229
+  primes          line      U1 V(prev)     best   -39.5      GP prod mod 3301 seg 9 conv 0 b 1078
+  primes          line      U2 cum V       best   -32.2      A1Z26 letters seg 15 conv 1 b 2496
+  primes          line      U3 V(own)      best   -42.9      GP x rev-index seg 9 conv 0 b 788
+  primes          page      U1 V(prev)     best   -32.6      sum GP^2 seg 14 conv 5 b 2095
+  primes          page      U2 cum V       best   -36.9      GP sum seg 15 conv 1 b 2496
+  primes          page      U3 V(own)      best   -36.9      digit sum seg 15 conv 1 b 1916
+  primes          word      T1 stride      best   -40.1      digit reversal seg 15 conv 3 b 2790
+  totient         sentence  U1 V(prev)     best   -32.2      digit reversal seg 15 conv 1 b 2437
+  totient         sentence  U2 cum V       best   -22.4      pos-weighted seg 15 conv 3 b 422
+  totient         sentence  U3 V(own)      best   -39.5      index sum seg 15 conv 4 b 2055
+  totient         line      U1 V(prev)     best   -39.5      GP prod mod 3301 seg 9 conv 5 b 1078
+  totient         line      U2 cum V       best   -32.2      A1Z26 letters seg 15 conv 4 b 2496
+  totient         line      U3 V(own)      best   -35.9      pos-weighted seg 15 conv 0 b 2786
+  totient         page      U1 V(prev)     best   -36.9      digit sum seg 15 conv 4 b 1915
+  totient         page      U2 cum V       best   -36.9      GP sum seg 15 conv 4 b 2496
+  totient         page      U3 V(own)      best   -36.9      digit sum seg 15 conv 4 b 1916
+  totient         word      T1 stride      best   -44.7      digit reversal seg 7 conv 0 b 2494
+  phi_n           sentence  U1 V(prev)     best   -42.3      A1Z26 letters seg 11 conv 0 b 1639
+  phi_n           sentence  U2 cum V       best   -50.5      Atbash GP sum seg 11 conv 4 b 694
+  phi_n           sentence  U3 V(own)      best   -15.7      sigma(GP sum) seg 14 conv 1 b 159
+  phi_n           line      U1 V(prev)     best   -44.3      Atbash GP sum seg 9 conv 5 b 2801
+  phi_n           line      U2 cum V       best   -71.7      len x GP sum seg 12 conv 5 b 23
+  phi_n           line      U3 V(own)      best   -36.7      Atbash GP sum seg 9 conv 5 b 2555
+  phi_n           page      U1 V(prev)     best   -40.0      phi(GP sum) seg 15 conv 5 b 2933
+  phi_n           page      U2 cum V       best   -95.0      GP sum seg 12 conv 5 b 22
+  phi_n           page      U3 V(own)      best   -36.3      len x GP sum seg 11 conv 4 b 2911
+  phi_n           word      T1 stride      best   -32.7      pos-weighted seg 15 conv 3 b 2197
+  sigma_n         sentence  U1 V(prev)     best   -33.9      GP prod mod 1033 seg 9 conv 3 b 208
+  sigma_n         sentence  U2 cum V       best   -38.1      (index+1) sum seg 9 conv 3 b 2446
+  sigma_n         sentence  U3 V(own)      best   -40.8      pi(GP sum) seg 15 conv 1 b 1054
+  sigma_n         line      U1 V(prev)     best   -35.1      Atbash GP sum seg 9 conv 3 b 1772
+  sigma_n         line      U2 cum V       best   -32.1      Atbash GP sum seg 15 conv 1 b 1405
+  sigma_n         line      U3 V(own)      best   -25.2      digit sum seg 9 conv 3 b 2396
+  sigma_n         page      U1 V(prev)     best   -33.6      pi(GP sum) seg 9 conv 3 b 41
+  sigma_n         page      U2 cum V       best   -33.6      GP sum seg 9 conv 3 b 2446
+  sigma_n         page      U3 V(own)      best   -33.6      digit sum seg 9 conv 3 b 1870
+  sigma_n         word      T1 stride      best   -40.2      |alt sum| seg 14 conv 2 b 1833
+  emirp           sentence  U1 V(prev)     best   -27.1      GP prod mod 3301 seg 14 conv 0 b 665
+  emirp           sentence  U2 cum V       best   -39.0      GP x rev-index seg 7 conv 2 b 1344
+  emirp           sentence  U3 V(own)      best   -23.0      sum GP^2 seg 14 conv 0 b 2975
+  emirp           line      U1 V(prev)     best   -34.0      GP prod mod 3301 seg 14 conv 0 b 2351
+  emirp           line      U2 cum V       best   -53.1      Atbash GP sum seg 11 conv 2 b 815
+  emirp           line      U3 V(own)      best   -28.5      GP x rev-index seg 14 conv 0 b 2982
+  emirp           page      U1 V(prev)     best   -34.7      phi(GP sum) seg 15 conv 0 b 1607
+  emirp           page      U2 cum V       best   -75.8      GP sum seg 11 conv 2 b 815
+  emirp           page      U3 V(own)      best   -27.6      digit reversal seg 14 conv 0 b 1167
+  emirp           word      T1 stride      best   -37.4      pi(GP sum) seg 7 conv 0 b 2648
+  prime_cumsum    sentence  U1 V(prev)     best   -27.9      pi(GP sum) seg 14 conv 0 b 665
+  prime_cumsum    sentence  U2 cum V       best   -26.6      GP sum seg 14 conv 0 b 1202
+  prime_cumsum    sentence  U3 V(own)      best   -22.9      XOR GP seg 15 conv 5 b 2861
+  prime_cumsum    line      U1 V(prev)     best    -9.2      sum GP^2 seg 14 conv 3 b 758
+  prime_cumsum    line      U2 cum V       best   -48.1      GP x rev-index seg 11 conv 2 b 2667
+  prime_cumsum    line      U3 V(own)      best   -38.0      (index+1) sum seg 15 conv 5 b 2951
+  prime_cumsum    page      U1 V(prev)     best   -29.6      XOR GP seg 15 conv 5 b 228
+  prime_cumsum    page      U2 cum V       best   -64.4      GP sum seg 11 conv 2 b 2666
+  prime_cumsum    page      U3 V(own)      best   -13.7      GP x rev-index seg 14 conv 0 b 2586
+  prime_cumsum    word      T1 stride      best   -53.8      A1Z26 letters seg 7 conv 1 b 2285
+  pi29            sentence  U1 V(prev)     best   -23.2      |alt sum| seg 14 conv 1 b 2701
+  pi29            sentence  U2 cum V       best   -45.8      (index+1) sum seg 11 conv 3 b 1290
+  pi29            sentence  U3 V(own)      best   -19.4      digit sum seg 14 conv 1 b 1895
+  pi29            line      U1 V(prev)     best   -43.2      len x GP sum seg 15 conv 5 b 366
+  pi29            line      U2 cum V       best   -44.0      len x GP sum seg 11 conv 2 b 2304
+  pi29            line      U3 V(own)      best   -43.1      GP x rev-index seg 15 conv 4 b 2401
+  pi29            page      U1 V(prev)     best   -51.3      digit reversal seg 15 conv 3 b 2546
+  pi29            page      U2 cum V       best   -66.7      GP sum seg 11 conv 3 b 660
+  pi29            page      U3 V(own)      best   -44.6      Atbash GP sum seg 11 conv 0 b 2748
+  pi29            word      T1 stride      best   -24.6      A1Z26 letters seg 15 conv 1 b 2607
+  e29             sentence  U1 V(prev)     best   -39.2      GP prod mod 1033 seg 12 conv 3 b 25
+  e29             sentence  U2 cum V       best   -24.0      GP prod mod 3301 seg 14 conv 4 b 1337
+  e29             sentence  U3 V(own)      best   -17.9      pos-weighted seg 14 conv 1 b 24
+  e29             line      U1 V(prev)     best   -43.9      digit sum seg 9 conv 2 b 2091
+  e29             line      U2 cum V       best   -38.2      index sum seg 9 conv 2 b 2164
+  e29             line      U3 V(own)      best   -44.9      digit sum seg 9 conv 2 b 2114
+  e29             page      U1 V(prev)     best   -41.0      len x GP sum seg 9 conv 3 b 81
+  e29             page      U2 cum V       best   -60.8      GP sum seg 12 conv 3 b 2147
+  e29             page      U3 V(own)      best   -45.2      len x GP sum seg 11 conv 0 b 1679
+  e29             word      T1 stride      best   -29.5      index sum seg 14 conv 2 b 1621
+  RANDOM control  sentence  U1 V(prev)     best   -29.9      |alt sum| seg 14 conv 2 b 507
+  RANDOM control  sentence  U2 cum V       best   -33.2      GP prod mod 3301 seg 9 conv 5 b 1171
+  RANDOM control  sentence  U3 V(own)      best   -38.1      sum GP^2 seg 15 conv 3 b 200
+  RANDOM control  line      U1 V(prev)     best   -36.8      pi(GP sum) seg 15 conv 5 b 1842
+  RANDOM control  line      U2 cum V       best   -31.6      sum GP^2 seg 15 conv 5 b 2009
+  RANDOM control  line      U3 V(own)      best   -30.9      prime(GP sum) seg 9 conv 4 b 922
+  RANDOM control  page      U1 V(prev)     best   -34.1      len x GP sum seg 14 conv 3 b 2389
+  RANDOM control  page      U2 cum V       best   -42.9      GP sum seg 11 conv 1 b 198
+  RANDOM control  page      U3 V(own)      best   -30.0      prime(GP sum) seg 14 conv 4 b 2785
+  RANDOM control  word      T1 stride      best   -36.8      Atbash GP sum seg 14 conv 1 b 2001
+done

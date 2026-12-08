@@ -1,0 +1,14 @@
+== EPOS 1
+  in-word dbl/word L>=6         0.0409    0.0498  0.0082   -1.1
+  lag-5 eq in words           102.0000  100.7800 12.7449   +0.1
+  lag-6 law in words           77.0000   68.7500  9.9733   +0.8
+  lag-5 eq at last rune        36.0000   39.9300  6.2773   -0.6
+  lag-6 law at last rune       31.0000   31.9300  5.9569   -0.2
+  lag-5 eq across 1 break     240.0000  252.8100 17.1130   -0.7
+== EPOS 2
+  in-word dbl/word L>=6         0.0409    0.0497  0.0078   -1.1
+  lag-5 eq in words           102.0000  100.5200 10.9904   +0.1
+  lag-6 law in words           77.0000   73.7200  9.5237   +0.3
+  lag-5 eq at last rune        36.0000   42.1000  6.9043   -0.9
+  lag-6 law at last rune       31.0000   33.5100  5.7524   -0.4
+  lag-5 eq across 1 break     240.0000  254.3800 16.0479   -0.9

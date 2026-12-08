@@ -1,0 +1,37 @@
+
+FSIG1b: signatures per unsolved segment (English block of the same word count alongside)
+  segment  7 ( 160 words): final z  +0.1 initial z  -1.3 r1 z  +0.3   | English block (+0.4 fillers): final  +3.0 initial  -1.4 r1  -0.7
+  segment  8 ( 259 words): final z  -1.2 initial z  -0.2 r1 z  -1.2   | English block (+0.4 fillers): final  +2.0 initial  -1.5 r1  -2.1
+  segment  9 ( 385 words): final z  -0.1 initial z  -0.4 r1 z  +2.2   | English block (+0.4 fillers): final  +0.4 initial  -2.2 r1  -2.6
+  segment 11 ( 439 words): final z  +0.1 initial z  +1.3 r1 z  +0.2   | English block (+0.4 fillers): final  +2.2 initial  -2.2 r1  -3.1
+  segment 12 ( 227 words): final z  -0.3 initial z  -0.2 r1 z  +0.1   | English block (+0.4 fillers): final  +0.9 initial  -0.6 r1  -4.2
+  segment 13 ( 352 words): final z  -0.5 initial z  +1.4 r1 z  -0.2   | English block (+0.4 fillers): final  +1.6 initial  -2.2 r1  -1.9
+  segment 14 ( 357 words): final z  +0.2 initial z  -1.1 r1 z  -0.5   | English block (+0.4 fillers): final  +1.5 initial  -2.1 r1  -1.7
+  segment 15 ( 747 words): final z  -1.0 initial z  +0.1 r1 z  -1.6   | English block (+0.4 fillers): final  +2.0 initial  -2.3 r1  -4.8
+  sum over segments / sqrt(8): final -1.0, r1 -0.3
+English word-order signatures (positive final z, negative initial z, negative r1 z = English-like); unsolved for reference
+  UNSOLVED                                             final z  -1.1  initial z  -0.3  r1 z  -0.5 | mean length 4.42, length-fit G 2
+  English (Walden), no fillers                         final z  +7.1  initial z  -4.6  r1 z  -6.4 | mean length 3.88, length-fit G 290
+
+(A) English + fillers, 20 replicates each
+  +1 with prob 0.40 per word                           final z  +6.7  initial z  -4.3  r1 z  -6.5 | mean length 4.28, length-fit G 84
+  +1 with prob 0.70 per word                           final z  +6.7  initial z  -4.3  r1 z  -6.5 | mean length 4.58, length-fit G 154
+  +1 with prob 1.00 per word                           final z  +6.8  initial z  -4.5  r1 z  -6.8 | mean length 4.88, length-fit G 1134
+  Poisson(0.4) per word                                final z  +6.7  initial z  -4.3  r1 z  -6.3 | mean length 4.28, length-fit G 94
+  Poisson(1.0) per word                                final z  +6.2  initial z  -4.0  r1 z  -5.5 | mean length 4.87, length-fit G 239
+  Poisson(2.0) per word                                final z  +5.7  initial z  -3.9  r1 z  -4.8 | mean length 5.87, length-fit G 1368
+  Poisson(4.0) per word                                final z  +4.9  initial z  -3.3  r1 z  -3.8 | mean length 7.87, length-fit G 5945
+  pad short words to length 3 (+0.4 random)            final z  +6.2  initial z  -3.9  r1 z  -4.7 | mean length 4.65, length-fit G 5843
+  pad short words to length 4 (+0.4 random)            final z  +5.5  initial z  -3.5  r1 z  -2.9 | mean length 5.19, length-fit G 14860
+  pad short words to length 5 (+0.4 random)            final z  +5.2  initial z  -3.0  r1 z  -2.1 | mean length 5.89, length-fit G 21193
+  fillers ~ Poisson(1.0 x 4/L) (more on short words)   final z  +5.1  initial z  -3.0  r1 z  -3.6 | mean length 5.29, length-fit G 1723
+  fillers ~ Poisson(2.0 x 4/L) (more on short words)   final z  +2.1  initial z  -0.9  r1 z  -1.4 | mean length 6.69, length-fit G 5950
+
+(B) unsolved text with likely fillers deleted
+  delete one rune from every word >= 3 runes           final z  -1.1  initial z  -0.2  r1 z  -0.4 | mean length 3.62, length-fit G 925
+  delete one rune from every word >= 4 runes           final z  -1.3  initial z  -0.1  r1 z  -0.9 | mean length 3.87, length-fit G 520
+  delete one rune from every word >= 5 runes           final z  -1.0  initial z  -0.1  r1 z  -0.3 | mean length 4.04, length-fit G 308
+  delete one rune from every word >= 6 runes           final z  -1.0  initial z  -0.3  r1 z  -0.1 | mean length 4.15, length-fit G 286
+  delete one rune from every word >= 7 runes           final z  -1.1  initial z  -0.4  r1 z  -0.2 | mean length 4.24, length-fit G 264
+  delete echo runes (one per word with a hit)          final z  -1.0  initial z  -0.3  r1 z  -0.5 | mean length 4.38, length-fit G 12
+  delete 1 rune from a random 40% of words >= 2 (20x)  final z  -1.1  initial z  -0.3  r1 z  -0.5 | mean length 0.00, length-fit G 235

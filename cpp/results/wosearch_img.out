@@ -1,0 +1,464 @@
+model: 101113 dictionary words; NW 12, abort after 2 words below -3.0
+windows: 8 segment starts, 56 segment+page starts
+  image 0 start mod29                shift +0  best    -20.0      passed  38/336  seg 15 page 64 conv 0 off 3031  i._i._of.i_.bien.m__any._b.geo_t.i_f._sin._w_ate._mea
+  image 0 start reject               shift +0  best    -20.0      passed  41/336  seg 15 page 64 conv 0 off 2991  i._i._of.i_.bien.m__any._b.geo_t.i_f._sin._w_ate._mea
+  image 0 scan data mod29            shift +0  best    -19.1      passed  19/336  seg 15 page 64 conv 0 off 4881  i._i._of.i_._cat._p_any._b.cis_.i_n.t_he.__Fate._mea
+  image 0 scan data reject           shift +0  best    -19.1      passed  19/336  seg 15 page 64 conv 0 off 4879  i._i._of.i_._cat._p_any._b.cis_.i_n.t_he.__Fate._mea
+  image 0 end reversed mod29         shift +0  best    -15.9      passed  23/336  seg 15 page 63 conv 1 off 1481  thief.ii._in.d_e.me_s.i_.es_d._go.p._mythng.ex_it.e_ur
+  image 0 end reversed reject        shift +0  best    -15.9      passed  23/336  seg 15 page 63 conv 1 off 1480  thief.ii._in.d_e.me_s.i_.es_d._go.p._mythng.ex_it.e_ur
+  image 1 start mod29                shift +0  best    -22.8      passed  30/336  seg 15 page 64 conv 5 off 536  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 1 start reject               shift +0  best    -22.8      passed  32/336  seg 15 page 64 conv 5 off 511  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 1 scan data mod29            shift +0  best    -25.2      passed   9/336  seg 15 page 64 conv 0 off 4936  i._i._of.i_.bien.mr_eth_._i.gi_n.i_n.t_he.e__pip.at_
+  image 1 scan data reject           shift +0  best    -25.2      passed   9/336  seg 15 page 64 conv 0 off 4934  i._i._of.i_.bien.mr_eth_._i.gi_n.i_n.t_he.e__pip.at_
+  image 1 end reversed mod29         shift +0  best    -22.6      passed   3/336  seg 15 page 63 conv 1 off 3736  thief.ii._in.d_e.me_s.i_.o_gr.a_a.s._mythng.ex_it.e_ur
+  image 1 end reversed reject        shift +0  best    -22.6      passed   3/336  seg 15 page 63 conv 1 off 3735  thief.ii._in.d_e.me_s.i_.o_gr.a_a.s._mythng.ex_it.e_ur
+  image 2 start mod29                shift +0  best    -14.4      passed  34/336  seg 15 page 64 conv 0 off 4151  i._i._of.i_.ear_th.ha_loeg._a.sa_n.i_n.t_he.__Fate._mia
+  image 2 start reject               shift +0  best    -14.4      passed  37/336  seg 15 page 64 conv 0 off 4111  i._i._of.i_.ear_th.ha_loeg._a.sa_n.i_n.t_he.__Fate._mia
+  image 2 scan data mod29            shift +0  best    -14.4      passed  18/336  seg 15 page 64 conv 0 off 3528  i._i._of.i_.ear_th.ha_loeg._a.sa_n.i_n.t_he.__Fate._mia
+  image 2 scan data reject           shift +0  best    -14.4      passed  18/336  seg 15 page 64 conv 0 off 3526  i._i._of.i_.ear_th.ha_loeg._a.sa_n.i_n.t_he.__Fate._mia
+  image 2 end reversed mod29         shift +0  best    -11.7      passed  29/336  seg 15 page 63 conv 1 off 1523  thief.ii._in.d_e.me_s.i_._with.e_d.c.turF_.wh__y.e_ut
+  image 2 end reversed reject        shift +0  best    -11.7      passed  29/336  seg 15 page 63 conv 1 off 1522  thief.ii._in.d_e.me_s.i_._with.e_d.c.turF_.wh__y.e_ut
+  image 3 start mod29                shift +0  best    -18.5      passed 120/336  seg 11 page 35 conv 2 off 2015  a.d_e.the_.thng_.dota__sc.mo_ha_rd.n_.pp.a_.wol._our.r_emia
+  image 3 start reject               shift +0  best    -20.1      passed 117/336  seg  9 page 25 conv 5 off 3063  h._a._shew.ress.nin_ty_._s.w_e.leo_nem_.u.eu_.mr_.i_
+  image 3 scan data mod29            shift +0  best    -18.5      passed 119/336  seg 11 page 35 conv 2 off 1392  a.d_e.the_.thng_.dota__sc.mo_ha_rd.n_.pp.a_.wol._our.r_emia
+  image 3 scan data reject           shift +0  best    -20.1      passed 119/336  seg  9 page 25 conv 5 off 2478  h._a._shew.ress.nin_ty_._s.w_e.leo_nem_.u.eu_.mr_.i_
+  image 3 end reversed mod29         shift +0  best    -20.0      passed  72/336  seg 15 page 63 conv 3 off 3251  y_es.a_._it.ha_.p_ar.F_.ow_ng.he_.m.hos_o.an_d_.ac_c
+  image 3 end reversed reject        shift +0  best    -17.7      passed  70/336  seg 15 page 63 conv 3 off 3250  y_es.a_._it.ha_.p_ar.F_.ow_ng.he_.m.hos_o.an_d_._can
+  image 4 start mod29                shift +0  best     -7.6      passed 124/336  seg 15 page 63 conv 1 off 3726  pl_ea.a_.th_e.ord._may.on.yum_.he_.c.Fail_.c_l_m.eas_y
+  image 4 start reject               shift +0  best    -19.8      passed 111/336  seg 15 page 63 conv 3 off 4874  lyng_.it.it_.uon._loy._x.asbe._of.l.l_os_.wa_rd.s_ar
+  image 4 scan data mod29            shift +0  best     -7.6      passed 118/336  seg 15 page 63 conv 1 off 3262  pl_ea.a_.th_e.ord._may.on.yum_.he_.c.Fail_.c_l_m.eas_y
+  image 4 scan data reject           shift +0  best    -19.8      passed 111/336  seg 15 page 63 conv 3 off 4424  lyng_.it.it_.uon._loy._x.asbe._of.l.l_os_.wa_rd.s_ar
+  image 4 end reversed mod29         shift +0  best    -21.5      passed  84/336  seg  9 page 25 conv 4 off 3063  i._i.on_ly.g_en.j_u_sts.lo.w_oe.lub__bu.h.ia_o.with.me
+  image 4 end reversed reject        shift +0  best     -9.1      passed  93/336  seg  9 page 25 conv 2 off 2958  c.a_.meansng.d_ay.br_oung.a_.g_r.n_ui_ld.i.thy_.ed_._a
+  image 5 start mod29                shift +0  best    -34.4      passed  22/336  seg 15 page 64 conv 0 off 253  i.at.dean.t_.hof_.nelib_._th.a_li.path._pre.nea__rn.pr_
+  image 5 start reject               shift +0  best    -34.4      passed  26/336  seg 15 page 64 conv 0 off 246  i.at.dean.t_.hof_.nelib_._th.a_li.path._pre.nea__rn.pr_
+  image 5 scan data mod29            shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 4 off 0  tat_.i.sr__ae.jow_.__teau.o_cng._s_eangthw.dry_s.raeg__ae.du
+  image 5 scan data reject           shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 4 off 0  tat_.i.sr__ae.jow_.__teau.o_cng._s_eangthw.dry_s.raeg__ae.du
+  image 5 end reversed mod29         shift +0  best    -34.4      passed  22/336  seg 15 page 64 conv 0 off 253  i.at.dean.t_.hof_.nelib_._th.a_li.path._pre.nea__rn.pr_
+  image 5 end reversed reject        shift +0  best    -34.4      passed  26/336  seg 15 page 64 conv 0 off 246  i.at.dean.t_.hof_.nelib_._th.a_li.path._pre.nea__rn.pr_
+  image 6 start mod29                shift +0  best    -11.5      passed 105/336  seg 15 page 64 conv 4 off 3899  c._a.bed._a._pur._byreal.in._jear.www.h_ow.ener_s._it
+  image 6 start reject               shift +0  best    -10.6      passed  97/336  seg 15 page 63 conv 4 off 4182  exts._i._by._so.cern.a_.p_ai.th_e.y.on_s_.hil_t.a_ct
+  image 6 scan data mod29            shift +0  best    -11.5      passed 102/336  seg 15 page 64 conv 4 off 3443  c._a.bed._a._pur._byreal.in._jear.www.h_ow.ener_s._it
+  image 6 scan data reject           shift +0  best    -10.6      passed  95/336  seg 15 page 63 conv 4 off 3740  exts._i._by._so.cern.a_.p_ai.th_e.y.on_s_.hil_t.a_ct
+  image 6 end reversed mod29         shift +0  best    -14.2      passed 107/336  seg 15 page 63 conv 5 off 1795  b_le.i_.out.cue.al_l.j_.t_eam.s_o.e.Free_.o_g_h.li_n
+  image 6 end reversed reject        shift +0  best    -21.0      passed 106/336  seg 13 page 44 conv 0 off 974  st_.wrapt._p._one.asc.no_._j.s_i_te.a_t.lu_._toes._ho
+  image 7 start mod29                shift +0  best    -16.7      passed 106/336  seg 15 page 63 conv 4 off 1333  in_s.a_._the._me.cr_e.m_._gan._woe.c.u_ise.ryam_.on_e
+  image 7 start reject               shift +0  best    -20.8      passed 100/336  seg 15 page 63 conv 5 off 4215  fe_w.i_._the.an_.u_ow.i_.gong_._bj.a.Fearl_.p__lea.poe_t
+  image 7 scan data mod29            shift +0  best    -16.7      passed 100/336  seg 15 page 63 conv 4 off 928  in_s.a_._the._me.cr_e.m_._gan._woe.c.u_ise.ryam_.on_e
+  image 7 scan data reject           shift +0  best    -20.8      passed 101/336  seg 15 page 63 conv 5 off 3822  fe_w.i_._the.an_.u_ow.i_.gong_._bj.a.Fearl_.p__lea.poe_t
+  image 7 end reversed mod29         shift +0  best    -14.4      passed 104/336  seg 15 page 64 conv 1 off 2183  l.the.a_s.a_.r_ial.gri__t.th_.th_at._be._hau.inFra_.woe_
+  image 7 end reversed reject        shift +0  best    -20.6      passed 107/336  seg 15 page 64 conv 1 off 2034  l.the.a_s.a_.r_ial.gri__t.th_.th_at._be._hau.inFr__.w_e
+  image 8 start mod29                shift +0  best    -22.8      passed  92/336  seg 15 page 64 conv 5 off 536  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 8 start reject               shift +0  best    -18.2      passed  84/336  seg 15 page 63 conv 1 off 3186  m_an.as.ea_t.non._ope._a.tea_m.ts_.w._hom_.a_ttng._oath
+  image 8 scan data mod29            shift +0  best    -23.4      passed  82/336  seg 13 page 44 conv 5 off 3580  x_x.hal_l.it.but_.be_.by_._t.e_nod_._the.o_h.aj_y._thy
+  image 8 scan data reject           shift +0  best    -18.2      passed  81/336  seg 15 page 63 conv 1 off 2601  m_an.as.ea_t.non._ope._a.tea_m.ts_.w._hom_.a_ttng._oath
+  image 8 end reversed mod29         shift +0  best     -9.1      passed  89/336  seg 15 page 64 conv 1 off 257  a.i_.ble._a.find.naefi_l._e.theos_.joy.day_.a_Fter.x_u
+  image 8 end reversed reject        shift +0  best     +2.0      passed  92/336  seg 15 page 64 conv 1 off 254  a.i_.ble._a.find.nil_aw._e.theos_.joy.day_.a_Fter.x_u
+  image 9 start mod29                shift +0  best    -15.9      passed 106/336  seg 15 page 63 conv 4 off 1391  in_s.a_._the._the.cr_e._s._gan._woe.r.Fois_.br_iar._end
+  image 9 start reject               shift +0  best    -17.0      passed 103/336  seg 13 page 44 conv 1 off 2462  i_s.bri_t.a_.art_.an_.w_e._c._stys_.i_t.a_b.east_._mr
+  image 9 scan data mod29            shift +0  best    -15.9      passed 101/336  seg 15 page 63 conv 4 off 928  in_s.a_._the._the.cr_e._s._gan._woe.r.Fois_.br_iar._end
+  image 9 scan data reject           shift +0  best    -13.7      passed 101/336  seg 15 page 63 conv 0 off 4952  _you.a_.de_.eue.th_is._s.c_ii.thy_.i.h_air.s_u_ng.ilho
+  image 9 end reversed mod29         shift +0  best    -22.3      passed  99/336  seg 12 page 39 conv 3 off 1148  o_F.i_n._men.hent_.th_.ea_t.yea._i._s_taai.las_s.d_on._hamng
+  image 9 end reversed reject        shift +0  best    -13.8      passed 105/336  seg 15 page 64 conv 1 off 229  a._a.m_y.a_.oppa._ap_py._u._sit.ya_.e_pi.c_uote.up_
+  image 10 start mod29               shift +0  best    -22.8      passed  67/336  seg 15 page 64 conv 5 off 536  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 10 start reject              shift +0  best    -22.8      passed  68/336  seg 15 page 64 conv 5 off 511  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 10 scan data mod29           shift +0  best    -19.4      passed  65/336  seg 13 page 44 conv 0 off 4713  l_l.eue_n.at.s_et._hs.chu._i._uiped.tic.l_a.ti_s._cf
+  image 10 scan data reject          shift +0  best    -19.4      passed  64/336  seg 13 page 44 conv 0 off 4694  l_l.eue_n.at.s_et._hs.chu._i._uiped.tic.l_a.ti_s._cf
+  image 10 end reversed mod29        shift +0  best    -24.6      passed 117/336  seg 13 page 44 conv 3 off 4592  is_.ban_y._a.uire._my.c_p.p_.sp_oro.c_e._ex.s_ong._pp
+  image 10 end reversed reject       shift +0  best    -13.0      passed 121/336  seg 11 page 32 conv 3 off 1483  to._i.thy.dea_th.m_.cerual_m.oc__cen.abon.i_.or_.s_.ocy
+  image 11 start mod29               shift +0  best    -21.0      passed  68/336  seg 14 page 48 conv 3 off 3494  us_._Foot._tha_t._heriod._jei.o_f.d_an._s.h_.l_e.in._thie
+  image 11 start reject              shift +0  best    -21.0      passed  63/336  seg 14 page 48 conv 3 off 3454  us_._Foot._tha_t._heriod._jei.o_f.d_an._s.h_.l_e.in._thie
+  image 11 scan data mod29           shift +0  best    -21.0      passed  60/336  seg 14 page 48 conv 3 off 2871  us_._Foot._tha_t._heriod._jei.o_f.d_an._s.h_.l_e.in._thie
+  image 11 scan data reject          shift +0  best    -21.0      passed  58/336  seg 14 page 48 conv 3 off 2869  us_._Foot._tha_t._heriod._jei.o_f.d_an._s.h_.l_e.in._thie
+  image 11 end reversed mod29        shift +0  best    -18.8      passed 119/336  seg 11 page 35 conv 2 off 4067  a.bed.it_.to_.twe__ets.j_erui_e._c._d._i.liah.s_ec.a_uru
+  image 11 end reversed reject       shift +0  best    -16.0      passed 124/336  seg 15 page 64 conv 3 off 520  c.i_.Few._i.for_.eas_e_d._i.afer._mr.uens.w__ebs.hij
+  image 12 start mod29               shift +0  best    -22.7      passed  72/336  seg 15 page 63 conv 5 off 4183  aut_.it.th_e.o_n.p_in._d.af_t._to.c._suFt.g_o_d.osbi
+  image 12 start reject              shift +0  best    -22.8      passed  70/336  seg 15 page 64 conv 5 off 311  l._a.For.l_.e_ph.b__old.p_.neg_.of_.ar_t._jael_._if
+  image 12 scan data mod29           shift +0  best    -22.7      passed  64/336  seg 15 page 63 conv 5 off 3560  aut_.it.th_e.o_n.p_in._d.af_t._to.c._suFt.g_o_d.osbi
+  image 12 scan data reject          shift +0  best    -24.7      passed  63/336  seg 11 page 35 conv 5 off 4159  a.be_.o_f.iu_.mislith_.ercr_ea_l.in._e.the.d_r._than._r_om
+  image 12 end reversed mod29        shift +0  best    -20.0      passed 115/336  seg 15 page 64 conv 5 off 4660  i.of.Far._a.ny_a.ui__de._a.ar_e.th_ng.o_it._pos_t.u_e
+  image 12 end reversed reject       shift +0  best    -17.3      passed 111/336  seg 15 page 63 conv 0 off 2460  hi_s.an.n_o.a_s._cap.Foe.thrb.it_.y.Fears_.f_old._iex
+  image 13 start mod29               shift +0  best    -13.6      passed  82/336  seg 15 page 63 conv 5 off 3358  a_nd.i_.thee._of._hag._a.pers.bh_.e.F_nge_.smi_th._drs
+  image 13 start reject              shift +0  best    -19.2      passed  83/336  seg 13 page 44 conv 3 off 3839  them.uary_._i.r_et._sea.aroe._a.tis_m_.chh.ts_.b_it.in_
+  image 13 scan data mod29           shift +0  best    -13.6      passed  90/336  seg 15 page 63 conv 5 off 2735  a_nd.i_.thee._of._hag._a.pers.bh_.e.F_nge_.smi_th._drs
+  image 13 scan data reject          shift +0  best    -19.2      passed  83/336  seg 13 page 44 conv 3 off 3254  them.uary_._i.r_et._sea.aroe._a.tis_m_.chh.ts_.b_it.in_
+  image 13 end reversed mod29        shift +0  best    -24.6      passed 117/336  seg 13 page 44 conv 3 off 4592  is_.ban_y._a.uire._my.c_p.p_.sp_oro.c_e._ex.s_ong._pp
+  image 13 end reversed reject       shift +0  best    -13.0      passed 121/336  seg 11 page 32 conv 3 off 1483  to._i.thy.dea_th.m_.cerual_m.oc__cen.abon.i_.or_.s_.ocy
+  image 14 start mod29               shift +0  best    -35.1      passed  27/336  seg 15 page 64 conv 5 off 321  i._a.its._i.tl_f.b_oeoly.en.tys_.leu.s_an.sungl_y._at
+  image 14 start reject              shift +0  best    -38.4      passed  25/336  seg  8 page 20 conv 5 off 15  _a.pli_ety.the_.we_.theo__dery.the_m.p_uta_.t_r._tho._ros.b.
+  image 14 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 14 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 14 end reversed mod29        shift +0  best    -11.3      passed 116/336  seg 15 page 64 conv 5 off 4277  a._a.then._d.lice._leech._s._loeg.x_i.ja_r.wr_i_th._as
+  image 14 end reversed reject       shift +0  best    -15.0      passed 122/336  seg 11 page 35 conv 0 off 1656  a.way.m_y.we_.fara__nd.drae_l_s.i_.mr._e.o_g.thou_.u_oid
+  image 15 start mod29               shift +0  best    -36.3      passed  20/336  seg 15 page 64 conv 4 off 224  w.by.in_._a.li_th.s_iu_e._h.lng_a.b_e.rani.nea__nt._woe
+  image 15 start reject              shift +0  best    -35.1      passed  23/336  seg  9 page 25 conv 4 off 330  a.s_.etere._ran.f_ent_s._h._ix.ayra_ng.m._od.a_l.p_
+  image 15 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 15 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1024  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 15 end reversed mod29        shift +0  best    -11.8      passed 119/336  seg 15 page 63 conv 0 off 4852  the_y._a.a_s.gad.h_ow.i_.with_.ut_.f.tng_er.fa_cia.na_m
+  image 15 end reversed reject       shift +0  best    -19.7      passed 122/336  seg 15 page 63 conv 3 off 1558  apt_.an._by.god.thou_._t.oh_ia.giu.o.tho_m_._n_ot.h_ey
+  image 16 start mod29               shift +0  best    -34.3      passed  22/336  seg 15 page 63 conv 2 off 259  te_r.a_.new._do.sng_ng.d_._mrs._at.oe.Fuen_._eam_d.ear_n
+  image 16 start reject              shift +0  best    -34.3      passed  23/336  seg 15 page 63 conv 2 off 252  te_r.a_.new._do.sng_ng.d_._mrs._at.oe.Fuen_._eam_d.ear_n
+  image 16 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 16 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 16 end reversed mod29        shift +0  best    -15.4      passed 119/336  seg 12 page 39 conv 0 off 108  i_F.heb.le_t._bacc._j.lb_s.man._b.st__arng.fealth_.oat_.l_aw
+  image 16 end reversed reject       shift +0  best    -26.3      passed 125/336  seg 15 page 63 conv 3 off 2812  tw_o.e_.he_.then.e_gy.b_.go_t.thi_.s.F_iFth.josh_.n_dng
+  image 17 start mod29               shift +0  best    -12.9      passed  91/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 17 start reject              shift +0  best    -14.5      passed  84/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 17 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  l.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 17 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  l.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 17 end reversed mod29        shift +0  best    -71.2      passed   1/336  seg 14 page 49 conv 0 off 3  of.h_.a_.loon.j_oe._up._sax_l.l_eja.g_ear._m.wessarm.bu_jeop
+  image 17 end reversed reject       shift +0  best    -71.2      passed   1/336  seg 14 page 49 conv 0 off 1537  of.h_.a_.loon.j_oe._up._sax_l.l_eja.g_ear._m.wessarm.bu_jeop
+  image 18 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 18 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 18 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 128  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 18 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 18 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 18 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 19 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 19 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 19 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 19 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 19 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 1 off 1  ears_.n._o_ta.ithg_.a_sia_.thirl.__fialug.oeo__x.oac__a._f._
+  image 19 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 3 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 20 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 20 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 20 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 20 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 20 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 20 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 21 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 21 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 21 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  d.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 21 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  d.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 21 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg  9 page 29 conv 0 off 1792  p_.ause._of.e_x.dea_.lor_d_.w_ngng_._i.el_ong._rithy_r._sali
+  image 21 end reversed reject       shift +0  best   -999.0      passed   0/336  seg  9 page 29 conv 0 off 1281  p_.ause._of.e_x.dea_.lor_d_.w_ngng_._i.el_ong._rithy_r._sali
+  image 22 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 22 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 22 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 22 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 22 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 22 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 23 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 23 start reject              shift +0  best    -14.5      passed  94/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 23 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 23 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 23 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 23 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 24 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 24 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 24 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 24 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 24 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 24 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 25 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 25 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 25 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 25 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 256  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 25 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 25 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 26 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 26 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 26 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 26 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 26 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 1 off 1  ears_.n._o_ta.ithg_.a_sia_.thirl.__fialug.oeo__x.oac__a._f._
+  image 26 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 3 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 27 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 27 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 27 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 27 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 27 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 27 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 28 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 28 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 28 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 28 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 28 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 28 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 29 start mod29               shift +0  best    -12.9      passed  97/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 29 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 29 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 29 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1024  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 29 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 29 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 30 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 30 start reject              shift +0  best    -14.5      passed  90/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 30 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 30 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 30 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 30 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 31 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 31 start reject              shift +0  best    -14.5      passed  90/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 31 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 31 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 31 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 31 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 32 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 32 start reject              shift +0  best    -14.5      passed  90/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 32 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 32 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 32 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 32 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 33 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 33 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 33 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 33 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 33 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 33 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 34 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 34 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 34 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 256  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 34 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 34 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 34 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1664  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 35 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 35 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 35 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1024  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 35 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 35 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 35 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 36 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 36 start reject              shift +0  best    -14.5      passed  84/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 36 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 36 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 128  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 36 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 36 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 37 start mod29               shift +0  best    -12.9      passed  91/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 37 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 37 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 37 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 37 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 37 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 38 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 38 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 38 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 38 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 38 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1152  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 38 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 39 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 39 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 39 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 39 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 39 end reversed mod29        shift +0  best    -16.5      passed 124/336  seg 15 page 63 conv 2 off 1316  thng_s._a.obj.cng_.hoax._a.all_.a_h.eo._wa_s._ath_._phy
+  image 39 end reversed reject       shift +0  best    -17.1      passed 126/336  seg  9 page 25 conv 2 off 2196  a.as.tire_.thngs_.phypa_n.de._at.ge_w_oh.p.i_t._we._s
+  image 40 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 40 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 40 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1152  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 40 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 40 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 40 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 41 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 41 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 41 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 4 off 768  y.i_.esiau_oia_.p_aet_goe._gb.o_rg_ng.j._mt._hg.h_mae.__xis.
+  image 41 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 4 off 2  y.i_.esiau_oia_.p_aet_goe._gb.o_rg_ng.j._mt._hg.h_mae.__xis.
+  image 41 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 30 conv 2 off 0  ca_l._e.cyr_n.iae_e.ip__p.ed__uth.xth__.i_smaet.y_oe.ed_._gy
+  image 41 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 57 conv 4 off 128  d.ohia_._gp.rot_sfF_s.b_aeea.iily_.t_.h_oe.rhi.yhuyt__aeoeth
+  image 42 start mod29               shift +0  best    -12.9      passed  89/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 42 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 42 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 42 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 42 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 1 off 1  ears_.n._o_ta.ithg_.a_sia_.thirl.__fialug.oeo__x.oac__a._f._
+  image 42 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 3 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 43 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 43 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 43 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  d.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 43 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 64 conv 0 off 0  d.a_.Fit._a.g_aeae._c_aele.p_.wd_ea.s_ng.goes_.h_ae_bf._ng
+  image 43 end reversed mod29        shift +0  best    -84.0      passed   1/336  seg 15 page 64 conv 0 off 0  p.an._it._a.g_aeng.__maele.n_.wd_ea.s_ng._tsc.h_ae_bf._ng
+  image 43 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 60 conv 2 off 1540  s.g_o.the_._p.y._teosmii_.mo_n_c.aeuul__cae.p.a_th.rh_eart_.
+  image 44 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 44 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 44 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 44 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 44 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 44 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 45 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 45 start reject              shift +0  best    -14.5      passed  81/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 45 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 512  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 45 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 256  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 45 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 3  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 45 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 46 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 46 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 46 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 46 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 46 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 32 conv 4 off 0  d_.i_.ob_.th_eoc._i.al_thoe_pae.hrn__bo.h_lp._m.xc_.b_.h_e
+  image 46 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 5 off 0  he_b.e.pat_o.baeng_.o__fia.ae_dw.th_iaf_yng.ca__p.ao__tho.c_
+  image 47 start mod29               shift +0  best    -12.9      passed  91/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 47 start reject              shift +0  best    -14.5      passed  84/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 47 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 47 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 47 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 47 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 48 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 48 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 48 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 48 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 48 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 48 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 49 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 49 start reject              shift +0  best    -14.5      passed  86/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 49 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 49 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 640  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 49 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 49 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 50 start mod29               shift +0  best    -12.9      passed  95/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 50 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 50 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 128  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 50 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 50 end reversed mod29        shift +0  best    -21.6      passed  63/336  seg 15 page 64 conv 0 off 4796  a.s_.t_o.i_.yo_u.e_g_ot.d_.a_ri.o_r.typng.gh_ut_.tax
+  image 50 end reversed reject       shift +0  best    -26.4      passed  63/336  seg 11 page 32 conv 2 off 4886  a_.to.rom.th_eon.thy.re_lix_th.sab_unt._hil._e.f_oe.j_.i_t
+  image 51 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 51 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 51 scan data mod29           shift +0  best    -14.6      passed  64/336  seg 13 page 44 conv 5 off 3933  i_t.under._g.few_._br.w_m.o_.o_ri_t.in_.le_.got_._oF
+  image 51 scan data reject          shift +0  best    -14.6      passed  71/336  seg 13 page 44 conv 5 off 3876  i_t.under._g.few_._br.w_m.o_.o_ri_t.in_.le_.got_._oF
+  image 51 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 51 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 52 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 52 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 52 scan data mod29           shift +0  best    -23.9      passed  60/336  seg 15 page 56 conv 2 off 3881  heal.olunal.cng_s.birth.wng_.f_it._in._ci.b_oth._s._sp_y.r_e
+  image 52 scan data reject          shift +0  best    -23.2      passed  72/336  seg 15 page 64 conv 1 off 3813  a.i_.beng.a_.gna_.e_nge_d.a_.near_._dr.p_lea.w_a_ja.we_
+  image 52 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 52 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 53 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 53 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 53 scan data mod29           shift +0  best    -26.9      passed  62/336  seg 15 page 63 conv 1 off 3908  to_l.to.had._of.p_eal._u._aecia._us.e.F__ew.br__ng._act
+  image 53 scan data reject          shift +0  best    -27.9      passed  57/336  seg 13 page 44 conv 5 off 4913  sun._atom.a_.nd_s.o_n.i_i._a.uoid__.gip.ix_._hot._lo
+  image 53 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 53 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 54 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 54 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 54 scan data mod29           shift +0  best    -14.6      passed  74/336  seg 13 page 44 conv 5 off 3930  i_t.under._g.few_._br.w_m.o_.o_ri_t.in_.le_.got_._oF
+  image 54 scan data reject          shift +0  best    -14.6      passed  72/336  seg 13 page 44 conv 5 off 3879  i_t.under._g.few_._br.w_m.o_.o_ri_t.in_.le_.got_._oF
+  image 54 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 54 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 55 start mod29               shift +0  best    -12.9      passed  95/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 55 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 55 scan data mod29           shift +0  best    -23.9      passed  66/336  seg 15 page 56 conv 2 off 3879  heal.olunal.cng_s.birth.wng_.f_it._in._ci.b_oth._s._sp_y.r_e
+  image 55 scan data reject          shift +0  best    -27.9      passed  65/336  seg 15 page 63 conv 4 off 4923  at_o.in.to_._we.rias_.n_.me_n.ne_.s.g_n_ae._reua.se_e
+  image 55 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 32 conv 4 off 0  d_.i_.ob_.th_eoc._i.al_thoe_pae.hrn__bo.h_lp._m.xc_.b_.h_e
+  image 55 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 5 off 0  he_b.e.pat_o.baeng_.o__fia.ae_dw.th_iaf_yng.ca__p.ao__tho.c_
+  image 56 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 56 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 56 scan data mod29           shift +0  best    -20.6      passed  58/336  seg 11 page 35 conv 4 off 4835  i._is.it_.is_.yog__acia.legal_ia.we._r.m_.he_._tra._d_er
+  image 56 scan data reject          shift +0  best    -22.9      passed  60/336  seg 15 page 64 conv 0 off 3421  i._c.th_e.a_.got_.__faetng.s_.eic_.ii_.at_o.catchng.t_o
+  image 56 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 56 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 57 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 57 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 57 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 57 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 57 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 1  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 57 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 1 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+  image 58 start mod29               shift +0  best    -12.9      passed  89/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 58 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 58 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 58 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 58 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 58 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 59 start mod29               shift +0  best    -12.9      passed  89/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 59 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 59 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 256  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 59 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 59 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 59 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 60 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 60 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 60 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 128  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 60 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 60 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 60 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 61 start mod29               shift +0  best    -12.9      passed  89/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 61 start reject              shift +0  best    -14.5      passed  81/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 61 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 61 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 61 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 61 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 62 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 62 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 62 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 62 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 62 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 62 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 63 start mod29               shift +0  best    -12.9      passed  89/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 63 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 63 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 63 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 63 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 63 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 64 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 64 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 64 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 64 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 64 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 32 conv 4 off 0  d_.i_.ob_.th_eoc._i.al_thoe_pae.hrn__bo.h_lp._m.xc_.b_.h_e
+  image 64 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 5 off 0  he_b.e.pat_o.baeng_.o__fia.ae_dw.th_iaf_yng.ca__p.ao__tho.c_
+  image 65 start mod29               shift +0  best    -12.9      passed  90/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 65 start reject              shift +0  best    -14.5      passed  81/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 65 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 65 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 65 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 32 conv 4 off 0  d_.i_.ob_.th_eoc._i.al_thoe_pae.hrn__bo.h_lp._m.xc_.b_.h_e
+  image 65 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 5 off 0  he_b.e.pat_o.baeng_.o__fia.ae_dw.th_iaf_yng.ca__p.ao__tho.c_
+  image 66 start mod29               shift +0  best    -12.9      passed  94/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 66 start reject              shift +0  best    -14.5      passed  89/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 66 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 66 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 768  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 66 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1664  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 66 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 67 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 67 start reject              shift +0  best    -14.5      passed  85/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 67 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1024  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 67 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1280  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 67 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 67 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1792  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 68 start mod29               shift +0  best    -12.9      passed  91/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 68 start reject              shift +0  best    -14.5      passed  83/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 68 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 68 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 256  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 68 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 68 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 69 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 69 start reject              shift +0  best    -14.5      passed  82/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 69 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 69 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 384  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 69 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 69 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_.e_._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 70 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 70 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 70 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 896  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 70 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1408  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 70 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 14 page 49 conv 3 off 0  a_._e._c.l_he._me.oi_.eoy_ps_.ltd_o.ch_w.e_.rd__twoe.dypfFia
+  image 70 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1152  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 71 start mod29               shift +0  best    -12.9      passed  97/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 71 start reject              shift +0  best    -14.5      passed  92/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 71 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1152  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 71 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 2  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 71 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 59 conv 5 off 1  re.cuae.uhng_th_w.__baeudylngjm.ys_._m._p_ias.Fh_ea_r.woeia_
+  image 71 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 67 conv 5 off 0  ia.be.ld_hnggj_._apoe_ot.yong._sco_b.ia._moe._uo.u_mp.ia_a_d
+  image 72 start mod29               shift +0  best    -12.9      passed  93/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 72 start reject              shift +0  best    -14.5      passed  84/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 72 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 72 scan data reject          shift +0  best   -999.0      passed   0/336  seg 15 page 58 conv 0 off 0  r_.let_.gion.cu_m_saia.gly__._u._faedfia_n.hs_f.tf_rwfsn_jeb
+  image 72 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 2  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 72 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 15 page 70 conv 1 off 1  i.one_.p_._n.pt_cy_.Fur__ia._a.jfF_en_dslwht.__cusea._ltd._i
+  image 73 start mod29               shift +0  best    -12.9      passed  96/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 73 start reject              shift +0  best    -14.5      passed  88/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 73 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 128  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 73 scan data reject          shift +0  best   -999.0      passed   0/336  seg 11 page 36 conv 4 off 1536  aru.gad.ymb.lw_oaiaaia.i_.t_eot.ng__lpreobymt.ry_.thoid.fae_
+  image 73 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 11 page 32 conv 4 off 0  d_.i_.ob_.th_eoc._i.al_thoe_pae.hrn__bo.h_lp._m.xc_.b_.h_e
+  image 73 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 5 off 0  he_b.e.pat_o.baeng_.o__fia.ae_dw.th_iaf_yng.ca__p.ao__tho.c_
+  image 74 start mod29               shift +0  best    -12.9      passed  92/336  seg 13 page 44 conv 1 off 1055  m_r.say_s.i_.then_._no.s_t._m.sin_ue._leo._tea.cng_s._oF
+  image 74 start reject              shift +0  best    -14.5      passed  87/336  seg 13 page 44 conv 1 off 1251  i_t.asc_s.a_.to_o.s_o.uo_._c.u_i_ew.bl_.o_f.l_io._of
+  image 74 scan data mod29           shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 4 off 0  tat_.i.sr__ae.jow_.__teau.o_cng._s_eangthw.dry_s.raeg__ae.du
+  image 74 scan data reject          shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 4 off 0  tat_.i.sr__ae.jow_.__teau.o_cng._s_eangthw.dry_s.raeg__ae.du
+  image 74 end reversed mod29        shift +0  best   -999.0      passed   0/336  seg 13 page 45 conv 1 off 1  ears_.n._o_ta.ithg_.a_sia_.thirl.__fialug.oeo__x.oac__a._f._
+  image 74 end reversed reject       shift +0  best   -999.0      passed   0/336  seg 11 page 37 conv 3 off 0  _a.e_.b_.d_yi_b.th_.ydbui_._bdl_ab.rl_y.h_.a_.jraei_ub_eoang
+
+top 10 by score:
+      +2.0  image 8 end reversed reject shift 0 conv 1 off 254
+      -7.6  image 4 scan data mod29 shift 0 conv 1 off 3262
+      -7.6  image 4 start mod29 shift 0 conv 1 off 3726
+      -9.1  image 8 end reversed mod29 shift 0 conv 1 off 257
+      -9.1  image 4 end reversed reject shift 0 conv 2 off 2958
+     -10.6  image 6 start reject shift 0 conv 4 off 4182
+     -10.6  image 6 scan data reject shift 0 conv 4 off 3740
+     -11.3  image 14 end reversed mod29 shift 0 conv 5 off 4277
+     -11.5  image 6 start mod29 shift 0 conv 4 off 3899
+     -11.5  image 6 scan data mod29 shift 0 conv 4 off 3443

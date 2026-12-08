@@ -1,0 +1,47 @@
+
+INF3b: English reference texts (sentences ended by . ! ?; 2,926-word blocks)
+walden.txt                                   n   115  mean 25.64  sd 18.25  CV 0.71  median  21  <=2 words  0.0%  lag-1 r +0.15  H 4.60 bits
+meditations.txt                              n   133  mean 22.05  sd 11.93  CV 0.54  median  19  <=2 words  0.8%  lag-1 r +0.02  H 4.66 bits
+pg1004.body                                  n   110  mean 26.71  sd 18.03  CV 0.68  median  23  <=2 words  0.9%  lag-1 r +0.12  H 4.08 bits
+pg10.body                                    n   108  mean 27.46  sd 16.66  CV 0.61  median  23  <=2 words  0.0%  lag-1 r +0.04  H 4.48 bits
+pg131.body                                   n   185  mean 15.85  sd 19.61  CV 1.24  median  10  <=2 words 37.3%  lag-1 r +0.14  H 4.13 bits
+pg1322.body                                  n   126  mean 23.24  sd 29.13  CV 1.25  median  11  <=2 words 12.7%  lag-1 r +0.17  H 4.28 bits
+pg1934.body                                  n   165  mean 17.90  sd 11.99  CV 0.67  median  16  <=2 words  3.6%  lag-1 r +0.47  H 5.04 bits
+pg1998.body                                  n    95  mean 31.22  sd 17.26  CV 0.55  median  30  <=2 words  0.0%  lag-1 r -0.02  H 4.22 bits
+pg216.body                                   n   157  mean 18.75  sd 10.07  CV 0.54  median  18  <=2 words  0.6%  lag-1 r +0.24  H 4.77 bits
+pg2383.body                                  n    65  mean 46.06  sd 23.66  CV 0.51  median  43  <=2 words  4.6%  lag-1 r +0.31  H 2.61 bits
+pg26.body                                    n    68  mean 43.21  sd 27.45  CV 0.64  median  39  <=2 words  1.5%  lag-1 r +0.01  H 3.16 bits
+pg2944.body                                  n   113  mean 25.90  sd 15.04  CV 0.58  median  25  <=2 words  0.9%  lag-1 r +0.01  H 4.62 bits
+pg45315.body                                 n   127  mean 20.61  sd 15.51  CV 0.75  median  16  <=2 words  3.9%  lag-1 r +0.14  H 4.87 bits
+pg58585.body                                 n   145  mean 20.21  sd 10.87  CV 0.54  median  18  <=2 words  0.0%  lag-1 r +0.09  H 4.82 bits
+
+INF3c: word length by position in clause (mean runes); z vs marks re-placed at random
+  UNSOLVED                           clauses  167  initial 4.41  final 4.22  other 4.44   z(initial-other) -0.3  z(final-other) -1.1
+  solved LP (Cicada's prose)         clauses   95  initial 3.85  final 5.57  other 3.81   z(initial-other) +0.3  z(final-other) +7.1
+  English Walden (letters; . ! ?)    clauses  104  initial 2.98  final 5.41  other 4.29   z(initial-other) -5.4  z(final-other) +4.8
+clause lengths in words (a clause ends at '.', a paragraph or a segment end)
+UNSOLVED                                     n   167  mean 17.52  sd 16.51  CV 0.94  median  13  <=2 words  6.6%  lag-1 r -0.10  H 4.95 bits
+solved LP (Cicada's prose)                   n    95  mean  7.82  sd  5.60  CV 0.72  median   6  <=2 words 18.9%  lag-1 r +0.29  H 4.04 bits
+  unsolved segment 7                         n     9  mean 17.78  sd 12.20  CV 0.69  median  15  <=2 words 11.1%  lag-1 r -0.01  H 3.17 bits
+  unsolved segment 8                         n    17  mean 15.24  sd 13.55  CV 0.89  median   8  <=2 words 11.8%  lag-1 r -0.21  H 3.62 bits
+  unsolved segment 9                         n    26  mean 14.81  sd 12.65  CV 0.85  median  12  <=2 words 11.5%  lag-1 r -0.25  H 3.83 bits
+  unsolved segment 11                        n    19  mean 23.11  sd 27.79  CV 1.20  median  15  <=2 words  0.0%  lag-1 r -0.08  H 3.83 bits
+  unsolved segment 12                        n     9  mean 25.22  sd 18.83  CV 0.75  median  26  <=2 words  0.0%  lag-1 r -0.50  H 2.73 bits
+  unsolved segment 13                        n    25  mean 14.08  sd 14.66  CV 1.04  median   9  <=2 words  4.0%  lag-1 r -0.24  H 4.08 bits
+  unsolved segment 14                        n    19  mean 18.79  sd 15.23  CV 0.81  median  19  <=2 words 15.8%  lag-1 r -0.20  H 3.93 bits
+  unsolved segment 15                        n    43  mean 17.37  sd 13.24  CV 0.76  median  14  <=2 words  2.3%  lag-1 r -0.06  H 4.63 bits
+  solved segment 0                           n    10  mean  4.50  sd  1.69  CV 0.38  median   5  <=2 words 10.0%  lag-1 r -0.07  H 2.45 bits
+  solved segment 1                           n    14  mean  8.86  sd  5.94  CV 0.67  median   8  <=2 words 14.3%  lag-1 r +0.34  H 2.81 bits
+  solved segment 2                           n     6  mean  5.17  sd  3.72  CV 0.72  median   5  <=2 words 33.3%  lag-1 r -0.29  H 1.92 bits
+  solved segment 3                           n    22  mean  9.55  sd  4.01  CV 0.42  median  10  <=2 words  9.1%  lag-1 r +0.09  H 3.52 bits
+  solved segment 4                           n    23  mean  7.91  sd  6.43  CV 0.81  median   6  <=2 words 26.1%  lag-1 r -0.05  H 3.68 bits
+  solved segment 5                           n     7  mean 12.57  sd  7.71  CV 0.61  median  10  <=2 words 14.3%  lag-1 r +0.27  H 2.52 bits
+  solved segment 6                           n     6  mean  3.00  sd  0.82  CV 0.27  median   3  <=2 words 33.3%  lag-1 r -0.30  H 1.58 bits
+  solved segment 16                          n     3  mean  8.33  sd  4.50  CV 0.54  median  11  <=2 words 33.3%  lag-1 r -0.18  H 1.58 bits
+  solved segment 17                          n     4  mean  5.00  sd  2.35  CV 0.47  median   6  <=2 words 25.0%  lag-1 r -0.30  H 1.50 bits
+English Walden (ends . ! ?)                  n   102  mean 29.24  sd 29.14  CV 1.00  median  22  <=2 words  2.0%  lag-1 r +0.04  H 4.37 bits
+English Walden (ends . ! ? ; :)              n   140  mean 20.92  sd 12.22  CV 0.58  median  19  <=2 words  1.4%  lag-1 r +0.34  H 4.88 bits
+null (unsolved marks re-placed at random word breaks): CV median 0.95 [0.83, 1.12] (pages 0.94, p(>=) 0.563); <=2 words 10.8% [6.6, 15.6] (pages 6.6%, p(>=) 0.987); lag-1 r -0.01 [-0.13, +0.16] (pages -0.10)
+
+paragraph lengths in clauses: unsolved n 14 mean 11.93 CV 0.84; solved n 16 mean 5.94 CV 0.88
+unsolved clause lengths in order: 2 33 26 4 15 10 7 27 36 3 19 1 41 8 6 8 40 27 26 4 24 7 34 6 2 3 9 21 14 11 40 25 17 17 2 19 5 23 7 2 20 12 5 5 30 7 5 6 58 2 14 9 3 52 11 24 22 10 4 13 12 31 26 27 23 18 130 15 11 3 4 4 70 9 9 29 29 35 26 16 3 31 7 34 24 4 23 4 11 3 71 9 5 5 3 9 6 20 3 13 12 14 15 2 21 2 32 2 31 13 7 14 6 65 30 20 25 19 23 5 28 6 1 28 7 10 4 17 16 4 17 26 31 13 8 29 4 8 9 9 32 28 24 20 18 32 6 48 8 5 21 23 3 7 3 14 13 9 34 41 15 9 27 16 12 2 65
